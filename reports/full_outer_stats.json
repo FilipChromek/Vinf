@@ -1,0 +1,23 @@
+{
+  "join_type": "full_outer",
+  "records": 73538,
+  "records_by_source": {
+    "fadedpage": 7652,
+    "wiki": 64353,
+    "both": 1533
+  },
+  "input_fadedpage_books": 9012,
+  "input_wiki_books": 65817,
+  "matched_fadedpage_books": 1360,
+  "matched_wiki_books": 1464,
+  "matching_rule": "exact normalized title/alias AND literary-work type",
+  "multiple_matches": "all distinct pairs; no ambiguous rejection",
+  "author_checked_for_work": false,
+  "person_join": false,
+  "redirect_support": "one hop",
+  "step": "join",
+  "seconds": 359.215,
+  "spark_version": "4.0.1",
+  "master": "local[4]",
+  "output": "data/full_outer"
+}

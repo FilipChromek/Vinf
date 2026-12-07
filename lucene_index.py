@@ -1,4 +1,4 @@
-"""Create one Lucene document per book, following the lecture's IndexFiles example."""
+"""Index full outer join rows, or only distinct FadedPage books with --plain."""
 import argparse
 import json
 import time
@@ -31,14 +31,27 @@ def build_index(input_path, index_path, include_wiki=True, original_csv=None):
     writer = IndexWriter(directory, config)
     count = 0
     seen = set()
+    seen_fadedpage = set()
     started = time.perf_counter()
     try:
         for book in read_books(input_path):
-            if book["id"] in seen:
-                raise ValueError("Duplicate book ID: " + book["id"])
-            seen.add(book["id"])
+            source = book.get("source")
+            if source not in {"fadedpage", "wiki", "both"}:
+                raise ValueError("Expected full outer join records. Run the new join first.")
+            fadedpage_id = book["fadedpage_id"]
+            if not include_wiki:
+                # The comparison baseline contains each original book once.
+                if not fadedpage_id or fadedpage_id in seen_fadedpage:
+                    continue
+                seen_fadedpage.add(fadedpage_id)
+            document_id = book["id"] if include_wiki else "fp:" + fadedpage_id
+            if document_id in seen:
+                raise ValueError("Duplicate document ID: " + document_id)
+            seen.add(document_id)
             doc = Document()
-            doc.add(StringField("book_id", book["id"], Field.Store.YES))
+            doc.add(StringField("book_id", document_id, Field.Store.YES))
+            doc.add(StringField("source", source if include_wiki else "fadedpage", Field.Store.YES))
+            doc.add(StringField("fadedpage_id", fadedpage_id, Field.Store.YES))
             doc.add(StringField("title_exact", normalize(book["title"]), Field.Store.NO))
             for field in ("title", "description", "author_bio", "publisher"):
                 doc.add(TextField(field, book.get(field) or "", Field.Store.YES))
@@ -55,17 +68,16 @@ def build_index(input_path, index_path, include_wiki=True, original_csv=None):
                 doc.add(IntPoint("year", int(year)))
                 doc.add(StoredField("year", int(year)))
             doc.add(StoredField("url", book.get("url", "")))
-            # This field stays identical in plain/enriched experiments when originals are supplied.
-            if original_csv and book["id"] not in originals:
-                raise ValueError("Book missing from original comparison corpus: " + book["id"])
-            original = originals.get(book["id"], book)
+            # Wiki-only works have no original CSV row. Joined IDs are composite.
+            if original_csv and fadedpage_id and fadedpage_id not in originals:
+                raise ValueError("Book missing from original comparison corpus: " + fadedpage_id)
+            original = originals.get(fadedpage_id, book)
             doc.add(TextField("contents", legacy_text(original), Field.Store.NO))
             wiki_book = book.get("wiki_book_match", {})
-            wiki = wiki_book.get("wiki", {}) if wiki_book.get("status") == "matched" else {}
+            wiki = wiki_book.get("wiki", {})
             doc.add(StringField('wiki_match_status', wiki_book.get('status', 'unmatched') if include_wiki else 'disabled', Field.Store.YES))
-            doc.add(StringField('wiki_match_method', 'title_exact' if include_wiki and wiki else 'none', Field.Store.YES))
+            doc.add(StringField('wiki_match_method', wiki_book.get('method', 'none') if include_wiki else 'none', Field.Store.YES))
             doc.add(StoredField('wiki_book_title', wiki.get('title', '') if include_wiki else ''))
-            people = [p["wiki"] for p in book.get("wiki_people", []) if p.get("status") == "matched"]
             wiki_text = []
             if include_wiki:
                 for field, key in (("wiki_summary", "summary"), ("wiki_plot", "plot")):
@@ -73,20 +85,16 @@ def build_index(input_path, index_path, include_wiki=True, original_csv=None):
                     wiki_text.append(wiki.get(key, ""))
                 doc.add(TextField("wiki_genres", "; ".join(wiki.get("genres", [])), Field.Store.YES))
                 wiki_text += wiki.get("genres", [])
-                for role, field in (("author", "wiki_author_bio"), ("editor", "wiki_editor_bio")):
-                    role_people = {p["wiki"]["id"]: p["wiki"] for p in book.get("wiki_people", [])
-                                   if p["status"] == "matched" and p["role"] == role}
-                    biographies = " ".join(p["summary"] for p in role_people.values())
-                    doc.add(TextField(field, biographies, Field.Store.NO))
-                    wiki_text.append(biographies)
+                # Names from the work's infobox are metadata, not a person join.
+                doc.add(TextField("wiki_authors", "; ".join(wiki.get("authors", [])), Field.Store.YES))
                 doc.add(StringField("wiki_language", normalize(wiki.get("language", "")), Field.Store.YES))
                 doc.add(TextField("wiki_publisher", wiki.get("publisher", ""), Field.Store.YES))
                 if wiki.get("first_publication_year") is not None:
                     doc.add(IntPoint("wiki_year", wiki["first_publication_year"]))
                     doc.add(StoredField("wiki_year", wiki["first_publication_year"]))
-                for entity in ([wiki] if wiki else []) + people:
-                    doc.add(StringField("wiki_id", entity["id"], Field.Store.YES))
-                doc.add(StoredField("wiki_sources", json.dumps([p["url"] for p in ([wiki] if wiki else []) + people])))
+                if wiki:
+                    doc.add(StringField("wiki_id", wiki["id"], Field.Store.YES))
+                doc.add(StoredField("wiki_sources", json.dumps([wiki["url"]] if wiki else [])))
             doc.add(TextField("wiki", " ".join(wiki_text), Field.Store.NO))
             doc.add(StoredField("wiki_enabled", "yes" if include_wiki else "no"))
             writer.addDocument(doc)
@@ -96,7 +104,8 @@ def build_index(input_path, index_path, include_wiki=True, original_csv=None):
         writer.close(); directory.close(); analyzer.close()
     report = {"documents": count, "seconds": round(time.perf_counter() - started, 3),
               "lucene": lucene.VERSION, "analyzer": "StandardAnalyzer", "similarity": "ClassicSimilarity",
-              "wiki_enabled": include_wiki, "input": input_path, "original_csv": original_csv}
+              "wiki_enabled": include_wiki, "input": input_path, "original_csv": original_csv,
+              "corpus": "full_outer" if include_wiki else "fadedpage_only"}
     Path(index_path, "build_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(json.dumps(report, indent=2))
     return report
@@ -104,8 +113,8 @@ def build_index(input_path, index_path, include_wiki=True, original_csv=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", default="data/enriched")
-    parser.add_argument("--index", default="indexes/enriched")
+    parser.add_argument("--input", default="data/full_outer")
+    parser.add_argument("--index", default="indexes/full_outer")
     parser.add_argument("--plain", action="store_true")
     parser.add_argument("--original-csv", help="Original metadata for controlled comparison of the contents field")
     args = parser.parse_args()

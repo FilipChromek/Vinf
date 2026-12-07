@@ -1,0 +1,43 @@
+﻿case	engine	query	returned_top5	relevant_top5	precision_at_5	precision_returned	median_ms	unsupported
+author_doyle	old	Arthur Conan Doyle	5	2	0.4	0.4	0.16490000416524708	False
+author_doyle	fadedpage	Arthur Conan Doyle	5	4	0.8	0.8	3.599800998927094	False
+author_doyle	google_faded	site:fadedpage.com Arthur Conan Doyle	5	4	0.8	0.8		False
+author_doyle	wikipedia	Arthur Conan Doyle	5	2	0.4	0.4	3.020100004505366	False
+author_doyle	google_wiki	site:en.wikipedia.org Arthur Conan Doyle	5	1	0.2	0.2		False
+author_doyle	full	Arthur Conan Doyle	5	3	0.6	0.6	8.158599994203541	False
+author_doyle	google_both	(site:fadedpage.com OR site:en.wikipedia.org) Arthur Conan Doyle	5	1	0.2	0.2		False
+title_money	old	The Money Moon	1	1	0.2	1.0	0.11140000424347818	False
+title_money	fadedpage	The Money Moon	1	1	0.2	1.0	0.8918999956222251	False
+title_money	google_faded	site:fadedpage.com The Money Moon	5	2	0.4	0.4		False
+title_money	wikipedia	The Money Moon	5	0	0.0	0.0	2.2129999997559935	False
+title_money	google_wiki	site:en.wikipedia.org The Money Moon	5	0	0.0	0.0		False
+title_money	full	The Money Moon	5	0	0.0	0.0	3.5488010034896433	False
+title_money	google_both	(site:fadedpage.com OR site:en.wikipedia.org) The Money Moon	5	2	0.4	0.4		False
+genre_scifi	old	science fiction	5	5	1.0	1.0	3.251100002671592	False
+genre_scifi	fadedpage	science fiction	5	5	1.0	1.0	1.5880999999353662	False
+genre_scifi	google_faded	site:fadedpage.com science fiction	5	5	1.0	1.0		False
+genre_scifi	wikipedia	science fiction	5	5	1.0	1.0	2.3236999986693263	False
+genre_scifi	google_wiki	site:en.wikipedia.org science fiction	5	0	0.0	0.0		False
+genre_scifi	full	science fiction	5	4	0.8	0.8	2.9667000053450465	False
+genre_scifi	google_both	(site:fadedpage.com OR site:en.wikipedia.org) science fiction	5	0	0.0	0.0		False
+storey	old	Rosika Storey	5	5	1.0	1.0	0.0351999988197349	False
+storey	fadedpage	Rosika Storey	5	5	1.0	1.0	1.0217000017291866	False
+storey	google_faded	site:fadedpage.com Rosika Storey	5	5	1.0	1.0		False
+storey	wikipedia	Rosika Storey	0	0	0.0		0.31429999944521114	False
+storey	google_wiki	site:en.wikipedia.org Rosika Storey	5	0	0.0	0.0		False
+storey	full	Rosika Storey	5	5	1.0	1.0	1.2442000006558374	False
+storey	google_both	(site:fadedpage.com OR site:en.wikipedia.org) Rosika Storey	5	5	1.0	1.0		False
+range_wells	old	H G Wells AND (1895 OR 1896 OR 1897 OR 1898)	0	0				True
+range_wells	fadedpage	H G Wells AND (1895 OR 1896 OR 1897 OR 1898)	1	1	0.2	1.0	1.4366000032168813	False
+range_wells	google_faded	site:fadedpage.com H G Wells 1895..1898	1	0	0.0	0.0		False
+range_wells	wikipedia	H G Wells AND (1895 OR 1896 OR 1897 OR 1898)	5	2	0.4	0.4	1.9494999942253344	False
+range_wells	google_wiki	site:en.wikipedia.org H G Wells 1895..1898	5	0	0.0	0.0		False
+range_wells	full	H G Wells AND (1895 OR 1896 OR 1897 OR 1898)	5	3	0.6	0.6	2.8509010007837787	False
+range_wells	google_both	(site:fadedpage.com OR site:en.wikipedia.org) H G Wells 1895..1898	5	0	0.0	0.0		False
+sherlock	old	Sherlock Holmes	5	1	0.2	0.2	0.03429999924264848	False
+sherlock	fadedpage	Sherlock Holmes	5	1	0.2	0.2	1.3039010009379126	False
+sherlock	google_faded	site:fadedpage.com Sherlock Holmes	5	1	0.2	0.2		False
+sherlock	wikipedia	Sherlock Holmes	5	5	1.0	1.0	1.8096999992849305	False
+sherlock	google_wiki	site:en.wikipedia.org Sherlock Holmes	5	0	0.0	0.0		False
+sherlock	full	Sherlock Holmes	5	5	1.0	1.0	1.4099999971222132	False
+sherlock	google_both	(site:fadedpage.com OR site:en.wikipedia.org) Sherlock Holmes	5	0	0.0	0.0		False

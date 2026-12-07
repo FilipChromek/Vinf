@@ -1,0 +1,1067 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-06T23:24:27.546805+00:00",
+  "records": 73538,
+  "fadedpage_books": 9012,
+  "wiki_works": 65817,
+  "records_by_source": {
+    "both": 1533,
+    "fadedpage": 7652,
+    "wiki": 64353
+  },
+  "sample_queries": {
+    "plain_fadedpage: fiction romance": [
+      {
+        "id": "fp:20150539",
+        "title": "Peter Jameson: A Modern Romance",
+        "authors": "Frankau, Gilbert; Gilbert Frankau",
+        "year": "1920",
+        "score": 1.6447818279266357,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20150539",
+        "source": "fadedpage",
+        "fadedpage_id": "20150539",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20130703",
+        "title": "Venus in Boston",
+        "authors": "Thompson, George; George Thompson",
+        "year": "1849",
+        "score": 1.4957849979400635,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20130703",
+        "source": "fadedpage",
+        "fadedpage_id": "20130703",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20140415",
+        "title": "Trionfo della Morte",
+        "authors": "D'Annunzio, Gabriele; Gabriele D'Annunzio",
+        "year": "1934",
+        "score": 1.4957849979400635,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20140415",
+        "source": "fadedpage",
+        "fadedpage_id": "20140415",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20150438",
+        "title": "Fishpingle: A Romance of the Countryside",
+        "authors": "Vachell, Horace Annesley; Horace Annesley Vachell",
+        "year": "1917",
+        "score": 1.48258638381958,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20150438",
+        "source": "fadedpage",
+        "fadedpage_id": "20150438",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20240702",
+        "title": "The Rebel Bride",
+        "authors": "Christie, May; May Christie",
+        "year": "1925",
+        "score": 1.419026255607605,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20240702",
+        "source": "fadedpage",
+        "fadedpage_id": "20240702",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      }
+    ],
+    "plain_fadedpage: war tribunal": [
+      {
+        "id": "fp:20170620",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 05) (Blue Series #5)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 1.9101327657699585,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20170620",
+        "source": "fadedpage",
+        "fadedpage_id": "20170620",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20170225",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 03) (Blue Series #3)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 1.9101327657699585,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20170225",
+        "source": "fadedpage",
+        "fadedpage_id": "20170225",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20170912",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 07) (Blue Series #7)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 1.9101327657699585,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20170912",
+        "source": "fadedpage",
+        "fadedpage_id": "20170912",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20160208",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 01) (Blue Series #1)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 1.9101327657699585,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20160208",
+        "source": "fadedpage",
+        "fadedpage_id": "20160208",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20170348",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 04) (Blue Series #4)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 1.9101327657699585,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20170348",
+        "source": "fadedpage",
+        "fadedpage_id": "20170348",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      }
+    ],
+    "plain_fadedpage: Rosika Storey": [
+      {
+        "id": "fp:20141048",
+        "title": "The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1937",
+        "score": 2.40991473197937,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141048",
+        "source": "fadedpage",
+        "fadedpage_id": "20141048",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141050",
+        "title": "The Kidnapping of Madame Storey and Other Stories (Madame Storey)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1936",
+        "score": 2.211235523223877,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141050",
+        "source": "fadedpage",
+        "fadedpage_id": "20141050",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141054",
+        "title": "The Under Dogs (Madame Storey #2)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1925",
+        "score": 2.04239821434021,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141054",
+        "source": "fadedpage",
+        "fadedpage_id": "20141054",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141049",
+        "title": "The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1929",
+        "score": 2.0291688442230225,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141049",
+        "source": "fadedpage",
+        "fadedpage_id": "20141049",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141055",
+        "title": "The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1928",
+        "score": 2.0247488021850586,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141055",
+        "source": "fadedpage",
+        "fadedpage_id": "20141055",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      }
+    ],
+    "plain_fadedpage: Agatha Christie": [
+      {
+        "id": "fp:20250922",
+        "title": "Writing is Work",
+        "authors": "Rinehart, Mary Roberts; Mary Roberts Rinehart",
+        "year": "1939",
+        "score": 1.324084758758545,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20250922",
+        "source": "fadedpage",
+        "fadedpage_id": "20250922",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20201128",
+        "title": "Lady Godiva at the Springs",
+        "authors": "Rinehart, Mary Roberts; Mary Roberts Rinehart",
+        "year": "1909",
+        "score": 1.259455919265747,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20201128",
+        "source": "fadedpage",
+        "fadedpage_id": "20201128",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20110706",
+        "title": "The Frightened Wife and Other Murder Stories",
+        "authors": "Rinehart, Mary Roberts; Mary Roberts Rinehart",
+        "year": "1953",
+        "score": 1.230499029159546,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20110706",
+        "source": "fadedpage",
+        "fadedpage_id": "20110706",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20200970",
+        "title": "The Prize Pumpkin Pie",
+        "authors": "Rinehart, Mary Roberts; Mary Roberts Rinehart",
+        "year": "1905",
+        "score": 1.1781132221221924,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20200970",
+        "source": "fadedpage",
+        "fadedpage_id": "20200970",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20201025",
+        "title": "The Altar of Freedom",
+        "authors": "Rinehart, Mary Roberts; Mary Roberts Rinehart",
+        "year": "1917",
+        "score": 1.1781132221221924,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20201025",
+        "source": "fadedpage",
+        "fadedpage_id": "20201025",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      }
+    ],
+    "plain_fadedpage: detective mystery": [
+      {
+        "id": "fp:20210106",
+        "title": "The Password to Larkspur Lane (Nancy Drew Mystery #10)",
+        "authors": "Karig, Walter; Walter Karig",
+        "year": "1933",
+        "score": 1.4728686809539795,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20210106",
+        "source": "fadedpage",
+        "fadedpage_id": "20210106",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20180623",
+        "title": "The Wagoner's Halt Mystery",
+        "authors": "Poole, Reginald Heber; Reginald Heber Poole",
+        "year": "1940",
+        "score": 1.4352859258651733,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20180623",
+        "source": "fadedpage",
+        "fadedpage_id": "20180623",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20210553",
+        "title": "The Sign of the Twisted Candles (Nancy Drew Mystery #9)",
+        "authors": "Karig, Walter; Walter Karig",
+        "year": "1933",
+        "score": 1.3732736110687256,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20210553",
+        "source": "fadedpage",
+        "fadedpage_id": "20210553",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20201148",
+        "title": "Nancy's Mysterious Letter (Nancy Drew Mystery #8)",
+        "authors": "Karig, Walter; Walter Karig",
+        "year": "1932",
+        "score": 1.320948839187622,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20201148",
+        "source": "fadedpage",
+        "fadedpage_id": "20201148",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20230509",
+        "title": "The Scarlet Scourge--A Detective Story",
+        "authors": "McCulley, Johnston; Johnston McCulley",
+        "year": "1925",
+        "score": 1.1974005699157715,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20230509",
+        "source": "fadedpage",
+        "fadedpage_id": "20230509",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "disabled",
+        "wiki_book_title": ""
+      }
+    ],
+    "full_outer: fiction romance": [
+      {
+        "id": "wiki:14640075",
+        "title": "A Sicilian Romance",
+        "authors": "Ann Radcliffe",
+        "year": null,
+        "score": 3.570706605911255,
+        "url": "https://en.wikipedia.org/wiki/A_Sicilian_Romance",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "14640075",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/A_Sicilian_Romance"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "A Sicilian Romance"
+      },
+      {
+        "id": "wiki:7161872",
+        "title": "Amaryllis Night and Day",
+        "authors": "Russell Hoban",
+        "year": "2001",
+        "score": 3.4010512828826904,
+        "url": "https://en.wikipedia.org/wiki/Amaryllis_Night_and_Day",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "7161872",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Amaryllis_Night_and_Day"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Amaryllis Night and Day"
+      },
+      {
+        "id": "wiki:2504159",
+        "title": "The Plumed Serpent",
+        "authors": "D. H. Lawrence",
+        "year": "1926",
+        "score": 3.392404317855835,
+        "url": "https://en.wikipedia.org/wiki/The_Plumed_Serpent",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "2504159",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/The_Plumed_Serpent"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "The Plumed Serpent"
+      },
+      {
+        "id": "wiki:55474595",
+        "title": "Audrey, Wait!",
+        "authors": "Robin Benway",
+        "year": "2008",
+        "score": 3.386439800262451,
+        "url": "https://en.wikipedia.org/wiki/Audrey%2C_Wait%21",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "55474595",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Audrey%2C_Wait%21"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Audrey, Wait!"
+      },
+      {
+        "id": "wiki:9461625",
+        "title": "Kundalatha",
+        "authors": "Appu Nedungadi",
+        "year": "1887",
+        "score": 3.226825475692749,
+        "url": "https://en.wikipedia.org/wiki/Kundalatha",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "9461625",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Kundalatha"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Kundalatha"
+      }
+    ],
+    "full_outer: war tribunal": [
+      {
+        "id": "wiki:55798404",
+        "title": "Hitler's Generals on Trial",
+        "authors": "Valerie Geneviève Hébert",
+        "year": "2010",
+        "score": 2.4880294799804688,
+        "url": "https://en.wikipedia.org/wiki/Hitler%27s_Generals_on_Trial",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "55798404",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Hitler%27s_Generals_on_Trial"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Hitler's Generals on Trial"
+      },
+      {
+        "id": "fp:20170620",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 05) (Blue Series #5)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 2.472763776779175,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20170620",
+        "source": "fadedpage",
+        "fadedpage_id": "20170620",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20170225",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 03) (Blue Series #3)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 2.472763776779175,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20170225",
+        "source": "fadedpage",
+        "fadedpage_id": "20170225",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20170912",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 07) (Blue Series #7)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 2.472763776779175,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20170912",
+        "source": "fadedpage",
+        "fadedpage_id": "20170912",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20160208",
+        "title": "Trial of the Major War Criminals Before the International Military Tribunal: Nuremberg 14 November 1945-1 October 1946 (Vol. 01) (Blue Series #1)",
+        "authors": "International Military Tribunal",
+        "year": "1947",
+        "score": 2.472763776779175,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20160208",
+        "source": "fadedpage",
+        "fadedpage_id": "20160208",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      }
+    ],
+    "full_outer: Rosika Storey": [
+      {
+        "id": "fp:20141048",
+        "title": "The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1937",
+        "score": 3.176682472229004,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141048",
+        "source": "fadedpage",
+        "fadedpage_id": "20141048",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141050",
+        "title": "The Kidnapping of Madame Storey and Other Stories (Madame Storey)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1936",
+        "score": 2.912339210510254,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141050",
+        "source": "fadedpage",
+        "fadedpage_id": "20141050",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141054",
+        "title": "The Under Dogs (Madame Storey #2)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1925",
+        "score": 2.6992361545562744,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141054",
+        "source": "fadedpage",
+        "fadedpage_id": "20141054",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141055",
+        "title": "The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1928",
+        "score": 2.672581434249878,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141055",
+        "source": "fadedpage",
+        "fadedpage_id": "20141055",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20141049",
+        "title": "The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)",
+        "authors": "Footner, Hulbert; Hulbert Footner",
+        "year": "1929",
+        "score": 2.672545909881592,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141049",
+        "source": "fadedpage",
+        "fadedpage_id": "20141049",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      }
+    ],
+    "full_outer: Agatha Christie": [
+      {
+        "id": "wiki:82537144",
+        "title": "Agatha Christie (Gill book)",
+        "authors": "Gillian Gill",
+        "year": "1990",
+        "score": 7.223627090454102,
+        "url": "https://en.wikipedia.org/wiki/Agatha_Christie_(Gill_book)",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "82537144",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Agatha_Christie_(Gill_book)"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Agatha Christie (Gill book)"
+      },
+      {
+        "id": "wiki:14587164",
+        "title": "Chimneys (play)",
+        "authors": "",
+        "year": null,
+        "score": 5.710277557373047,
+        "url": "https://en.wikipedia.org/wiki/Chimneys_(play)",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "14587164",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Chimneys_(play)"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Chimneys (play)"
+      },
+      {
+        "id": "wiki:12869237",
+        "title": "Appointment with Death (play)",
+        "authors": "",
+        "year": null,
+        "score": 5.365940093994141,
+        "url": "https://en.wikipedia.org/wiki/Appointment_with_Death_(play)",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "12869237",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Appointment_with_Death_(play)"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Appointment with Death (play)"
+      },
+      {
+        "id": "wiki:9092317",
+        "title": "While the Light Lasts and Other Stories",
+        "authors": "Agatha Christie",
+        "year": "1997",
+        "score": 5.179072380065918,
+        "url": "https://en.wikipedia.org/wiki/While_the_Light_Lasts_and_Other_Stories",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "9092317",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/While_the_Light_Lasts_and_Other_Stories"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "While the Light Lasts and Other Stories"
+      },
+      {
+        "id": "wiki:12851145",
+        "title": "Love from a Stranger (1936 play)",
+        "authors": "",
+        "year": null,
+        "score": 4.905338287353516,
+        "url": "https://en.wikipedia.org/wiki/Love_from_a_Stranger_(1936_play)",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "12851145",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Love_from_a_Stranger_(1936_play)"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Love from a Stranger (1936 play)"
+      }
+    ],
+    "full_outer: detective mystery": [
+      {
+        "id": "wiki:9553753",
+        "title": "The Kachina Doll Mystery",
+        "authors": "Carolyn Keene",
+        "year": "1981",
+        "score": 3.956559896469116,
+        "url": "https://en.wikipedia.org/wiki/The_Kachina_Doll_Mystery",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "9553753",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/The_Kachina_Doll_Mystery"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "The Kachina Doll Mystery"
+      },
+      {
+        "id": "wiki:14182497",
+        "title": "Crime in the Kennel",
+        "authors": "Franklin W. Dixon",
+        "year": "1995",
+        "score": 3.8496265411376953,
+        "url": "https://en.wikipedia.org/wiki/Crime_in_the_Kennel",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "14182497",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Crime_in_the_Kennel"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Crime in the Kennel"
+      },
+      {
+        "id": "wiki:31557695",
+        "title": "Dr. Fell, Detective, and Other Stories",
+        "authors": "John Dickson Carr",
+        "year": "1947",
+        "score": 3.8456482887268066,
+        "url": "https://en.wikipedia.org/wiki/Dr._Fell%2C_Detective%2C_and_Other_Stories",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "31557695",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Dr._Fell%2C_Detective%2C_and_Other_Stories"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Dr. Fell, Detective, and Other Stories"
+      },
+      {
+        "id": "wiki:16686483",
+        "title": "The Last Pin",
+        "authors": "Howard Wandrei",
+        "year": "1996",
+        "score": 3.739809036254883,
+        "url": "https://en.wikipedia.org/wiki/The_Last_Pin",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "16686483",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/The_Last_Pin"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "The Last Pin"
+      },
+      {
+        "id": "wiki:60669548",
+        "title": "The Terrorist Next Door (novel)",
+        "authors": "Sheldon Siegel",
+        "year": null,
+        "score": 3.7177734375,
+        "url": "https://en.wikipedia.org/wiki/The_Terrorist_Next_Door_(novel)",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "60669548",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/The_Terrorist_Next_Door_(novel)"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "The Terrorist Next Door (novel)"
+      }
+    ],
+    "source:fadedpage": [
+      {
+        "id": "fp:20080305",
+        "title": "Peter Pond - Fur Trader and Adventurer",
+        "authors": "Innis, Harold Adams; Harold Adams Innis",
+        "year": "1930",
+        "score": 3.2627182006835938,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20080305",
+        "source": "fadedpage",
+        "fadedpage_id": "20080305",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20080506",
+        "title": "The Fragrant Minute for Every Day",
+        "authors": "Collie, Ruth; Ruth Collie",
+        "year": "1925",
+        "score": 3.2627182006835938,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20080506",
+        "source": "fadedpage",
+        "fadedpage_id": "20080506",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20081006",
+        "title": "The Mariner of St. Malo: A Chronicle of the Voyages of Jacques Cartier (Chronicles of Canada #2)",
+        "authors": "Leacock, Stephen Butler; Stephen Butler Leacock",
+        "year": "1914",
+        "score": 3.2627182006835938,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20081006",
+        "source": "fadedpage",
+        "fadedpage_id": "20081006",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20090106",
+        "title": "Doreen, The Story of a Singer",
+        "authors": "Bayly, Ada Ellen; Ada Ellen Bayly",
+        "year": "1894",
+        "score": 3.2627182006835938,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20090106",
+        "source": "fadedpage",
+        "fadedpage_id": "20090106",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      },
+      {
+        "id": "fp:20090118",
+        "title": "Fifty Hiterto Unpublished Pen-and-Ink Sketches",
+        "authors": "May, Phil; Phil May",
+        "year": "1900",
+        "score": 3.2627182006835938,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20090118",
+        "source": "fadedpage",
+        "fadedpage_id": "20090118",
+        "wiki_id": null,
+        "wiki_sources": [],
+        "wiki_match_method": "none",
+        "wiki_match_status": "unmatched",
+        "wiki_book_title": ""
+      }
+    ],
+    "source:wiki": [
+      {
+        "id": "wiki:2080",
+        "title": "A Fire Upon the Deep",
+        "authors": "Vernor Vinge",
+        "year": "1992",
+        "score": 1.133416771888733,
+        "url": "https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "2080",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "A Fire Upon the Deep"
+      },
+      {
+        "id": "wiki:2890",
+        "title": "A Wizard of Earthsea",
+        "authors": "Ursula K. Le Guin",
+        "year": null,
+        "score": 1.133416771888733,
+        "url": "https://en.wikipedia.org/wiki/A_Wizard_of_Earthsea",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "2890",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/A_Wizard_of_Earthsea"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "A Wizard of Earthsea"
+      },
+      {
+        "id": "wiki:2940",
+        "title": "And did those feet in ancient time",
+        "authors": "William Blake",
+        "year": "1808",
+        "score": 1.133416771888733,
+        "url": "https://en.wikipedia.org/wiki/And_did_those_feet_in_ancient_time",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "2940",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/And_did_those_feet_in_ancient_time"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "And did those feet in ancient time"
+      },
+      {
+        "id": "wiki:5163",
+        "title": "The World Factbook",
+        "authors": "",
+        "year": "2026",
+        "score": 1.133416771888733,
+        "url": "https://en.wikipedia.org/wiki/The_World_Factbook",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "5163",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/The_World_Factbook"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "The World Factbook"
+      },
+      {
+        "id": "wiki:15045",
+        "title": "Cosmicomics",
+        "authors": "Italo Calvino",
+        "year": "1965",
+        "score": 1.133416771888733,
+        "url": "https://en.wikipedia.org/wiki/Cosmicomics",
+        "source": "wiki",
+        "fadedpage_id": "",
+        "wiki_id": "15045",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Cosmicomics"
+        ],
+        "wiki_match_method": "none",
+        "wiki_match_status": "wiki_only",
+        "wiki_book_title": "Cosmicomics"
+      }
+    ],
+    "source:both": [
+      {
+        "id": "fp:20240302:wiki:4477165",
+        "title": "The Eternal Moment",
+        "authors": "Forster, E. M.; E. M. Forster",
+        "year": "1928",
+        "score": 4.869936943054199,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20240302",
+        "source": "both",
+        "fadedpage_id": "20240302",
+        "wiki_id": "4477165",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/The_Eternal_Moment"
+        ],
+        "wiki_match_method": "title_exact",
+        "wiki_match_status": "matched",
+        "wiki_book_title": "The Eternal Moment"
+      },
+      {
+        "id": "fp:20241107:wiki:2152",
+        "title": "All Quiet on the Western Front",
+        "authors": "Remarque, Erich Maria; Erich Maria Remarque",
+        "year": "1929",
+        "score": 4.869936943054199,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20241107",
+        "source": "both",
+        "fadedpage_id": "20241107",
+        "wiki_id": "2152",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front"
+        ],
+        "wiki_match_method": "title_exact",
+        "wiki_match_status": "matched",
+        "wiki_book_title": "All Quiet on the Western Front"
+      },
+      {
+        "id": "fp:20141106:wiki:40040201",
+        "title": "A Witness Tree",
+        "authors": "Frost, Robert; Robert Frost",
+        "year": "1942",
+        "score": 4.869936943054199,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20141106",
+        "source": "both",
+        "fadedpage_id": "20141106",
+        "wiki_id": "40040201",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/A_Witness_Tree"
+        ],
+        "wiki_match_method": "title_exact",
+        "wiki_match_status": "matched",
+        "wiki_book_title": "A Witness Tree"
+      },
+      {
+        "id": "fp:20260642:wiki:1479608",
+        "title": "Anne’s House of Dreams (Anne of Green Gables #5)",
+        "authors": "Montgomery, L. M.; L. M. Montgomery; Lucy Maud Montgomery",
+        "year": "1927",
+        "score": 4.869936943054199,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20260642",
+        "source": "both",
+        "fadedpage_id": "20260642",
+        "wiki_id": "1479608",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Anne%27s_House_of_Dreams"
+        ],
+        "wiki_match_method": "title_exact",
+        "wiki_match_status": "matched",
+        "wiki_book_title": "Anne's House of Dreams"
+      },
+      {
+        "id": "fp:20190733:wiki:12446237",
+        "title": "Penrod Jashber",
+        "authors": "Tarkington, Booth; Booth Tarkington",
+        "year": "1929",
+        "score": 4.869936943054199,
+        "url": "https://www.fadedpage.com/showbook.php?pid=20190733",
+        "source": "both",
+        "fadedpage_id": "20190733",
+        "wiki_id": "12446237",
+        "wiki_sources": [
+          "https://en.wikipedia.org/wiki/Penrod_Jashber"
+        ],
+        "wiki_match_method": "title_exact",
+        "wiki_match_status": "matched",
+        "wiki_book_title": "Penrod Jashber"
+      }
+    ]
+  }
+}

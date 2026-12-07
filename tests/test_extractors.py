@@ -59,8 +59,7 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(p['target'], 'Real & True')
 
     def test_person_and_non_writer(self):
-        p = extract_wiki(wiki_page(10, 'Alice Example', '{{Infobox writer|name=Alice Example}}\nAlice writes novels.'))
-        self.assertEqual(p['kind'], 'person')
+        self.assertIsNone(extract_wiki(wiki_page(10, 'Alice Example', '{{Infobox writer|name=Alice Example}}\nAlice writes novels.')))
         self.assertIsNone(extract_wiki(wiki_page(11, 'Someone', '{{Infobox person|occupation=footballer}}')))
 
     def test_clean_markup(self):

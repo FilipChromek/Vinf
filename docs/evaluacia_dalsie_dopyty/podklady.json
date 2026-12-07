@@ -1,0 +1,2832 @@
+{
+  "cases": [
+    {
+      "id": "author_doyle",
+      "label": "Autor: Arthur Conan Doyle",
+      "query": "Arthur Conan Doyle",
+      "structured": "authors:(arthur conan doyle)",
+      "filters": {},
+      "google": "Arthur Conan Doyle",
+      "form": {
+        "author": "Doyle, Arthur Conan"
+      },
+      "kind": "author"
+    },
+    {
+      "id": "title_hound",
+      "label": "Názov: The Hound of the Baskervilles",
+      "query": "The Hound of the Baskervilles",
+      "structured": "title:\"The Hound of the Baskervilles\"",
+      "filters": {},
+      "google": "\"The Hound of the Baskervilles\"",
+      "form": {
+        "title": "The Hound of the Baskervilles"
+      },
+      "kind": "title",
+      "expected": "The Hound of the Baskervilles"
+    },
+    {
+      "id": "title_pride",
+      "label": "Názov: Pride and Prejudice",
+      "query": "Pride and Prejudice",
+      "structured": "title:\"Pride and Prejudice\"",
+      "filters": {},
+      "google": "\"Pride and Prejudice\"",
+      "form": {
+        "title": "Pride and Prejudice"
+      },
+      "kind": "title",
+      "expected": "Pride and Prejudice"
+    },
+    {
+      "id": "title_money",
+      "label": "Názov: The Money Moon",
+      "query": "The Money Moon",
+      "structured": "title:\"The Money Moon\"",
+      "filters": {},
+      "google": "\"The Money Moon\"",
+      "form": {
+        "title": "The Money Moon"
+      },
+      "kind": "title",
+      "expected": "The Money Moon"
+    },
+    {
+      "id": "genre_scifi",
+      "label": "Kategória / žáner: science fiction",
+      "query": "science fiction",
+      "structured": "*:*",
+      "filters": {
+        "tag": "science fiction"
+      },
+      "google": "science fiction",
+      "form": {
+        "tags": "science fiction"
+      },
+      "kind": "genre"
+    },
+    {
+      "id": "year_doyle",
+      "label": "Autor + rok: Arthur Conan Doyle, 1902",
+      "query": "Arthur Conan Doyle 1902",
+      "structured": "authors:(arthur conan doyle)",
+      "filters": {
+        "year_from": 1902,
+        "year_to": 1902
+      },
+      "google": "Arthur Conan Doyle 1902",
+      "form": {
+        "author": "Doyle, Arthur Conan",
+        "pubdate": "1902"
+      },
+      "kind": "author_year"
+    },
+    {
+      "id": "range_wells",
+      "label": "Autor + interval: H. G. Wells, 1895–1898",
+      "query": "H G Wells AND (1895 OR 1896 OR 1897 OR 1898)",
+      "structured": "authors:(wells AND (herbert OR h))",
+      "filters": {
+        "year_from": 1895,
+        "year_to": 1898
+      },
+      "google": "H G Wells 1895..1898",
+      "form": {
+        "author": "Wells, H. G. (Herbert George)",
+        "pubdate": "1895-1898"
+      },
+      "kind": "author_range"
+    }
+  ],
+  "collected_at": "2026-12-07T00:06:22.916136+00:00",
+  "groups": [
+    {
+      "case": "author_doyle",
+      "engine": "old_text",
+      "median_ms": 0.15693299974373076,
+      "timings_ms": [
+        0.17792499966162723,
+        0.15235000046232017,
+        0.17398399995727232,
+        0.15693299974373076,
+        0.14657499923487194
+      ],
+      "results": [
+        {
+          "id": "20190406",
+          "title": "Edge of the Unknown",
+          "score": 39.645373399082835,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "source": "fadedpage",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "20251213",
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "score": 39.11082664577266,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "source": "fadedpage",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "20151101",
+          "title": "The Sapphire",
+          "score": 23.40157887451879,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20151101",
+          "source": "fadedpage",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        },
+        {
+          "id": "20151208",
+          "title": "The House in Lordship Lane",
+          "score": 23.40157887451879,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20151208",
+          "source": "fadedpage",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        },
+        {
+          "id": "20160234",
+          "title": "Fire Over England",
+          "score": 23.40157887451879,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160234",
+          "source": "fadedpage",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "plain_text",
+      "median_ms": 3.640175000327872,
+      "timings_ms": [
+        4.535483999461576,
+        4.590849999658531,
+        3.640175000327872,
+        3.392399999938789,
+        3.054792000511952
+      ],
+      "results": [
+        {
+          "id": "fp:20251213",
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1879",
+          "score": 3.4607925415039062,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "source": "fadedpage",
+          "fadedpage_id": "20251213",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20190406",
+          "title": "Edge of the Unknown",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1930",
+          "score": 2.161351203918457,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "source": "fadedpage",
+          "fadedpage_id": "20190406",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20250845",
+          "title": "The Maracot Deep",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 1.8552931547164917,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20250845",
+          "source": "fadedpage",
+          "fadedpage_id": "20250845",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20160532",
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 1.5876684188842773,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "source": "fadedpage",
+          "fadedpage_id": "20160532",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20151208",
+          "title": "The House in Lordship Lane",
+          "authors": "Mason, A. E. W.; A. E. W. Mason; Alfred Edward Woodley Mason",
+          "year": "1946",
+          "score": 1.1433382034301758,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20151208",
+          "source": "fadedpage",
+          "fadedpage_id": "20151208",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "full_text",
+      "median_ms": 6.624474999625818,
+      "timings_ms": [
+        6.624474999625818,
+        5.328492000444385,
+        6.835124999270192,
+        4.873916000178724,
+        7.063924000249244
+      ],
+      "results": [
+        {
+          "id": "wiki:26568688",
+          "title": "Danger! and Other Stories",
+          "authors": "Sir Arthur Conan Doyle",
+          "year": "1918",
+          "score": 9.356653213500977,
+          "url": "https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "26568688",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Danger! and Other Stories",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Sir Arthur Conan Doyle."
+        },
+        {
+          "id": "wiki:82446058",
+          "title": "Magic (Haig play)",
+          "authors": "",
+          "year": null,
+          "score": 7.958906173706055,
+          "url": "https://en.wikipedia.org/wiki/Magic_(Haig_play)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "82446058",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Magic_(Haig_play)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Magic (Haig play)",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 0,
+          "reason": "Autor podľa metadát: neuvedený. Opis uvádza Davida Haiga, nie Doyla."
+        },
+        {
+          "id": "wiki:53368024",
+          "title": "On Conan Doyle; or, The Whole Art of Storytelling",
+          "authors": "Michael Dirda",
+          "year": null,
+          "score": 7.39705753326416,
+          "url": "https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "53368024",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "On Conan Doyle; or, The Whole Art of Storytelling",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Michael Dirda."
+        },
+        {
+          "id": "wiki:15999659",
+          "title": "The Refugees (novel)",
+          "authors": "Arthur Conan Doyle",
+          "year": "1893",
+          "score": 7.388749599456787,
+          "url": "https://en.wikipedia.org/wiki/The_Refugees_(novel)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "15999659",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Refugees_(novel)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Refugees (novel)",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Arthur Conan Doyle."
+        },
+        {
+          "id": "wiki:13291838",
+          "title": "The Doings of Raffles Haw",
+          "authors": "Sir Arthur Ignatius Conan Doyle",
+          "year": null,
+          "score": 7.277778625488281,
+          "url": "https://en.wikipedia.org/wiki/The_Doings_of_Raffles_Haw",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "13291838",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Doings_of_Raffles_Haw"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Doings of Raffles Haw",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Sir Arthur Ignatius Conan Doyle."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "full_fields",
+      "median_ms": 2.3355749999609543,
+      "timings_ms": [
+        2.7889580005648895,
+        2.356840999709675,
+        2.214849999290891,
+        2.3355749999609543,
+        1.984858000469103
+      ],
+      "results": [
+        {
+          "id": "fp:20160532:wiki:553466",
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "source": "both",
+          "fadedpage_id": "20160532",
+          "wiki_id": "553466",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Case-Book_of_Sherlock_Holmes"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Case-Book of Sherlock Holmes",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20250845:wiki:5927768",
+          "title": "The Maracot Deep",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20250845",
+          "source": "both",
+          "fadedpage_id": "20250845",
+          "wiki_id": "5927768",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Maracot_Deep"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Maracot Deep",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20190406",
+          "title": "Edge of the Unknown",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1930",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "source": "fadedpage",
+          "fadedpage_id": "20190406",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20251213",
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1879",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "source": "fadedpage",
+          "fadedpage_id": "20251213",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "wiki:553460",
+          "title": "The Memoirs of Sherlock Holmes",
+          "authors": "Arthur Conan Doyle",
+          "year": "1893",
+          "score": 12.727627754211426,
+          "url": "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "553460",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Memoirs of Sherlock Holmes",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Arthur Conan Doyle."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "full_fields_faded",
+      "median_ms": 6.617141999413434,
+      "timings_ms": [
+        7.727041000180179,
+        6.980600000133563,
+        6.617141999413434,
+        6.310333000328683,
+        5.523374999938824
+      ],
+      "results": [
+        {
+          "id": "fp:20160532:wiki:553466",
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "source": "both",
+          "fadedpage_id": "20160532",
+          "wiki_id": "553466",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Case-Book_of_Sherlock_Holmes"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Case-Book of Sherlock Holmes",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20250845:wiki:5927768",
+          "title": "The Maracot Deep",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20250845",
+          "source": "both",
+          "fadedpage_id": "20250845",
+          "wiki_id": "5927768",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Maracot_Deep"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Maracot Deep",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20190406",
+          "title": "Edge of the Unknown",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1930",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "source": "fadedpage",
+          "fadedpage_id": "20190406",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20251213",
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1879",
+          "score": 12.727628707885742,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "source": "fadedpage",
+          "fadedpage_id": "20251213",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "google",
+      "collected_at": "2026-12-07T00:06:15.399253+00:00",
+      "query": "site:fadedpage.com Arthur Conan Doyle",
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+Arthur+Conan+Doyle&hl=en",
+      "no_results": false,
+      "results": [
+        {
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "rank": 1,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "rank": 2,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "title": "Edge of the Unknown",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "rank": 3,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "title": "The Maracot Deep",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20250845",
+          "rank": 4,
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "title": "The Dean's Elbow",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20260610",
+          "rank": 5,
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "faded",
+      "count": 4,
+      "form": {
+        "title": "",
+        "author": "Doyle, Arthur Conan",
+        "plang": "--",
+        "category": "--",
+        "publisher": "",
+        "pubdate": "",
+        "pcountry": "--",
+        "tags": "",
+        "bookid": "",
+        "sort": "auto"
+      },
+      "collected_at": "2026-12-07T00:06:01.962723+00:00",
+      "results": [
+        {
+          "id": "20160532",
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "rank": 1,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "20190406",
+          "title": "Edge of the Unknown",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "rank": 2,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "20250845",
+          "title": "The Maracot Deep",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20250845",
+          "rank": 3,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "20251213",
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "rank": 4,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        }
+      ]
+    },
+    {
+      "case": "title_hound",
+      "engine": "old_text",
+      "median_ms": 0.006141999620012939,
+      "timings_ms": [
+        0.009074999979929999,
+        0.006691000635328237,
+        0.0061410000853356905,
+        0.006141999620012939,
+        0.005958999281574506
+      ],
+      "results": []
+    },
+    {
+      "case": "title_hound",
+      "engine": "plain_text",
+      "median_ms": 0.42845000007218914,
+      "timings_ms": [
+        1.09935900036362,
+        0.7396580003842246,
+        0.42845000007218914,
+        0.2629919999890262,
+        0.25327500043204054
+      ],
+      "results": []
+    },
+    {
+      "case": "title_hound",
+      "engine": "full_text",
+      "median_ms": 4.103825000129291,
+      "timings_ms": [
+        3.3627920001890743,
+        4.110791999664798,
+        4.103825000129291,
+        4.6258659995146445,
+        2.457858000525448
+      ],
+      "results": [
+        {
+          "id": "wiki:62631603",
+          "title": "The Revenge of the Hound",
+          "authors": "Michael Hardwick",
+          "year": "1987",
+          "score": 8.245208740234375,
+          "url": "https://en.wikipedia.org/wiki/The_Revenge_of_the_Hound",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "62631603",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Revenge_of_the_Hound"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Revenge of the Hound",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Revenge of the Hound."
+        },
+        {
+          "id": "wiki:24723748",
+          "title": "Sherlock Holmes Was Wrong",
+          "authors": "Pierre Bayard",
+          "year": null,
+          "score": 7.562190055847168,
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_Was_Wrong",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "24723748",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Sherlock_Holmes_Was_Wrong"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Sherlock Holmes Was Wrong",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Sherlock Holmes Was Wrong."
+        },
+        {
+          "id": "wiki:30280",
+          "title": "The Hound of the Baskervilles",
+          "authors": "Arthur Conan Doyle",
+          "year": "1902",
+          "score": 6.222968578338623,
+          "url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30280",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Hound of the Baskervilles",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Hound of the Baskervilles."
+        },
+        {
+          "id": "wiki:5803735",
+          "title": "The Moor (novel)",
+          "authors": "Laurie R. King",
+          "year": "1998",
+          "score": 6.141987323760986,
+          "url": "https://en.wikipedia.org/wiki/The_Moor_(novel)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "5803735",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Moor_(novel)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Moor (novel)",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Moor (novel)."
+        },
+        {
+          "id": "wiki:553460",
+          "title": "The Memoirs of Sherlock Holmes",
+          "authors": "Arthur Conan Doyle",
+          "year": "1893",
+          "score": 4.705047607421875,
+          "url": "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "553460",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Memoirs of Sherlock Holmes",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Memoirs of Sherlock Holmes."
+        }
+      ]
+    },
+    {
+      "case": "title_hound",
+      "engine": "full_fields",
+      "median_ms": 0.6170999995447346,
+      "timings_ms": [
+        0.8540580001863418,
+        0.6667830002697883,
+        0.5517409999811207,
+        0.5858409995198599,
+        0.6170999995447346
+      ],
+      "results": [
+        {
+          "id": "wiki:30280",
+          "title": "The Hound of the Baskervilles",
+          "authors": "Arthur Conan Doyle",
+          "year": "1902",
+          "score": 12.248476028442383,
+          "url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30280",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Hound of the Baskervilles",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Hound of the Baskervilles."
+        }
+      ]
+    },
+    {
+      "case": "title_hound",
+      "engine": "full_fields_faded",
+      "median_ms": 0.6012420008119079,
+      "timings_ms": [
+        0.5659489997924538,
+        0.6385499991665711,
+        0.6012420008119079,
+        0.5681499997081119,
+        0.7835669994165073
+      ],
+      "results": []
+    },
+    {
+      "case": "title_hound",
+      "engine": "google",
+      "collected_at": "2026-12-07T00:06:34.563049+00:00",
+      "query": "site:fadedpage.com \"The Hound of the Baskervilles\"",
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+%22The+Hound+of+the+Baskervilles%22&hl=en",
+      "no_results": false,
+      "results": [
+        {
+          "title": "The Distributed Proofreaders Canada eBook of Trouble is ...",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150520",
+          "rank": 1,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Trouble is My Business."
+        },
+        {
+          "title": "Monster in Horse's Clothing aka Ed the Were Horse",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220325",
+          "rank": 2,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Monster in Horse’s Clothing [AKA Ed the Were Horse] (Mr. Ed #20)."
+        },
+        {
+          "title": "The Custom of the Country",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20170930",
+          "rank": 3,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Custom of the Country."
+        },
+        {
+          "title": "The Poet and the Lunatics—Episodes in the Life of Gabriel ...",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20230524",
+          "rank": 4,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Poet and the Lunatics—Episodes in the Life of Gabriel Gale."
+        },
+        {
+          "title": "Never Too Late",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20210840",
+          "rank": 5,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Never Too Late (Barsetshire #25)."
+        }
+      ]
+    },
+    {
+      "case": "title_hound",
+      "engine": "faded",
+      "count": 0,
+      "form": {
+        "title": "The Hound of the Baskervilles",
+        "author": "",
+        "plang": "--",
+        "category": "--",
+        "publisher": "",
+        "pubdate": "",
+        "pcountry": "--",
+        "tags": "",
+        "bookid": "",
+        "sort": "auto"
+      },
+      "collected_at": "2026-12-07T00:06:04.229004+00:00",
+      "results": []
+    },
+    {
+      "case": "title_pride",
+      "engine": "old_text",
+      "median_ms": 0.023007999516266864,
+      "timings_ms": [
+        0.02750000021478627,
+        0.024015999770199414,
+        0.023007999516266864,
+        0.022182999600772746,
+        0.021816000298713334
+      ],
+      "results": [
+        {
+          "id": "20150631",
+          "title": "Darkness at Pemberley",
+          "score": 12.186758629278955,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150631",
+          "source": "fadedpage",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Darkness at Pemberley."
+        }
+      ]
+    },
+    {
+      "case": "title_pride",
+      "engine": "plain_text",
+      "median_ms": 0.6391000006260583,
+      "timings_ms": [
+        0.8280250003736,
+        0.6391000006260583,
+        0.6838329991296632,
+        0.45457500073098345,
+        0.5091159991934546
+      ],
+      "results": [
+        {
+          "id": "fp:20150631",
+          "title": "Darkness at Pemberley",
+          "authors": "White, T. H.; T. H. White; Terence Hanbury White",
+          "year": "1932",
+          "score": 0.9888284206390381,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150631",
+          "source": "fadedpage",
+          "fadedpage_id": "20150631",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Darkness at Pemberley."
+        }
+      ]
+    },
+    {
+      "case": "title_pride",
+      "engine": "full_text",
+      "median_ms": 2.7883169996130164,
+      "timings_ms": [
+        2.886032999413146,
+        2.35290000000532,
+        2.517624999200052,
+        2.8215909997015842,
+        2.7883169996130164
+      ],
+      "results": [
+        {
+          "id": "wiki:11700518",
+          "title": "Slaphappy: Pride, Prejudice, and Professional Wrestling",
+          "authors": "Thomas Hackett",
+          "year": "2006",
+          "score": 6.432068824768066,
+          "url": "https://en.wikipedia.org/wiki/Slaphappy%3A_Pride%2C_Prejudice%2C_and_Professional_Wrestling",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "11700518",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Slaphappy%3A_Pride%2C_Prejudice%2C_and_Professional_Wrestling"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Slaphappy: Pride, Prejudice, and Professional Wrestling",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Slaphappy: Pride, Prejudice, and Professional Wrestling."
+        },
+        {
+          "id": "wiki:51050141",
+          "title": "Ivory and Bone",
+          "authors": "Julie Eshbaugh",
+          "year": "2016",
+          "score": 5.213104248046875,
+          "url": "https://en.wikipedia.org/wiki/Ivory_and_Bone",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "51050141",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Ivory_and_Bone"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Ivory and Bone",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Ivory and Bone."
+        },
+        {
+          "id": "wiki:25496585",
+          "title": "Pride and Prejudice and Zombies: Dawn of the Dreadfuls",
+          "authors": "Steve Hockensmith",
+          "year": "2010",
+          "score": 5.1440558433532715,
+          "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "25496585",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Pride and Prejudice and Zombies: Dawn of the Dreadfuls",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Pride and Prejudice and Zombies: Dawn of the Dreadfuls."
+        },
+        {
+          "id": "wiki:67733934",
+          "title": "Pride and Prejudice* (*sort of)",
+          "authors": "",
+          "year": null,
+          "score": 4.395686149597168,
+          "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "67733934",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Pride and Prejudice* (*sort of)",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Pride and Prejudice* (*sort of)."
+        },
+        {
+          "id": "wiki:22218319",
+          "title": "Pride and Prejudice and Zombies",
+          "authors": "Seth Grahame-Smith; Jane Austen",
+          "year": null,
+          "score": 3.998615026473999,
+          "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "22218319",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Pride and Prejudice and Zombies",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Pride and Prejudice and Zombies."
+        }
+      ]
+    },
+    {
+      "case": "title_pride",
+      "engine": "full_fields",
+      "median_ms": 0.9888079994198051,
+      "timings_ms": [
+        1.225033000082476,
+        0.9888079994198051,
+        1.0558160001892247,
+        0.9096079993469175,
+        0.9737749996929779
+      ],
+      "results": [
+        {
+          "id": "wiki:24162",
+          "title": "Pride and Prejudice",
+          "authors": "Jane Austen",
+          "year": "1813",
+          "score": 12.966105461120605,
+          "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "24162",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Pride and Prejudice",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: Pride and Prejudice."
+        },
+        {
+          "id": "wiki:67733934",
+          "title": "Pride and Prejudice* (*sort of)",
+          "authors": "",
+          "year": null,
+          "score": 10.043502807617188,
+          "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "67733934",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Pride and Prejudice* (*sort of)",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Pride and Prejudice* (*sort of)."
+        },
+        {
+          "id": "wiki:22218319",
+          "title": "Pride and Prejudice and Zombies",
+          "authors": "Seth Grahame-Smith; Jane Austen",
+          "year": null,
+          "score": 10.043502807617188,
+          "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "22218319",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Pride and Prejudice and Zombies",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Pride and Prejudice and Zombies."
+        },
+        {
+          "id": "wiki:25496585",
+          "title": "Pride and Prejudice and Zombies: Dawn of the Dreadfuls",
+          "authors": "Steve Hockensmith",
+          "year": "2010",
+          "score": 7.485984802246094,
+          "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "25496585",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Pride and Prejudice and Zombies: Dawn of the Dreadfuls",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Pride and Prejudice and Zombies: Dawn of the Dreadfuls."
+        }
+      ]
+    },
+    {
+      "case": "title_pride",
+      "engine": "full_fields_faded",
+      "median_ms": 1.2636250003197347,
+      "timings_ms": [
+        1.3169750000088243,
+        1.2636250003197347,
+        0.9679080003479612,
+        1.1897419999513659,
+        2.6404579994050437
+      ],
+      "results": []
+    },
+    {
+      "case": "title_pride",
+      "engine": "google",
+      "collected_at": "2026-12-07T00:06:53.254097+00:00",
+      "query": "site:fadedpage.com \"Pride and Prejudice\"",
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+%22Pride+and+Prejudice%22&hl=en",
+      "no_results": false,
+      "results": [
+        {
+          "title": "Darkness at Pemberley",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150631",
+          "rank": 1,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Darkness at Pemberley."
+        },
+        {
+          "title": "Jane Austen",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20210733",
+          "rank": 2,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Jane Austen."
+        },
+        {
+          "title": "The Distributed Proofreaders Canada eBook of Mr. Bennett And ...",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20120731",
+          "rank": 3,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Mr. Bennett and Mrs. Brown."
+        },
+        {
+          "title": "The Distributed Proofreaders Canada eBook of A Room ...",
+          "url": "https://www.fadedpage.com/showbook.php?pid=201410N3",
+          "rank": 4,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: A Room of One's Own."
+        },
+        {
+          "title": "The Common Reader, First Series",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20180415",
+          "rank": 5,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Common Reader, First Series."
+        }
+      ]
+    },
+    {
+      "case": "title_pride",
+      "engine": "faded",
+      "count": 0,
+      "form": {
+        "title": "Pride and Prejudice",
+        "author": "",
+        "plang": "--",
+        "category": "--",
+        "publisher": "",
+        "pubdate": "",
+        "pcountry": "--",
+        "tags": "",
+        "bookid": "",
+        "sort": "auto"
+      },
+      "collected_at": "2026-12-07T00:06:06.732687+00:00",
+      "results": []
+    },
+    {
+      "case": "title_money",
+      "engine": "old_text",
+      "median_ms": 0.22751699998480035,
+      "timings_ms": [
+        0.22751699998480035,
+        0.31368400050268974,
+        0.3132249994450831,
+        0.10954199933621567,
+        0.09615900034987135
+      ],
+      "results": [
+        {
+          "id": "20141039",
+          "title": "The Money Moon, A Romance",
+          "score": 8.104809413511573,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "source": "fadedpage",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Money Moon, A Romance."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "plain_text",
+      "median_ms": 0.4761159998452058,
+      "timings_ms": [
+        0.9518670003672014,
+        0.6312169998636818,
+        0.4761159998452058,
+        0.45191700064606266,
+        0.43724999977712287
+      ],
+      "results": [
+        {
+          "id": "fp:20141039",
+          "title": "The Money Moon, A Romance",
+          "authors": "Farnol, John Jeffery; John Jeffery Farnol",
+          "year": "1911",
+          "score": 0.839260995388031,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "source": "fadedpage",
+          "fadedpage_id": "20141039",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Money Moon, A Romance."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "full_text",
+      "median_ms": 3.0776169996897806,
+      "timings_ms": [
+        3.6430159998417366,
+        3.223824999622593,
+        3.0776169996897806,
+        2.719749999414489,
+        2.7821749999930034
+      ],
+      "results": [
+        {
+          "id": "wiki:59834",
+          "title": "The Man Who Sold the Moon",
+          "authors": "Robert A. Heinlein",
+          "year": "1950",
+          "score": 2.9589638710021973,
+          "url": "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "59834",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Man Who Sold the Moon",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Man Who Sold the Moon."
+        },
+        {
+          "id": "wiki:60219972",
+          "title": "Luna: Moon Rising",
+          "authors": "Ian McDonald",
+          "year": "2019",
+          "score": 2.916898012161255,
+          "url": "https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "60219972",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Luna: Moon Rising",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: Luna: Moon Rising."
+        },
+        {
+          "id": "wiki:2132388",
+          "title": "The Khaki Mafia",
+          "authors": "Robin Moore",
+          "year": null,
+          "score": 2.8690578937530518,
+          "url": "https://en.wikipedia.org/wiki/The_Khaki_Mafia",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "2132388",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Khaki_Mafia"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Khaki Mafia",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Khaki Mafia."
+        },
+        {
+          "id": "wiki:245137",
+          "title": "From the Earth to the Moon",
+          "authors": "Jules Verne",
+          "year": "1865",
+          "score": 2.5314695835113525,
+          "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "245137",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "From the Earth to the Moon",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: From the Earth to the Moon."
+        },
+        {
+          "id": "wiki:73575926",
+          "title": "The Old Man and the Old Moon",
+          "authors": "",
+          "year": null,
+          "score": 2.501987934112549,
+          "url": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Old_Moon",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "73575926",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Old_Moon"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Old Man and the Old Moon",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Old Man and the Old Moon."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "full_fields",
+      "median_ms": 0.7814580003469018,
+      "timings_ms": [
+        1.140884000051301,
+        0.8890750004866277,
+        0.7814580003469018,
+        0.6897000002936693,
+        0.707117000274593
+      ],
+      "results": [
+        {
+          "id": "fp:20141039",
+          "title": "The Money Moon, A Romance",
+          "authors": "Farnol, John Jeffery; John Jeffery Farnol",
+          "year": "1911",
+          "score": 7.331872463226318,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "source": "fadedpage",
+          "fadedpage_id": "20141039",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Money Moon, A Romance."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "full_fields_faded",
+      "median_ms": 0.7688089999646763,
+      "timings_ms": [
+        0.7188500003394438,
+        0.7688089999646763,
+        0.8465419996355195,
+        0.6977659995754948,
+        0.7802669997545308
+      ],
+      "results": [
+        {
+          "id": "fp:20141039",
+          "title": "The Money Moon, A Romance",
+          "authors": "Farnol, John Jeffery; John Jeffery Farnol",
+          "year": "1911",
+          "score": 7.331872463226318,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "source": "fadedpage",
+          "fadedpage_id": "20141039",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Money Moon, A Romance."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "google",
+      "collected_at": "2026-12-07T00:07:11.926351+00:00",
+      "query": "site:fadedpage.com \"The Money Moon\"",
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+%22The+Money+Moon%22&hl=en",
+      "no_results": false,
+      "results": [
+        {
+          "title": "The Money Moon, A Romance",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "rank": 1,
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Money Moon, A Romance."
+        },
+        {
+          "title": "Downloads for The Money Moon, A Romance",
+          "url": "https://www.fadedpage.com/download-trend-chart.php?pid=20141039",
+          "rank": 2,
+          "relevant": 0,
+          "reason": "Všeobecná stránka alebo štatistika sťahovania, nie detail konkrétneho hľadaného diela."
+        },
+        {
+          "title": "My Lord of Wrybourne",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20121242",
+          "rank": 3,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: My Lord of Wrybourne."
+        },
+        {
+          "title": "The Man of Destiny",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20191106",
+          "rank": 4,
+          "relevant": 0,
+          "reason": "Iné dielo; názov: The Man of Destiny."
+        },
+        {
+          "title": "All Books: fadedpage.com",
+          "url": "https://www.fadedpage.com/allbooks.php?range=2750&n=9140",
+          "rank": 5,
+          "relevant": 0,
+          "reason": "Všeobecná stránka alebo štatistika sťahovania, nie detail konkrétneho hľadaného diela."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "faded",
+      "count": 1,
+      "form": {
+        "title": "The Money Moon",
+        "author": "",
+        "plang": "--",
+        "category": "--",
+        "publisher": "",
+        "pubdate": "",
+        "pcountry": "--",
+        "tags": "",
+        "bookid": "",
+        "sort": "auto"
+      },
+      "collected_at": "2026-12-07T00:06:09.002335+00:00",
+      "results": [
+        {
+          "id": "20141039",
+          "title": "The Money Moon, A Romance",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "rank": 1,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Hľadané dielo; názov: The Money Moon, A Romance."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "old_text",
+      "median_ms": 2.9066580000289832,
+      "timings_ms": [
+        3.2815750000736443,
+        2.951849999590195,
+        2.9066580000289832,
+        2.906384000198159,
+        2.90344999939407
+      ],
+      "results": [
+        {
+          "id": "20240315",
+          "title": "Chessboard Planet",
+          "score": 16.80890606004168,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20240315",
+          "source": "fadedpage",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: science fiction."
+        },
+        {
+          "id": "20160726",
+          "title": "Tarnished Utopia",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160726",
+          "source": "fadedpage",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "20220460",
+          "title": "Brains for Bricks",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220460",
+          "source": "fadedpage",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        },
+        {
+          "id": "20220469",
+          "title": "Lilies of Life",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220469",
+          "source": "fadedpage",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        },
+        {
+          "id": "20220475",
+          "title": "\"Seaward!\"",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220475",
+          "source": "fadedpage",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "plain_text",
+      "median_ms": 1.1226409997107112,
+      "timings_ms": [
+        1.5962829993441119,
+        1.1820419995274278,
+        1.085975000023609,
+        1.1226409997107112,
+        1.0860660004254896
+      ],
+      "results": [
+        {
+          "id": "fp:20150544",
+          "title": "Three Go Back",
+          "authors": "Mitchell, J. Leslie; J. Leslie Mitchell",
+          "year": "1932",
+          "score": 1.5069892406463623,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150544",
+          "source": "fadedpage",
+          "fadedpage_id": "20150544",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "fp:20210638",
+          "title": "The Head Hunters",
+          "authors": "Slone, Ralph William; Ralph William Slone",
+          "year": "1952",
+          "score": 1.4591360092163086,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20210638",
+          "source": "fadedpage",
+          "fadedpage_id": "20210638",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        },
+        {
+          "id": "fp:20210524",
+          "title": "The Star Dummy",
+          "authors": "White, William Anthony Parker; William Anthony Parker White",
+          "year": "1952",
+          "score": 1.4155699014663696,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20210524",
+          "source": "fadedpage",
+          "fadedpage_id": "20210524",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        },
+        {
+          "id": "fp:20150257",
+          "title": "The God Box",
+          "authors": "Wandrei, Howard Elmer; Howard Elmer Wandrei",
+          "year": "1934",
+          "score": 1.2462751865386963,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150257",
+          "source": "fadedpage",
+          "fadedpage_id": "20150257",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "fp:20200414",
+          "title": "Arizona Zone « A » (O.S.S. 117)",
+          "authors": "Bruce, Jean; Jean Bruce",
+          "year": "1959",
+          "score": 1.1147024631500244,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20200414",
+          "source": "fadedpage",
+          "fadedpage_id": "20200414",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "full_text",
+      "median_ms": 3.1467329999941285,
+      "timings_ms": [
+        3.5998420007672394,
+        3.1467329999941285,
+        3.1950419997883728,
+        2.7588000002651825,
+        2.7230499999859603
+      ],
+      "results": [
+        {
+          "id": "wiki:14185891",
+          "title": "Hilldiggers",
+          "authors": "Neal Asher",
+          "year": "2007",
+          "score": 3.9566290378570557,
+          "url": "https://en.wikipedia.org/wiki/Hilldiggers",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "14185891",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Hilldiggers"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Hilldiggers",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: Science fiction."
+        },
+        {
+          "id": "wiki:30523570",
+          "title": "Fine Prey",
+          "authors": "Scott Westerfeld",
+          "year": "1998",
+          "score": 3.8601837158203125,
+          "url": "https://en.wikipedia.org/wiki/Fine_Prey",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30523570",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Fine_Prey"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Fine Prey",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: Science fiction."
+        },
+        {
+          "id": "wiki:30523683",
+          "title": "Evolution's Darling",
+          "authors": "Scott Westerfeld",
+          "year": "2000",
+          "score": 3.8150768280029297,
+          "url": "https://en.wikipedia.org/wiki/Evolution%27s_Darling",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30523683",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Evolution%27s_Darling"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Evolution's Darling",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: Science fiction."
+        },
+        {
+          "id": "wiki:76400258",
+          "title": "Locating Science Fiction",
+          "authors": "Andrew Milner",
+          "year": "2012",
+          "score": 3.7337889671325684,
+          "url": "https://en.wikipedia.org/wiki/Locating_Science_Fiction",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "76400258",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Locating_Science_Fiction"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Locating Science Fiction",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Literárna kritika o science fiction, nie beletria tohto žánru."
+        },
+        {
+          "id": "wiki:67539614",
+          "title": "Persephone Station",
+          "authors": "Stina Leicht",
+          "year": null,
+          "score": 3.729985475540161,
+          "url": "https://en.wikipedia.org/wiki/Persephone_Station",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "67539614",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Persephone_Station"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Persephone Station",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: Science fiction."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "full_fields",
+      "median_ms": 1.2748999997711508,
+      "timings_ms": [
+        1.5121330006877542,
+        1.2748999997711508,
+        1.2023910003335914,
+        1.16334199992707,
+        1.290666000386409
+      ],
+      "results": [
+        {
+          "id": "fp:20240302:wiki:4477165",
+          "title": "The Eternal Moment",
+          "authors": "Forster, E. M.; E. M. Forster",
+          "year": "1928",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20240302",
+          "source": "both",
+          "fadedpage_id": "20240302",
+          "wiki_id": "4477165",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Eternal_Moment"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Eternal Moment",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fantasy, fiction, science fiction, short stories."
+        },
+        {
+          "id": "fp:20130220:wiki:1714932",
+          "title": "The Nameless City",
+          "authors": "Lovecraft, Howard Phillips; Howard Phillips Lovecraft",
+          "year": "1938",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20130220",
+          "source": "both",
+          "fadedpage_id": "20130220",
+          "wiki_id": "1714932",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Nameless_City"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Nameless City",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "fp:20170626:wiki:3120479",
+          "title": "From Gustible's Planet",
+          "authors": "Linebarger, Paul Myron Anthony; Paul Myron Anthony Linebarger",
+          "year": "1962",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20170626",
+          "source": "both",
+          "fadedpage_id": "20170626",
+          "wiki_id": "3120479",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Rediscovery_of_Man"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Rediscovery of Man",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: science fiction, short story."
+        },
+        {
+          "id": "fp:20141232:wiki:205004",
+          "title": "That Hideous Strength (Space Trilogy #3)",
+          "authors": "Lewis, C. S.; C. S. Lewis; Clive Staples Lewis",
+          "year": "1945",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141232",
+          "source": "both",
+          "fadedpage_id": "20141232",
+          "wiki_id": "205004",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/That_Hideous_Strength"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "That Hideous Strength",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "fp:20230440:wiki:17037619",
+          "title": "Who Goes There?",
+          "authors": "Campbell, John W., Jr.; John W., Jr. Campbell",
+          "year": "1938",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20230440",
+          "source": "both",
+          "fadedpage_id": "20230440",
+          "wiki_id": "17037619",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Who_Goes_There%3F_(collection)"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "Who Goes There? (collection)",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "full_fields_faded",
+      "median_ms": 1.2175170004411484,
+      "timings_ms": [
+        2.4793080001472845,
+        1.8522170003052452,
+        1.2175170004411484,
+        1.068741999915801,
+        1.0351000000810018
+      ],
+      "results": [
+        {
+          "id": "fp:20240302:wiki:4477165",
+          "title": "The Eternal Moment",
+          "authors": "Forster, E. M.; E. M. Forster",
+          "year": "1928",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20240302",
+          "source": "both",
+          "fadedpage_id": "20240302",
+          "wiki_id": "4477165",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Eternal_Moment"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Eternal Moment",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fantasy, fiction, science fiction, short stories."
+        },
+        {
+          "id": "fp:20130220:wiki:1714932",
+          "title": "The Nameless City",
+          "authors": "Lovecraft, Howard Phillips; Howard Phillips Lovecraft",
+          "year": "1938",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20130220",
+          "source": "both",
+          "fadedpage_id": "20130220",
+          "wiki_id": "1714932",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Nameless_City"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Nameless City",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "fp:20170626:wiki:3120479",
+          "title": "From Gustible's Planet",
+          "authors": "Linebarger, Paul Myron Anthony; Paul Myron Anthony Linebarger",
+          "year": "1962",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20170626",
+          "source": "both",
+          "fadedpage_id": "20170626",
+          "wiki_id": "3120479",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Rediscovery_of_Man"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "The Rediscovery of Man",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: science fiction, short story."
+        },
+        {
+          "id": "fp:20141232:wiki:205004",
+          "title": "That Hideous Strength (Space Trilogy #3)",
+          "authors": "Lewis, C. S.; C. S. Lewis; Clive Staples Lewis",
+          "year": "1945",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141232",
+          "source": "both",
+          "fadedpage_id": "20141232",
+          "wiki_id": "205004",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/That_Hideous_Strength"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "That Hideous Strength",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "fp:20230440:wiki:17037619",
+          "title": "Who Goes There?",
+          "authors": "Campbell, John W., Jr.; John W., Jr. Campbell",
+          "year": "1938",
+          "score": 1.0,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20230440",
+          "source": "both",
+          "fadedpage_id": "20230440",
+          "wiki_id": "17037619",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Who_Goes_There%3F_(collection)"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "Who Goes There? (collection)",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "google",
+      "collected_at": "2026-12-07T00:07:30.771916+00:00",
+      "query": "site:fadedpage.com science fiction",
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+science+fiction&hl=en",
+      "no_results": false,
+      "results": [
+        {
+          "title": "The Cosmic Flame",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20230848",
+          "rank": 1,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "title": "Space-Wolf",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20200514",
+          "rank": 2,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        },
+        {
+          "title": "Cataclysm!",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20211125",
+          "rank": 3,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "title": "Earth Asunder!",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220851",
+          "rank": 4,
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        },
+        {
+          "title": "Faded Page",
+          "url": "https://www.fadedpage.com/",
+          "rank": 5,
+          "relevant": 0,
+          "reason": "Všeobecná stránka alebo štatistika sťahovania, nie detail konkrétneho hľadaného diela."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "faded",
+      "count": 640,
+      "form": {
+        "title": "",
+        "author": "",
+        "plang": "--",
+        "category": "--",
+        "publisher": "",
+        "pubdate": "",
+        "pcountry": "--",
+        "tags": "science fiction",
+        "bookid": "",
+        "sort": "auto"
+      },
+      "collected_at": "2026-12-07T00:06:11.692949+00:00",
+      "results": [
+        {
+          "id": "20241219",
+          "title": "The Robot Rocket—A Tom Corbett Space Cadet Adventure",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20241219",
+          "rank": 1,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, young adult, film/TV adaptation."
+        },
+        {
+          "id": "20190209",
+          "title": "Venus Mines, Incorporated",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190209",
+          "rank": 2,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction."
+        },
+        {
+          "id": "20251029",
+          "title": "After Worlds Collide",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251029",
+          "rank": 3,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, dystopia, science fiction."
+        },
+        {
+          "id": "20200918",
+          "title": "The Man Higher Up",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20200918",
+          "rank": 4,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, science fiction, short story."
+        },
+        {
+          "id": "20250227",
+          "title": "When Worlds Collide",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20250227",
+          "rank": 5,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Žáner podľa metadát: fiction, dystopia, science fiction, film/TV adaptation."
+        }
+      ]
+    },
+    {
+      "case": "year_doyle",
+      "engine": "old_text",
+      "median_ms": 0.21514199943339918,
+      "timings_ms": [
+        0.23338299979513977,
+        0.21404099970823154,
+        0.21055800061731134,
+        0.21780000042781467,
+        0.21514199943339918
+      ],
+      "results": []
+    },
+    {
+      "case": "year_doyle",
+      "engine": "plain_text",
+      "median_ms": 0.4540250001809909,
+      "timings_ms": [
+        0.630208000075072,
+        0.4827169996133307,
+        0.3464999999778229,
+        0.4540250001809909,
+        0.3961829997933819
+      ],
+      "results": []
+    },
+    {
+      "case": "year_doyle",
+      "engine": "full_text",
+      "median_ms": 1.6875829996934044,
+      "timings_ms": [
+        2.27819100018678,
+        2.165442000659823,
+        1.6875829996934044,
+        1.4715249999426305,
+        1.6257999996014405
+      ],
+      "results": [
+        {
+          "id": "wiki:6000895",
+          "title": "The Great Boer War",
+          "authors": "Arthur Conan Doyle",
+          "year": "1900",
+          "score": 7.663079261779785,
+          "url": "https://en.wikipedia.org/wiki/The_Great_Boer_War",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "6000895",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Great_Boer_War"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Great Boer War",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 0,
+          "reason": "Autor: Arthur Conan Doyle; uložený rok diela: 1900."
+        },
+        {
+          "id": "wiki:553460",
+          "title": "The Memoirs of Sherlock Holmes",
+          "authors": "Arthur Conan Doyle",
+          "year": "1893",
+          "score": 4.6026434898376465,
+          "url": "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "553460",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Memoirs of Sherlock Holmes",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 0,
+          "reason": "Autor: Arthur Conan Doyle; uložený rok diela: 1893."
+        },
+        {
+          "id": "wiki:30280",
+          "title": "The Hound of the Baskervilles",
+          "authors": "Arthur Conan Doyle",
+          "year": "1902",
+          "score": 3.8747873306274414,
+          "url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30280",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Hound of the Baskervilles",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Autor: Arthur Conan Doyle; uložený rok diela: 1902."
+        },
+        {
+          "id": "wiki:2179536",
+          "title": "The Sittaford Mystery",
+          "authors": "Agatha Christie",
+          "year": "1931",
+          "score": 2.5149946212768555,
+          "url": "https://en.wikipedia.org/wiki/The_Sittaford_Mystery",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "2179536",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Sittaford_Mystery"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Sittaford Mystery",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Autor: Agatha Christie; uložený rok diela: 1931."
+        }
+      ]
+    },
+    {
+      "case": "year_doyle",
+      "engine": "full_fields",
+      "median_ms": 1.4493409998976858,
+      "timings_ms": [
+        7.035692000499694,
+        2.7831839997816132,
+        1.4003000005686772,
+        1.4493409998976858,
+        1.2347500005489565
+      ],
+      "results": [
+        {
+          "id": "wiki:30280",
+          "title": "The Hound of the Baskervilles",
+          "authors": "Arthur Conan Doyle",
+          "year": "1902",
+          "score": 12.727627754211426,
+          "url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30280",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Hound of the Baskervilles",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor: Arthur Conan Doyle; uložený rok diela: 1902."
+        }
+      ]
+    },
+    {
+      "case": "year_doyle",
+      "engine": "full_fields_faded",
+      "median_ms": 1.188365999951202,
+      "timings_ms": [
+        1.5217579993986874,
+        1.3406250000116415,
+        1.0060409995276132,
+        1.188365999951202,
+        1.0498589999770047
+      ],
+      "results": []
+    },
+    {
+      "case": "year_doyle",
+      "engine": "google",
+      "collected_at": "2026-12-07T00:07:44.947277+00:00",
+      "query": "site:fadedpage.com Arthur Conan Doyle 1902",
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+Arthur+Conan+Doyle+1902&hl=en",
+      "no_results": true,
+      "results": []
+    },
+    {
+      "case": "year_doyle",
+      "engine": "faded",
+      "count": 0,
+      "form": {
+        "title": "",
+        "author": "Doyle, Arthur Conan",
+        "plang": "--",
+        "category": "--",
+        "publisher": "",
+        "pubdate": "1902",
+        "pcountry": "--",
+        "tags": "",
+        "bookid": "",
+        "sort": "auto"
+      },
+      "collected_at": "2026-12-07T00:06:13.940651+00:00",
+      "results": []
+    },
+    {
+      "case": "range_wells",
+      "engine": "old_text",
+      "unsupported": true,
+      "results": []
+    },
+    {
+      "case": "range_wells",
+      "engine": "plain_text",
+      "median_ms": 0.6672419995084056,
+      "timings_ms": [
+        1.263991999621794,
+        0.6724670001858613,
+        0.6672419995084056,
+        0.6458839998231269,
+        0.5883170006200089
+      ],
+      "results": [
+        {
+          "id": "fp:20190126",
+          "title": "Select Conversations with an Uncle",
+          "authors": "Wells, H. G.; H. G. Wells; Herbert George Wells",
+          "year": "1895",
+          "score": 2.1121225357055664,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190126",
+          "source": "fadedpage",
+          "fadedpage_id": "20190126",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "disabled",
+          "wiki_book_title": "",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "full_text",
+      "median_ms": 2.8219590003573103,
+      "timings_ms": [
+        2.8219590003573103,
+        2.5967340006900486,
+        2.5609829999666545,
+        5.92102500013425,
+        3.726340999492095
+      ],
+      "results": [
+        {
+          "id": "wiki:22359149",
+          "title": "The Plattner Story and Others",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 8.732139587402344,
+          "url": "https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "22359149",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Plattner Story and Others",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok: 1897 podľa úvodu článku; číselné pole year chýba, preto ho filter rokov nevie použiť."
+        },
+        {
+          "id": "wiki:44658612",
+          "title": "Sir George Tressady",
+          "authors": "Mary Augusta Ward",
+          "year": "1896",
+          "score": 7.864931106567383,
+          "url": "https://en.wikipedia.org/wiki/Sir_George_Tressady",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "44658612",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Sir_George_Tressady"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Sir George Tressady",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 0,
+          "reason": "Autor: Mary Augusta Ward; rok: 1896 podľa metadát diela."
+        },
+        {
+          "id": "wiki:11465655",
+          "title": "Tales of Space and Time",
+          "authors": "H. G. Wells",
+          "year": "1899",
+          "score": 7.724596977233887,
+          "url": "https://en.wikipedia.org/wiki/Tales_of_Space_and_Time",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "11465655",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Tales_of_Space_and_Time"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Tales of Space and Time",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 0,
+          "reason": "Autor: H. G. Wells; rok: 1899 podľa metadát diela."
+        },
+        {
+          "id": "wiki:20686542",
+          "title": "The Star (Wells short story)",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 7.501228332519531,
+          "url": "https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "20686542",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Star (Wells short story)",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok: 1897 podľa úvodu článku; číselné pole year chýba, preto ho filter rokov nevie použiť."
+        },
+        {
+          "id": "wiki:3907280",
+          "title": "The Stolen Bacillus and Other Incidents",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 6.810900688171387,
+          "url": "https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "3907280",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Stolen Bacillus and Other Incidents",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok: 1895 podľa úvodu článku; číselné pole year chýba, preto ho filter rokov nevie použiť."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "full_fields",
+      "median_ms": 1.456674999644747,
+      "timings_ms": [
+        1.794924999558134,
+        1.456674999644747,
+        1.3059750008324045,
+        1.2395160001688055,
+        1.7699919999358826
+      ],
+      "results": [
+        {
+          "id": "fp:20190126:wiki:36545807",
+          "title": "Select Conversations with an Uncle",
+          "authors": "Wells, H. G.; H. G. Wells; Herbert George Wells",
+          "year": "1895",
+          "score": 9.058192253112793,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190126",
+          "source": "both",
+          "fadedpage_id": "20190126",
+          "wiki_id": "36545807",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Select_Conversations_with_an_Uncle"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "Select Conversations with an Uncle",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela."
+        },
+        {
+          "id": "wiki:26953328",
+          "title": "The Wonderful Visit",
+          "authors": "H. G. Wells",
+          "year": "1895",
+          "score": 7.292505741119385,
+          "url": "https://en.wikipedia.org/wiki/The_Wonderful_Visit",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "26953328",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Wonderful_Visit"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Wonderful Visit",
+          "rank": 2,
+          "original_rank": 2,
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok: 1895 podľa metadát diela."
+        },
+        {
+          "id": "wiki:5976174",
+          "title": "The Wheels of Chance",
+          "authors": "H. G. Wells",
+          "year": "1896",
+          "score": 7.292505741119385,
+          "url": "https://en.wikipedia.org/wiki/The_Wheels_of_Chance",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "5976174",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Wheels_of_Chance"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Wheels of Chance",
+          "rank": 3,
+          "original_rank": 3,
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok: 1896 podľa metadát diela."
+        },
+        {
+          "id": "wiki:32446844",
+          "title": "Fighters from Mars",
+          "authors": "H. G. Wells",
+          "year": "1897",
+          "score": 7.292505741119385,
+          "url": "https://en.wikipedia.org/wiki/Fighters_from_Mars",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "32446844",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Fighters_from_Mars"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Fighters from Mars",
+          "rank": 4,
+          "original_rank": 4,
+          "relevant": 0,
+          "reason": "Neautorizovaná upravená verzia Wellsovho diela. Infobox uvádza Wellsa a rok 1897, ale pri požiadavke na pôvodné diela ju nepočítam."
+        },
+        {
+          "id": "wiki:47500716",
+          "title": "The Plattner Story",
+          "authors": "H. G. Wells",
+          "year": "1896",
+          "score": 7.292505741119385,
+          "url": "https://en.wikipedia.org/wiki/The_Plattner_Story",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "47500716",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Plattner_Story"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Plattner Story",
+          "rank": 5,
+          "original_rank": 5,
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok: 1896 podľa metadát diela."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "full_fields_faded",
+      "median_ms": 1.3906750000387547,
+      "timings_ms": [
+        1.2079830003131065,
+        1.388841999869328,
+        1.437699999769393,
+        2.176349999899685,
+        1.3906750000387547
+      ],
+      "results": [
+        {
+          "id": "fp:20190126:wiki:36545807",
+          "title": "Select Conversations with an Uncle",
+          "authors": "Wells, H. G.; H. G. Wells; Herbert George Wells",
+          "year": "1895",
+          "score": 9.058192253112793,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190126",
+          "source": "both",
+          "fadedpage_id": "20190126",
+          "wiki_id": "36545807",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Select_Conversations_with_an_Uncle"
+          ],
+          "wiki_match_method": "title_exact",
+          "wiki_match_status": "matched",
+          "wiki_book_title": "Select Conversations with an Uncle",
+          "rank": 1,
+          "original_rank": 1,
+          "relevant": 1,
+          "reason": "Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "google",
+      "collected_at": "2026-12-07T00:07:59.090311+00:00",
+      "query": "site:fadedpage.com H G Wells 1895..1898",
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+H+G+Wells+1895..1898&hl=en",
+      "no_results": true,
+      "results": []
+    },
+    {
+      "case": "range_wells",
+      "engine": "faded",
+      "count": 1,
+      "form": {
+        "title": "",
+        "author": "Wells, H. G. (Herbert George)",
+        "plang": "--",
+        "category": "--",
+        "publisher": "",
+        "pubdate": "1895-1898",
+        "pcountry": "--",
+        "tags": "",
+        "bookid": "",
+        "sort": "auto"
+      },
+      "collected_at": "2026-12-07T00:06:16.399826+00:00",
+      "results": [
+        {
+          "id": "20190126",
+          "title": "Select Conversations with an Uncle",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190126",
+          "rank": 1,
+          "source": "fadedpage",
+          "relevant": 1,
+          "reason": "Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela."
+        }
+      ]
+    }
+  ]
+}

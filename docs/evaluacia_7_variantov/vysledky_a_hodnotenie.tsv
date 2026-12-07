@@ -1,0 +1,178 @@
+﻿case	engine	rank	title	url	relevant	reason	document_id
+author_doyle	old	1	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	1	Autor podľa metadát: Doyle, Arthur Conan.	20190406
+author_doyle	old	2	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	1	Autor podľa metadát: Doyle, Arthur Conan.	20251213
+author_doyle	old	3	The Sapphire	https://www.fadedpage.com/showbook.php?pid=20151101	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	20151101
+author_doyle	old	4	The House in Lordship Lane	https://www.fadedpage.com/showbook.php?pid=20151208	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	20151208
+author_doyle	old	5	Fire Over England	https://www.fadedpage.com/showbook.php?pid=20160234	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	20160234
+author_doyle	full	1	Danger! and Other Stories	https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories	1	Autor podľa metadát: Sir Arthur Conan Doyle.	wiki:26568688
+author_doyle	full	2	Magic (Haig play)	https://en.wikipedia.org/wiki/Magic_(Haig_play)	0	Autor podľa metadát: neuvedený.	wiki:82446058
+author_doyle	full	3	On Conan Doyle; or, The Whole Art of Storytelling	https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling	0	Autor podľa metadát: Michael Dirda.	wiki:53368024
+author_doyle	full	4	The Refugees (novel)	https://en.wikipedia.org/wiki/The_Refugees_(novel)	1	Autor podľa metadát: Arthur Conan Doyle.	wiki:15999659
+author_doyle	full	5	The Doings of Raffles Haw	https://en.wikipedia.org/wiki/The_Doings_of_Raffles_Haw	1	Autor podľa metadát: Sir Arthur Ignatius Conan Doyle.	wiki:13291838
+author_doyle	fadedpage	1	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20251213
+author_doyle	fadedpage	2	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20190406
+author_doyle	fadedpage	3	The Maracot Deep	https://www.fadedpage.com/showbook.php?pid=20250845	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20250845:wiki:5927768
+author_doyle	fadedpage	4	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20160532:wiki:553466
+author_doyle	fadedpage	5	The House in Lordship Lane	https://www.fadedpage.com/showbook.php?pid=20151208	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	fp:20151208:wiki:26836091
+author_doyle	wikipedia	1	Danger! and Other Stories	https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories	1	Autor podľa metadát: Sir Arthur Conan Doyle.	wiki:26568688
+author_doyle	wikipedia	2	Magic (Haig play)	https://en.wikipedia.org/wiki/Magic_(Haig_play)	0	Autor podľa metadát: neuvedený.	wiki:82446058
+author_doyle	wikipedia	3	On Conan Doyle; or, The Whole Art of Storytelling	https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling	0	Autor podľa metadát: Michael Dirda.	wiki:53368024
+author_doyle	wikipedia	4	The Speckled Band (play)	https://en.wikipedia.org/wiki/The_Speckled_Band_(play)	1	Úvod článku uvádza, že hru napísal Arthur Conan Doyle.	wiki:59545983
+author_doyle	wikipedia	5	Dead Man's Land	https://en.wikipedia.org/wiki/Dead_Man%27s_Land	0	Autor podľa metadát: Robert Ryan (writer).	wiki:38613985
+author_doyle	google_wiki	1	Arthur Conan Doyle	https://en.wikipedia.org/wiki/Arthur_Conan_Doyle	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_wiki	2	Arthur Conan Doyle bibliography	https://en.wikipedia.org/wiki/Arthur_Conan_Doyle_bibliography	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_wiki	3	Sherlock Holmes	https://en.wikipedia.org/wiki/Sherlock_Holmes	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_wiki	4	File:Conan doyle.jpg - Wikimedia Commons	https://en.wikipedia.org/wiki/File:Conan_doyle.jpg	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_wiki	5	Category:Arthur Conan Doyle	https://en.wikipedia.org/wiki/Category:Arthur_Conan_Doyle	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_both	1	Arthur Conan Doyle	https://en.wikipedia.org/wiki/Arthur_Conan_Doyle	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_both	2	Arthur Conan Doyle bibliography	https://en.wikipedia.org/wiki/Arthur_Conan_Doyle_bibliography	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_both	3	Sherlock Holmes	https://en.wikipedia.org/wiki/Sherlock_Holmes	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_both	4	File:Conan doyle.jpg - Wikimedia Commons	https://en.wikipedia.org/wiki/File:Conan_doyle.jpg	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+author_doyle	google_both	5	Category:Arthur Conan Doyle	https://en.wikipedia.org/wiki/Category:Arthur_Conan_Doyle	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	old	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	1	Hľadané dielo: The Money Moon, A Romance.	20141039
+title_money	full	1	The Man Who Sold the Moon	https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon	0	Iné dielo: The Man Who Sold the Moon.	wiki:59834
+title_money	full	2	Luna: Moon Rising	https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising	0	Iné dielo: Luna: Moon Rising.	wiki:60219972
+title_money	full	3	The Khaki Mafia	https://en.wikipedia.org/wiki/The_Khaki_Mafia	0	Iné dielo: The Khaki Mafia.	wiki:2132388
+title_money	full	4	From the Earth to the Moon	https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon	0	Iné dielo: From the Earth to the Moon.	wiki:245137
+title_money	full	5	The Old Man and the Old Moon	https://en.wikipedia.org/wiki/The_Old_Man_and_the_Old_Moon	0	Iné dielo: The Old Man and the Old Moon.	wiki:73575926
+title_money	fadedpage	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	1	Hľadané dielo: The Money Moon, A Romance.	fp:20141039
+title_money	google_faded	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	1	Hľadané dielo: The Money Moon, A Romance.	
+title_money	google_faded	2	The Money Moon, A Romance		1	Hľadané dielo: The Money Moon, A Romance.	
+title_money	google_faded	3	Downloads for The Money Moon, A Romance	https://www.fadedpage.com/download-trend-chart.php?pid=20141039	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_faded	4	All Books: fadedpage.com	https://www.fadedpage.com/allbooks.php?range=2750&n=4796	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_faded	5	Dorothy L. Sayers	https://www.fadedpage.com/sc/sayers.php	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	wikipedia	1	The Man Who Sold the Moon	https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon	0	Iné dielo: The Man Who Sold the Moon.	wiki:59834
+title_money	wikipedia	2	The Khaki Mafia	https://en.wikipedia.org/wiki/The_Khaki_Mafia	0	Iné dielo: The Khaki Mafia.	wiki:2132388
+title_money	wikipedia	3	From the Earth to the Moon	https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon	0	Iné dielo: From the Earth to the Moon.	wiki:245137
+title_money	wikipedia	4	Luna: Moon Rising	https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising	0	Iné dielo: Luna: Moon Rising.	wiki:60219972
+title_money	wikipedia	5	Void Moon	https://en.wikipedia.org/wiki/Void_Moon	0	Iné dielo: Void Moon.	wiki:12422700
+title_money	google_wiki	1	Jeffery Farnol	https://en.wikipedia.org/wiki/Jeffery_Farnol	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_wiki	2	The Honeymoon (2022 film)	https://en.wikipedia.org/wiki/The_Honeymoon_(2022_film)	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_wiki	3	Honeymoon	https://en.wikipedia.org/wiki/Honeymoon	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_wiki	4	Haunted Honeymoon	https://en.wikipedia.org/wiki/Haunted_Honeymoon	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_wiki	5	The Honeymoon Machine	https://en.wikipedia.org/wiki/The_Honeymoon_Machine	0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_both	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	1	Hľadané dielo: The Money Moon, A Romance.	
+title_money	google_both	2	The Money Moon, A Romance		1	Hľadané dielo: The Money Moon, A Romance.	
+title_money	google_both	3	Downloads for The Money Moon, A Romance		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_both	4	Once Upon a Honeymoon		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+title_money	google_both	5	The Honeymooners		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	old	1	Chessboard Planet	https://www.fadedpage.com/showbook.php?pid=20240315	1	Žáner potvrdzujú metadáta: science fiction.	20240315
+genre_scifi	old	2	Tarnished Utopia	https://www.fadedpage.com/showbook.php?pid=20160726	1	Žáner potvrdzujú metadáta: fiction, science fiction.	20160726
+genre_scifi	old	3	Brains for Bricks	https://www.fadedpage.com/showbook.php?pid=20220460	1	Žáner potvrdzujú metadáta: fiction, science fiction, short story.	20220460
+genre_scifi	old	4	Lilies of Life	https://www.fadedpage.com/showbook.php?pid=20220469	1	Žáner potvrdzujú metadáta: fiction, science fiction, short story.	20220469
+genre_scifi	old	5	"""Seaward!"""	https://www.fadedpage.com/showbook.php?pid=20220475	1	Žáner potvrdzujú metadáta: fiction, science fiction, short story.	20220475
+genre_scifi	full	1	Hilldiggers	https://en.wikipedia.org/wiki/Hilldiggers	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:14185891
+genre_scifi	full	2	Fine Prey	https://en.wikipedia.org/wiki/Fine_Prey	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:30523570
+genre_scifi	full	3	Evolution's Darling	https://en.wikipedia.org/wiki/Evolution%27s_Darling	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:30523683
+genre_scifi	full	4	Locating Science Fiction	https://en.wikipedia.org/wiki/Locating_Science_Fiction	0	Literárna kritika o science fiction, nie beletria tohto žánru.	wiki:76400258
+genre_scifi	full	5	Persephone Station	https://en.wikipedia.org/wiki/Persephone_Station	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:67539614
+genre_scifi	fadedpage	1	Three Go Back	https://www.fadedpage.com/showbook.php?pid=20150544	1	Žáner potvrdzujú metadáta: fiction, science fiction.	fp:20150544
+genre_scifi	fadedpage	2	The Head Hunters	https://www.fadedpage.com/showbook.php?pid=20210638	1	Žáner potvrdzujú metadáta: fiction, science fiction, short story.	fp:20210638
+genre_scifi	fadedpage	3	The Star Dummy	https://www.fadedpage.com/showbook.php?pid=20210524	1	Žáner potvrdzujú metadáta: fiction, science fiction, short story.	fp:20210524
+genre_scifi	fadedpage	4	The God Box	https://www.fadedpage.com/showbook.php?pid=20150257	1	Žáner potvrdzujú metadáta: fiction, science fiction.	fp:20150257:wiki:11829434
+genre_scifi	fadedpage	5	Arizona Zone « A » (O.S.S. 117)	https://www.fadedpage.com/showbook.php?pid=20200414	1	Žáner potvrdzujú metadáta: fiction, science fiction.	fp:20200414
+genre_scifi	google_faded	1	Cataclysm!		1	Žáner potvrdzujú metadáta: fiction, science fiction.	
+genre_scifi	google_faded	2	The Cosmic Flame		1	Žáner potvrdzujú metadáta: fiction, science fiction.	
+genre_scifi	google_faded	3	Scanners Live in Vain		1	Žáner potvrdzujú metadáta: fiction, science fiction.	
+genre_scifi	google_faded	4	Space-Wolf		1	Žáner potvrdzujú metadáta: fiction, science fiction, short story.	
+genre_scifi	google_faded	5	The Perfect Creature		1	Žáner potvrdzujú metadáta: fiction, science fiction, short story.	
+genre_scifi	wikipedia	1	Hilldiggers	https://en.wikipedia.org/wiki/Hilldiggers	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:14185891
+genre_scifi	wikipedia	2	Fine Prey	https://en.wikipedia.org/wiki/Fine_Prey	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:30523570
+genre_scifi	wikipedia	3	Evolution's Darling	https://en.wikipedia.org/wiki/Evolution%27s_Darling	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:30523683
+genre_scifi	wikipedia	4	The Forlorn Hope	https://en.wikipedia.org/wiki/The_Forlorn_Hope	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:19046625
+genre_scifi	wikipedia	5	Persephone Station	https://en.wikipedia.org/wiki/Persephone_Station	1	Žáner potvrdzujú metadáta: Science fiction.	wiki:67539614
+genre_scifi	google_wiki	1	Science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_wiki	2	Science fiction film		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_wiki	3	Definitions of science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_wiki	4	History of science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_wiki	5	Hard science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_both	1	Science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_both	2	Science fiction film		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_both	3	Definitions of science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_both	4	History of science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+genre_scifi	google_both	5	Hard science fiction		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+storey	old	1	The Under Dogs (Madame Storey #2)	https://www.fadedpage.com/showbook.php?pid=20141054	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	20141054
+storey	old	2	The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)	https://www.fadedpage.com/showbook.php?pid=20141055	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	20141055
+storey	old	3	The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)	https://www.fadedpage.com/showbook.php?pid=20141048	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	20141048
+storey	old	4	Madame Storey (Madame Storey #1)	https://www.fadedpage.com/showbook.php?pid=20141053	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	20141053
+storey	old	5	The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)	https://www.fadedpage.com/showbook.php?pid=20141049	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	20141049
+storey	full	1	The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)	https://www.fadedpage.com/showbook.php?pid=20141048	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141048
+storey	full	2	The Kidnapping of Madame Storey and Other Stories (Madame Storey)	https://www.fadedpage.com/showbook.php?pid=20141050	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141050
+storey	full	3	The Under Dogs (Madame Storey #2)	https://www.fadedpage.com/showbook.php?pid=20141054	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141054
+storey	full	4	The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)	https://www.fadedpage.com/showbook.php?pid=20141055	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141055
+storey	full	5	The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)	https://www.fadedpage.com/showbook.php?pid=20141049	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141049
+storey	fadedpage	1	The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)	https://www.fadedpage.com/showbook.php?pid=20141048	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141048
+storey	fadedpage	2	The Kidnapping of Madame Storey and Other Stories (Madame Storey)	https://www.fadedpage.com/showbook.php?pid=20141050	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141050
+storey	fadedpage	3	The Under Dogs (Madame Storey #2)	https://www.fadedpage.com/showbook.php?pid=20141054	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141054
+storey	fadedpage	4	The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)	https://www.fadedpage.com/showbook.php?pid=20141055	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141055
+storey	fadedpage	5	The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)	https://www.fadedpage.com/showbook.php?pid=20141049	1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	fp:20141049
+storey	google_faded	1	Madame Storey (Madame Storey #1)		1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	
+storey	google_faded	2	The Almost Perfect Murder. A Case Book of Madame ...		1	Titulok The Almost Perfect Murder a úryvok Google výslovne opisujú príbehy Madame Rosika Storey. Cieľová URL nebola otvorená.	
+storey	google_faded	3	The Velvet Hand. New Madame Storey Mysteries ...		1	The Velvet Hand je zbierka príbehov Madame Storey; úryvok Google výslovne uvádza postavu a štyri prípady. Cieľová URL nebola otvorená.	
+storey	google_faded	4	The Kidnapping of Madame Storey and Other Stories ...		1	Názov identifikuje The Kidnapping of Madame Storey; uložené metadáta tejto knihy potvrdzujú sériu. Cieľová URL nebola otvorená.	
+storey	google_faded	5	Easy to Kill (Madame Storey #5)		1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	
+storey	google_wiki	1	Hulbert Footner		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+storey	google_wiki	2	List of female detective characters		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+storey	google_wiki	3	Single-kitchen home		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+storey	google_both	1	Madame Storey (Madame Storey #1)		1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	
+storey	google_both	2	The Almost Perfect Murder. A Case Book of Madame ...		1	Titulok The Almost Perfect Murder a úryvok Google výslovne opisujú príbehy Madame Rosika Storey. Cieľová URL nebola otvorená.	
+storey	google_both	3	The Velvet Hand. New Madame Storey Mysteries ...		1	The Velvet Hand je zbierka príbehov Madame Storey; úryvok Google výslovne uvádza postavu a štyri prípady. Cieľová URL nebola otvorená.	
+storey	google_both	4	The Kidnapping of Madame Storey and Other Stories ...		1	Názov identifikuje The Kidnapping of Madame Storey; uložené metadáta tejto knihy potvrdzujú sériu. Cieľová URL nebola otvorená.	
+storey	google_both	5	Easy to Kill (Madame Storey #5)		1	Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy.	
+range_wells	full	1	The Plattner Story and Others	https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others	1	Autor: H. G. Wells; rok diela 1897. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:22359149
+range_wells	full	2	Sir George Tressady	https://en.wikipedia.org/wiki/Sir_George_Tressady	0	Autor: Mary Augusta Ward; rok diela 1896. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:44658612
+range_wells	full	3	Tales of Space and Time	https://en.wikipedia.org/wiki/Tales_of_Space_and_Time	0	Autor: H. G. Wells; rok diela 1899. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:11465655
+range_wells	full	4	The Star (Wells short story)	https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)	1	Autor: H. G. Wells; rok diela 1897. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:20686542
+range_wells	full	5	The Stolen Bacillus and Other Incidents	https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents	1	Autor: H. G. Wells; rok diela 1895. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:3907280
+range_wells	fadedpage	1	Select Conversations with an Uncle	https://www.fadedpage.com/showbook.php?pid=20190126	1	Autor: Wells, H. G. (Herbert George); rok diela 1895. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	fp:20190126:wiki:36545807
+range_wells	google_faded	1	A Cyclopædia of Canadian Biography		0	Biografická encyklopédia, nie pôvodné dielo H. G. Wellsa. Dve rovnomenné knihy v kolekcii majú roky 1888 a 1919, mimo požadovaného intervalu; konkrétnu cieľovú URL som neoveril.	
+range_wells	wikipedia	1	The Plattner Story and Others	https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others	1	Autor: H. G. Wells; rok diela 1897. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:22359149
+range_wells	wikipedia	2	Sir George Tressady	https://en.wikipedia.org/wiki/Sir_George_Tressady	0	Autor: Mary Augusta Ward; rok diela 1896. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:44658612
+range_wells	wikipedia	3	Tales of Space and Time	https://en.wikipedia.org/wiki/Tales_of_Space_and_Time	0	Autor: H. G. Wells; rok diela 1899. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:11465655
+range_wells	wikipedia	4	The Stolen Bacillus and Other Incidents	https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents	1	Autor: H. G. Wells; rok diela 1895. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu.	wiki:3907280
+range_wells	wikipedia	5	Fighters from Mars	https://en.wikipedia.org/wiki/Fighters_from_Mars	0	Neautorizovaná upravená verzia Wellsovho diela; podľa prísnejšieho zámeru nehľadám adaptáciu.	wiki:32446844
+range_wells	google_wiki	1	List of people from the Borough of Woking		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_wiki	2	Woking		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_wiki	3	T. Fisher Unwin		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_wiki	4	Hubert Bland		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_wiki	5	Eduard Bernstein		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_both	1	List of people from the Borough of Woking		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_both	2	Woking		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_both	3	T. Fisher Unwin		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_both	4	Hubert Bland		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+range_wells	google_both	5	Eduard Bernstein		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	old	1	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	20160532
+sherlock	old	2	L'agence Barnett et Cie [AKA The Barnett & Co. Agency] [AKA Jim Barnett Intervenes] [AKA Arsène Lupin Intervenes] (Arsène Lupin #17)	https://www.fadedpage.com/showbook.php?pid=20140883	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	20140883
+sherlock	old	3	La Cagliostro se venge [AKA The Revenge of The Countess of Cagliostro] (Arsène Lupin #23)	https://www.fadedpage.com/showbook.php?pid=20141210	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	20141210
+sherlock	old	4	Le Bouchon de cristal [AKA The Crystal Stopper] (Arsène Lupin #5)	https://www.fadedpage.com/showbook.php?pid=20150501	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	20150501
+sherlock	old	5	La Demoiselle aux yeux verts [AKA The Damsel With Green Eyes] [AKA The Girl With the Green Eyes] [AKA Arsène Lupin, Super Sleuth] (Arsène Lupin #15)	https://www.fadedpage.com/showbook.php?pid=20150509	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	20150509
+sherlock	full	1	Sherlock Holmes and the Servants of Hell	https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Servants_of_Hell	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:56172132
+sherlock	full	2	Sherlock Holmes and the Hapsburg Tiara	https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Hapsburg_Tiara	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:60601032
+sherlock	full	3	Sherlock Holmes: The Army of Dr. Moreau	https://en.wikipedia.org/wiki/Sherlock_Holmes%3A_The_Army_of_Dr._Moreau	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:62631149
+sherlock	full	4	Sherlock Holmes and The Three Winter Terrors	https://en.wikipedia.org/wiki/Sherlock_Holmes_and_The_Three_Winter_Terrors	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:69618205
+sherlock	full	5	Young Sherlock Holmes: Snake Bite	https://en.wikipedia.org/wiki/Young_Sherlock_Holmes%3A_Snake_Bite	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:40974781
+sherlock	fadedpage	1	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	fp:20160532:wiki:553466
+sherlock	fadedpage	2	La Demoiselle aux yeux verts [AKA The Damsel With Green Eyes] [AKA The Girl With the Green Eyes] [AKA Arsène Lupin, Super Sleuth] (Arsène Lupin #15)	https://www.fadedpage.com/showbook.php?pid=20150509	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	fp:20150509
+sherlock	fadedpage	3	Les Dents du Tigre [AKA The Teeth of The Tiger] (Arsène Lupin #7)	https://www.fadedpage.com/showbook.php?pid=20231005	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	fp:20231005
+sherlock	fadedpage	4	La demeure mystérieuse [AKA The Mysterious Mansion] [AKA The Melamare Mystery] (Arsène Lupin #18)	https://www.fadedpage.com/showbook.php?pid=20230112	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	fp:20230112
+sherlock	fadedpage	5	Le Bouchon de cristal [AKA The Crystal Stopper] (Arsène Lupin #5)	https://www.fadedpage.com/showbook.php?pid=20150501	0	Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer.	fp:20150501
+sherlock	google_faded	1	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)		1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	
+sherlock	google_faded	2	All Books: fadedpage.com		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_faded	3	The Dean's Elbow		0	Google našiel zmienku o Holmesovi v životopise A. E. W. Masona; ide o inú knihu, nie dielo so Sherlockom Holmesom.	
+sherlock	google_faded	4	The Drum		0	Google našiel zmienku o Holmesovi v životopise A. E. W. Masona; ide o inú knihu, nie dielo so Sherlockom Holmesom.	
+sherlock	google_faded	5	The House in Lordship Lane		0	Google našiel zmienku o Holmesovi v životopise A. E. W. Masona; ide o inú knihu, nie dielo so Sherlockom Holmesom.	
+sherlock	wikipedia	1	Sherlock Holmes and the Servants of Hell	https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Servants_of_Hell	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:56172132
+sherlock	wikipedia	2	Sherlock Holmes and the Hapsburg Tiara	https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Hapsburg_Tiara	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:60601032
+sherlock	wikipedia	3	Sherlock Holmes: The Army of Dr. Moreau	https://en.wikipedia.org/wiki/Sherlock_Holmes%3A_The_Army_of_Dr._Moreau	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:62631149
+sherlock	wikipedia	4	The Great Detective (book)	https://en.wikipedia.org/wiki/The_Great_Detective_(book)	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:62634848
+sherlock	wikipedia	5	Sherlock Holmes and The Three Winter Terrors	https://en.wikipedia.org/wiki/Sherlock_Holmes_and_The_Three_Winter_Terrors	1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	wiki:69618205
+sherlock	google_wiki	1	Sherlock Holmes		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_wiki	2	Sherlock Holmes (2009 film)		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_wiki	3	Sherlock (TV series)		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_wiki	4	Canon of Sherlock Holmes		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_wiki	5	The Adventures of Sherlock Holmes		1	Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave.	
+sherlock	google_both	1	Sherlock Holmes		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_both	2	Sherlock Holmes (2009 film)		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_both	3	Sherlock (TV series)		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_both	4	Canon of Sherlock Holmes		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	
+sherlock	google_both	5	Sherlock Holmes (1965 TV series)		0	Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo.	

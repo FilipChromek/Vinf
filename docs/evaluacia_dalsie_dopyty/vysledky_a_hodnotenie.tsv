@@ -1,0 +1,129 @@
+﻿case	engine	rank	title	url	authors	stored_year	relevant	reason	document_id
+author_doyle	old_text	1	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	Doyle, Arthur Conan	1930	1	Autor podľa metadát: Doyle, Arthur Conan.	20190406
+author_doyle	old_text	2	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	Doyle, Arthur Conan	1879	1	Autor podľa metadát: Doyle, Arthur Conan.	20251213
+author_doyle	old_text	3	The Sapphire	https://www.fadedpage.com/showbook.php?pid=20151101	Mason, A. E. W. (Alfred Edward Woodley)	1933	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	20151101
+author_doyle	old_text	4	The House in Lordship Lane	https://www.fadedpage.com/showbook.php?pid=20151208	Mason, A. E. W. (Alfred Edward Woodley)	1946	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	20151208
+author_doyle	old_text	5	Fire Over England	https://www.fadedpage.com/showbook.php?pid=20160234	Mason, A. E. W. (Alfred Edward Woodley)	1936	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	20160234
+author_doyle	plain_text	1	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	Doyle, Arthur Conan	1879	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20251213
+author_doyle	plain_text	2	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	Doyle, Arthur Conan	1930	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20190406
+author_doyle	plain_text	3	The Maracot Deep	https://www.fadedpage.com/showbook.php?pid=20250845	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20250845
+author_doyle	plain_text	4	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20160532
+author_doyle	plain_text	5	The House in Lordship Lane	https://www.fadedpage.com/showbook.php?pid=20151208	Mason, A. E. W. (Alfred Edward Woodley)	1946	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	fp:20151208
+author_doyle	full_text	1	Danger! and Other Stories	https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories	Sir Arthur Conan Doyle	1918	1	Autor podľa metadát: Sir Arthur Conan Doyle.	wiki:26568688
+author_doyle	full_text	2	Magic (Haig play)	https://en.wikipedia.org/wiki/Magic_(Haig_play)			0	Autor podľa metadát: neuvedený. Opis uvádza Davida Haiga, nie Doyla.	wiki:82446058
+author_doyle	full_text	3	On Conan Doyle; or, The Whole Art of Storytelling	https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling	Michael Dirda		0	Autor podľa metadát: Michael Dirda.	wiki:53368024
+author_doyle	full_text	4	The Refugees (novel)	https://en.wikipedia.org/wiki/The_Refugees_(novel)	Arthur Conan Doyle	1893	1	Autor podľa metadát: Arthur Conan Doyle.	wiki:15999659
+author_doyle	full_text	5	The Doings of Raffles Haw	https://en.wikipedia.org/wiki/The_Doings_of_Raffles_Haw	Sir Arthur Ignatius Conan Doyle		1	Autor podľa metadát: Sir Arthur Ignatius Conan Doyle.	wiki:13291838
+author_doyle	full_fields	1	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20160532:wiki:553466
+author_doyle	full_fields	2	The Maracot Deep	https://www.fadedpage.com/showbook.php?pid=20250845	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20250845:wiki:5927768
+author_doyle	full_fields	3	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	Doyle, Arthur Conan	1930	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20190406
+author_doyle	full_fields	4	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	Doyle, Arthur Conan	1879	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20251213
+author_doyle	full_fields	5	The Memoirs of Sherlock Holmes	https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes	Arthur Conan Doyle	1893	1	Autor podľa metadát: Arthur Conan Doyle.	wiki:553460
+author_doyle	full_fields_faded	1	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20160532:wiki:553466
+author_doyle	full_fields_faded	2	The Maracot Deep	https://www.fadedpage.com/showbook.php?pid=20250845	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20250845:wiki:5927768
+author_doyle	full_fields_faded	3	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	Doyle, Arthur Conan	1930	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20190406
+author_doyle	full_fields_faded	4	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	Doyle, Arthur Conan	1879	1	Autor podľa metadát: Doyle, Arthur Conan.	fp:20251213
+author_doyle	google	1	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	Doyle, Arthur Conan	1879	1	Autor podľa metadát: Doyle, Arthur Conan.	
+author_doyle	google	2	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	
+author_doyle	google	3	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	Doyle, Arthur Conan	1930	1	Autor podľa metadát: Doyle, Arthur Conan.	
+author_doyle	google	4	The Maracot Deep	https://www.fadedpage.com/showbook.php?pid=20250845	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	
+author_doyle	google	5	The Dean's Elbow	https://www.fadedpage.com/showbook.php?pid=20260610	Mason, A. E. W. (Alfred Edward Woodley)	1935	0	Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley).	
+author_doyle	faded	1	The Case-Book of Sherlock Holmes (Sherlock Holmes #9)	https://www.fadedpage.com/showbook.php?pid=20160532	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	20160532
+author_doyle	faded	2	Edge of the Unknown	https://www.fadedpage.com/showbook.php?pid=20190406	Doyle, Arthur Conan	1930	1	Autor podľa metadát: Doyle, Arthur Conan.	20190406
+author_doyle	faded	3	The Maracot Deep	https://www.fadedpage.com/showbook.php?pid=20250845	Doyle, Arthur Conan	1927	1	Autor podľa metadát: Doyle, Arthur Conan.	20250845
+author_doyle	faded	4	Uncollected Stories: The Unknown Conan Doyle	https://www.fadedpage.com/showbook.php?pid=20251213	Doyle, Arthur Conan	1879	1	Autor podľa metadát: Doyle, Arthur Conan.	20251213
+title_hound	full_text	1	The Revenge of the Hound	https://en.wikipedia.org/wiki/The_Revenge_of_the_Hound	Michael Hardwick (writer)	1987	0	Iné dielo; názov: The Revenge of the Hound.	wiki:62631603
+title_hound	full_text	2	Sherlock Holmes Was Wrong	https://en.wikipedia.org/wiki/Sherlock_Holmes_Was_Wrong	Pierre Bayard		0	Iné dielo; názov: Sherlock Holmes Was Wrong.	wiki:24723748
+title_hound	full_text	3	The Hound of the Baskervilles	https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles	Arthur Conan Doyle	1902	1	Hľadané dielo; názov: The Hound of the Baskervilles.	wiki:30280
+title_hound	full_text	4	The Moor (novel)	https://en.wikipedia.org/wiki/The_Moor_(novel)	Laurie R. King	1998	0	Iné dielo; názov: The Moor (novel).	wiki:5803735
+title_hound	full_text	5	The Memoirs of Sherlock Holmes	https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes	Arthur Conan Doyle	1893	0	Iné dielo; názov: The Memoirs of Sherlock Holmes.	wiki:553460
+title_hound	full_fields	1	The Hound of the Baskervilles	https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles	Arthur Conan Doyle	1902	1	Hľadané dielo; názov: The Hound of the Baskervilles.	wiki:30280
+title_hound	google	1	The Distributed Proofreaders Canada eBook of Trouble is ...	https://www.fadedpage.com/showbook.php?pid=20150520	Chandler, Raymond	1950	0	Iné dielo; názov: Trouble is My Business.	
+title_hound	google	2	Monster in Horse's Clothing aka Ed the Were Horse	https://www.fadedpage.com/showbook.php?pid=20220325	Brooks, Walter Rollin	1945	0	Iné dielo; názov: Monster in Horse’s Clothing [AKA Ed the Were Horse] (Mr. Ed #20).	
+title_hound	google	3	The Custom of the Country	https://www.fadedpage.com/showbook.php?pid=20170930	Wharton, Edith	1913	0	Iné dielo; názov: The Custom of the Country.	
+title_hound	google	4	The Poet and the Lunatics—Episodes in the Life of Gabriel ...	https://www.fadedpage.com/showbook.php?pid=20230524	Chesterton, G. K. (Gilbert Keith)	1929	0	Iné dielo; názov: The Poet and the Lunatics—Episodes in the Life of Gabriel Gale.	
+title_hound	google	5	Never Too Late	https://www.fadedpage.com/showbook.php?pid=20210840	Thirkell, Angela Margaret	1956	0	Iné dielo; názov: Never Too Late (Barsetshire #25).	
+title_pride	old_text	1	Darkness at Pemberley	https://www.fadedpage.com/showbook.php?pid=20150631	White, T. H. (Terence Hanbury)	1932	0	Iné dielo; názov: Darkness at Pemberley.	20150631
+title_pride	plain_text	1	Darkness at Pemberley	https://www.fadedpage.com/showbook.php?pid=20150631	White, T. H. (Terence Hanbury)	1932	0	Iné dielo; názov: Darkness at Pemberley.	fp:20150631
+title_pride	full_text	1	Slaphappy: Pride, Prejudice, and Professional Wrestling	https://en.wikipedia.org/wiki/Slaphappy%3A_Pride%2C_Prejudice%2C_and_Professional_Wrestling	Thomas Hackett	2006	0	Iné dielo; názov: Slaphappy: Pride, Prejudice, and Professional Wrestling.	wiki:11700518
+title_pride	full_text	2	Ivory and Bone	https://en.wikipedia.org/wiki/Ivory_and_Bone	Julie Eshbaugh	2016	0	Iné dielo; názov: Ivory and Bone.	wiki:51050141
+title_pride	full_text	3	Pride and Prejudice and Zombies: Dawn of the Dreadfuls	https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls	Steve Hockensmith	2010	0	Iné dielo; názov: Pride and Prejudice and Zombies: Dawn of the Dreadfuls.	wiki:25496585
+title_pride	full_text	4	Pride and Prejudice* (*sort of)	https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)			0	Iné dielo; názov: Pride and Prejudice* (*sort of).	wiki:67733934
+title_pride	full_text	5	Pride and Prejudice and Zombies	https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies	Seth Grahame-Smith; Jane Austen		0	Iné dielo; názov: Pride and Prejudice and Zombies.	wiki:22218319
+title_pride	full_fields	1	Pride and Prejudice	https://en.wikipedia.org/wiki/Pride_and_Prejudice	Jane Austen	1813	1	Hľadané dielo; názov: Pride and Prejudice.	wiki:24162
+title_pride	full_fields	2	Pride and Prejudice* (*sort of)	https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)			0	Iné dielo; názov: Pride and Prejudice* (*sort of).	wiki:67733934
+title_pride	full_fields	3	Pride and Prejudice and Zombies	https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies	Seth Grahame-Smith; Jane Austen		0	Iné dielo; názov: Pride and Prejudice and Zombies.	wiki:22218319
+title_pride	full_fields	4	Pride and Prejudice and Zombies: Dawn of the Dreadfuls	https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls	Steve Hockensmith	2010	0	Iné dielo; názov: Pride and Prejudice and Zombies: Dawn of the Dreadfuls.	wiki:25496585
+title_pride	google	1	Darkness at Pemberley	https://www.fadedpage.com/showbook.php?pid=20150631	White, T. H. (Terence Hanbury)	1932	0	Iné dielo; názov: Darkness at Pemberley.	
+title_pride	google	2	Jane Austen	https://www.fadedpage.com/showbook.php?pid=20210733	Kennedy, Margaret	1950	0	Iné dielo; názov: Jane Austen.	
+title_pride	google	3	The Distributed Proofreaders Canada eBook of Mr. Bennett And ...	https://www.fadedpage.com/showbook.php?pid=20120731	Woolf, Virginia	1924	0	Iné dielo; názov: Mr. Bennett and Mrs. Brown.	
+title_pride	google	4	The Distributed Proofreaders Canada eBook of A Room ...	https://www.fadedpage.com/showbook.php?pid=201410N3	Woolf, Virginia	1929	0	Iné dielo; názov: A Room of One's Own.	
+title_pride	google	5	The Common Reader, First Series	https://www.fadedpage.com/showbook.php?pid=20180415	Woolf, Virginia	1925	0	Iné dielo; názov: The Common Reader, First Series.	
+title_money	old_text	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	Farnol, John Jeffery	1911	1	Hľadané dielo; názov: The Money Moon, A Romance.	20141039
+title_money	plain_text	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	Farnol, John Jeffery	1911	1	Hľadané dielo; názov: The Money Moon, A Romance.	fp:20141039
+title_money	full_text	1	The Man Who Sold the Moon	https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon	Robert A. Heinlein	1950	0	Iné dielo; názov: The Man Who Sold the Moon.	wiki:59834
+title_money	full_text	2	Luna: Moon Rising	https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising	Ian McDonald (British author)	2019	0	Iné dielo; názov: Luna: Moon Rising.	wiki:60219972
+title_money	full_text	3	The Khaki Mafia	https://en.wikipedia.org/wiki/The_Khaki_Mafia	Robin Moore		0	Iné dielo; názov: The Khaki Mafia.	wiki:2132388
+title_money	full_text	4	From the Earth to the Moon	https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon	Jules Verne	1865	0	Iné dielo; názov: From the Earth to the Moon.	wiki:245137
+title_money	full_text	5	The Old Man and the Old Moon	https://en.wikipedia.org/wiki/The_Old_Man_and_the_Old_Moon			0	Iné dielo; názov: The Old Man and the Old Moon.	wiki:73575926
+title_money	full_fields	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	Farnol, John Jeffery	1911	1	Hľadané dielo; názov: The Money Moon, A Romance.	fp:20141039
+title_money	full_fields_faded	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	Farnol, John Jeffery	1911	1	Hľadané dielo; názov: The Money Moon, A Romance.	fp:20141039
+title_money	google	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	Farnol, John Jeffery	1911	1	Hľadané dielo; názov: The Money Moon, A Romance.	
+title_money	google	2	Downloads for The Money Moon, A Romance	https://www.fadedpage.com/download-trend-chart.php?pid=20141039			0	Všeobecná stránka alebo štatistika sťahovania, nie detail konkrétneho hľadaného diela.	
+title_money	google	3	My Lord of Wrybourne	https://www.fadedpage.com/showbook.php?pid=20121242	Farnol, John Jeffery	1948	0	Iné dielo; názov: My Lord of Wrybourne.	
+title_money	google	4	The Man of Destiny	https://www.fadedpage.com/showbook.php?pid=20191106	Farnol, John Jeffery	1930	0	Iné dielo; názov: The Man of Destiny.	
+title_money	google	5	All Books: fadedpage.com	https://www.fadedpage.com/allbooks.php?range=2750&n=9140			0	Všeobecná stránka alebo štatistika sťahovania, nie detail konkrétneho hľadaného diela.	
+title_money	faded	1	The Money Moon, A Romance	https://www.fadedpage.com/showbook.php?pid=20141039	Farnol, John Jeffery	1911	1	Hľadané dielo; názov: The Money Moon, A Romance.	20141039
+genre_scifi	old_text	1	Chessboard Planet	https://www.fadedpage.com/showbook.php?pid=20240315	Kuttner, Henry	1946	1	Žáner podľa metadát: science fiction.	20240315
+genre_scifi	old_text	2	Tarnished Utopia	https://www.fadedpage.com/showbook.php?pid=20160726	Jameson, Malcolm	1941	1	Žáner podľa metadát: fiction, science fiction.	20160726
+genre_scifi	old_text	3	Brains for Bricks	https://www.fadedpage.com/showbook.php?pid=20220460	Jameson, Malcolm	1945	1	Žáner podľa metadát: fiction, science fiction, short story.	20220460
+genre_scifi	old_text	4	Lilies of Life	https://www.fadedpage.com/showbook.php?pid=20220469	Jameson, Malcolm	1945	1	Žáner podľa metadát: fiction, science fiction, short story.	20220469
+genre_scifi	old_text	5	"""Seaward!"""	https://www.fadedpage.com/showbook.php?pid=20220475	Jameson, Malcolm	1938	1	Žáner podľa metadát: fiction, science fiction, short story.	20220475
+genre_scifi	plain_text	1	Three Go Back	https://www.fadedpage.com/showbook.php?pid=20150544	Mitchell, J. Leslie (James Leslie)	1932	1	Žáner podľa metadát: fiction, science fiction.	fp:20150544
+genre_scifi	plain_text	2	The Head Hunters	https://www.fadedpage.com/showbook.php?pid=20210638	Slone, Ralph William	1952	1	Žáner podľa metadát: fiction, science fiction, short story.	fp:20210638
+genre_scifi	plain_text	3	The Star Dummy	https://www.fadedpage.com/showbook.php?pid=20210524	White, William Anthony Parker	1952	1	Žáner podľa metadát: fiction, science fiction, short story.	fp:20210524
+genre_scifi	plain_text	4	The God Box	https://www.fadedpage.com/showbook.php?pid=20150257	Wandrei, Howard Elmer	1934	1	Žáner podľa metadát: fiction, science fiction.	fp:20150257
+genre_scifi	plain_text	5	Arizona Zone « A » (O.S.S. 117)	https://www.fadedpage.com/showbook.php?pid=20200414	Bruce, Jean	1959	1	Žáner podľa metadát: fiction, science fiction.	fp:20200414
+genre_scifi	full_text	1	Hilldiggers	https://en.wikipedia.org/wiki/Hilldiggers	Neal Asher	2007	1	Žáner podľa metadát: Science fiction.	wiki:14185891
+genre_scifi	full_text	2	Fine Prey	https://en.wikipedia.org/wiki/Fine_Prey	Scott Westerfeld	1998	1	Žáner podľa metadát: Science fiction.	wiki:30523570
+genre_scifi	full_text	3	Evolution's Darling	https://en.wikipedia.org/wiki/Evolution%27s_Darling	Scott Westerfeld	2000	1	Žáner podľa metadát: Science fiction.	wiki:30523683
+genre_scifi	full_text	4	Locating Science Fiction	https://en.wikipedia.org/wiki/Locating_Science_Fiction	Andrew Milner	2012	0	Literárna kritika o science fiction, nie beletria tohto žánru.	wiki:76400258
+genre_scifi	full_text	5	Persephone Station	https://en.wikipedia.org/wiki/Persephone_Station	Stina Leicht		1	Žáner podľa metadát: Science fiction.	wiki:67539614
+genre_scifi	full_fields	1	The Eternal Moment	https://www.fadedpage.com/showbook.php?pid=20240302	Forster, E. M.	1928	1	Žáner podľa metadát: fantasy, fiction, science fiction, short stories.	fp:20240302:wiki:4477165
+genre_scifi	full_fields	2	The Nameless City	https://www.fadedpage.com/showbook.php?pid=20130220	Lovecraft, Howard Phillips	1938	1	Žáner podľa metadát: fiction, science fiction.	fp:20130220:wiki:1714932
+genre_scifi	full_fields	3	From Gustible's Planet	https://www.fadedpage.com/showbook.php?pid=20170626	Linebarger, Paul Myron Anthony	1962	1	Žáner podľa metadát: science fiction, short story.	fp:20170626:wiki:3120479
+genre_scifi	full_fields	4	That Hideous Strength (Space Trilogy #3)	https://www.fadedpage.com/showbook.php?pid=20141232	Lewis, C. S. (Clive Staples)	1945	1	Žáner podľa metadát: fiction, science fiction.	fp:20141232:wiki:205004
+genre_scifi	full_fields	5	Who Goes There?	https://www.fadedpage.com/showbook.php?pid=20230440	Campbell, John W., Jr.	1938	1	Žáner podľa metadát: fiction, science fiction.	fp:20230440:wiki:17037619
+genre_scifi	full_fields_faded	1	The Eternal Moment	https://www.fadedpage.com/showbook.php?pid=20240302	Forster, E. M.	1928	1	Žáner podľa metadát: fantasy, fiction, science fiction, short stories.	fp:20240302:wiki:4477165
+genre_scifi	full_fields_faded	2	The Nameless City	https://www.fadedpage.com/showbook.php?pid=20130220	Lovecraft, Howard Phillips	1938	1	Žáner podľa metadát: fiction, science fiction.	fp:20130220:wiki:1714932
+genre_scifi	full_fields_faded	3	From Gustible's Planet	https://www.fadedpage.com/showbook.php?pid=20170626	Linebarger, Paul Myron Anthony	1962	1	Žáner podľa metadát: science fiction, short story.	fp:20170626:wiki:3120479
+genre_scifi	full_fields_faded	4	That Hideous Strength (Space Trilogy #3)	https://www.fadedpage.com/showbook.php?pid=20141232	Lewis, C. S. (Clive Staples)	1945	1	Žáner podľa metadát: fiction, science fiction.	fp:20141232:wiki:205004
+genre_scifi	full_fields_faded	5	Who Goes There?	https://www.fadedpage.com/showbook.php?pid=20230440	Campbell, John W., Jr.	1938	1	Žáner podľa metadát: fiction, science fiction.	fp:20230440:wiki:17037619
+genre_scifi	google	1	The Cosmic Flame	https://www.fadedpage.com/showbook.php?pid=20230848	Fearn, John Russell	1950	1	Žáner podľa metadát: fiction, science fiction.	
+genre_scifi	google	2	Space-Wolf	https://www.fadedpage.com/showbook.php?pid=20200514	Cummings, Raymond King	1941	1	Žáner podľa metadát: fiction, science fiction, short story.	
+genre_scifi	google	3	Cataclysm!	https://www.fadedpage.com/showbook.php?pid=20211125	Fearn, John Russell	1951	1	Žáner podľa metadát: fiction, science fiction.	
+genre_scifi	google	4	Earth Asunder!	https://www.fadedpage.com/showbook.php?pid=20220851	Fearn, John Russell	1939	1	Žáner podľa metadát: fiction, science fiction, short story.	
+genre_scifi	google	5	Faded Page	https://www.fadedpage.com/			0	Všeobecná stránka alebo štatistika sťahovania, nie detail konkrétneho hľadaného diela.	
+genre_scifi	faded	1	The Robot Rocket—A Tom Corbett Space Cadet Adventure	https://www.fadedpage.com/showbook.php?pid=20241219	Anonymous	1958	1	Žáner podľa metadát: fiction, science fiction, young adult, film/TV adaptation.	20241219
+genre_scifi	faded	2	Venus Mines, Incorporated	https://www.fadedpage.com/showbook.php?pid=20190209	Zagat, Arthur Leo; Schachner, Nathan	1931	1	Žáner podľa metadát: fiction, science fiction.	20190209
+genre_scifi	faded	3	After Worlds Collide	https://www.fadedpage.com/showbook.php?pid=20251029	Balmer, Edwin; Wylie, Philip Gordon	1933	1	Žáner podľa metadát: fiction, dystopia, science fiction.	20251029
+genre_scifi	faded	4	The Man Higher Up	https://www.fadedpage.com/showbook.php?pid=20200918	Balmer, Edwin; MacHarg, William B.	1926	1	Žáner podľa metadát: fiction, science fiction, short story.	20200918
+genre_scifi	faded	5	When Worlds Collide	https://www.fadedpage.com/showbook.php?pid=20250227	Balmer, Edwin; Wylie, Philip Gordon	1932	1	Žáner podľa metadát: fiction, dystopia, science fiction, film/TV adaptation.	20250227
+year_doyle	full_text	1	The Great Boer War	https://en.wikipedia.org/wiki/The_Great_Boer_War	Arthur Conan Doyle	1900	0	Autor: Arthur Conan Doyle; uložený rok diela: 1900.	wiki:6000895
+year_doyle	full_text	2	The Memoirs of Sherlock Holmes	https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes	Arthur Conan Doyle	1893	0	Autor: Arthur Conan Doyle; uložený rok diela: 1893.	wiki:553460
+year_doyle	full_text	3	The Hound of the Baskervilles	https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles	Arthur Conan Doyle	1902	1	Autor: Arthur Conan Doyle; uložený rok diela: 1902.	wiki:30280
+year_doyle	full_text	4	The Sittaford Mystery	https://en.wikipedia.org/wiki/The_Sittaford_Mystery	Agatha Christie	1931	0	Autor: Agatha Christie; uložený rok diela: 1931.	wiki:2179536
+year_doyle	full_fields	1	The Hound of the Baskervilles	https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles	Arthur Conan Doyle	1902	1	Autor: Arthur Conan Doyle; uložený rok diela: 1902.	wiki:30280
+range_wells	plain_text	1	Select Conversations with an Uncle	https://www.fadedpage.com/showbook.php?pid=20190126	Wells, H. G. (Herbert George)	1895	1	Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela.	fp:20190126
+range_wells	full_text	1	The Plattner Story and Others	https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others	H. G. Wells		1	Autor: H. G. Wells; rok: 1897 podľa úvodu článku; číselné pole year chýba, preto ho filter rokov nevie použiť.	wiki:22359149
+range_wells	full_text	2	Sir George Tressady	https://en.wikipedia.org/wiki/Sir_George_Tressady	Mary Augusta Ward	1896	0	Autor: Mary Augusta Ward; rok: 1896 podľa metadát diela.	wiki:44658612
+range_wells	full_text	3	Tales of Space and Time	https://en.wikipedia.org/wiki/Tales_of_Space_and_Time	H. G. Wells	1899	0	Autor: H. G. Wells; rok: 1899 podľa metadát diela.	wiki:11465655
+range_wells	full_text	4	The Star (Wells short story)	https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)	H. G. Wells		1	Autor: H. G. Wells; rok: 1897 podľa úvodu článku; číselné pole year chýba, preto ho filter rokov nevie použiť.	wiki:20686542
+range_wells	full_text	5	The Stolen Bacillus and Other Incidents	https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents	H. G. Wells		1	Autor: H. G. Wells; rok: 1895 podľa úvodu článku; číselné pole year chýba, preto ho filter rokov nevie použiť.	wiki:3907280
+range_wells	full_fields	1	Select Conversations with an Uncle	https://www.fadedpage.com/showbook.php?pid=20190126	Wells, H. G. (Herbert George)	1895	1	Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela.	fp:20190126:wiki:36545807
+range_wells	full_fields	2	The Wonderful Visit	https://en.wikipedia.org/wiki/The_Wonderful_Visit	H. G. Wells	1895	1	Autor: H. G. Wells; rok: 1895 podľa metadát diela.	wiki:26953328
+range_wells	full_fields	3	The Wheels of Chance	https://en.wikipedia.org/wiki/The_Wheels_of_Chance	H. G. Wells	1896	1	Autor: H. G. Wells; rok: 1896 podľa metadát diela.	wiki:5976174
+range_wells	full_fields	4	Fighters from Mars	https://en.wikipedia.org/wiki/Fighters_from_Mars	H. G. Wells	1897	0	Neautorizovaná upravená verzia Wellsovho diela. Infobox uvádza Wellsa a rok 1897, ale pri požiadavke na pôvodné diela ju nepočítam.	wiki:32446844
+range_wells	full_fields	5	The Plattner Story	https://en.wikipedia.org/wiki/The_Plattner_Story	H. G. Wells	1896	1	Autor: H. G. Wells; rok: 1896 podľa metadát diela.	wiki:47500716
+range_wells	full_fields_faded	1	Select Conversations with an Uncle	https://www.fadedpage.com/showbook.php?pid=20190126	Wells, H. G. (Herbert George)	1895	1	Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela.	fp:20190126:wiki:36545807
+range_wells	faded	1	Select Conversations with an Uncle	https://www.fadedpage.com/showbook.php?pid=20190126	Wells, H. G. (Herbert George)	1895	1	Autor: Wells, H. G. (Herbert George); rok: 1895 podľa metadát diela.	20190126

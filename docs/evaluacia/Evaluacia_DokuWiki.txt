@@ -1,0 +1,233 @@
+====== Evaluácia vyhľadávania – 5 dopytov ======
+
+Meranie a zber výsledkov: 7. 12. 2026. Vyhodnocujem novú verziu s full outer joinom a predvoleným AND. Ide o podklad k evaluácii; výsledky sú v textových tabuľkách, nie na obrázkoch.
+
+===== 1. Čo a ako som porovnával =====
+
+Použil som päť dopytov z predchádzajúceho porovnania. Pri každom uvádzam prvých päť výsledkov a posudzujem, či spĺňajú uvedený zámer. Výber dopytov som nemenil podľa toho, ktorý systém vychádzal lepšie. Výsledky starého indexu používajú klasické aj vyhladené IDF; jeho pôvodné skórovanie zostalo zachované, ale pri tomto teste vyžadujem všetky jeho tokeny dopytu (AND). Tokenizácia sa medzi starým indexom a Lucene stále líši.
+
+^ Dopyt ^ Zámer ^
+| fiction romance | Nájsť beletriu s romantickým žánrom alebo výraznou ľúbostnou líniou; zahŕňam aj historické romance a zbierky. |
+| war tribunal | Nájsť knihy alebo publikované záznamy o súdení vojnových zločinov a vojnových tribunáloch. |
+| Rosika Storey | Nájsť príbehy s detektívkou Madame Rosika Storey. |
+| Agatha Christie | Nájsť literárne diela napísané Agathou Christie, vrátane zbierok a jej vlastných hier; nie životopisy ani adaptácie od iných autorov. |
+| detective mystery | Nájsť detektívne alebo mysteriózne príbehy vrátane poviedkových zbierok. |
+
+Pôvodný index aj Lucene iba FadedPage obsahujú 9 012 kníh. Full outer index obsahuje 73 538 dokumentov: 7 652 iba z FadedPage, 64 353 iba z Wikipédie a 1 533 spojených dvojíc. Prírastok dokumentov a iné texty ovplyvňujú výsledky aj IDF; nejde o izolovaný test samotného vyhľadávacieho algoritmu.
+
+Pre porovnanie s Google site:fadedpage.com som z plného indexu vybral iba výsledky s FadedPage URL. Zachoval som ich pôvodné poradie a skórovanie. Nepridal som skórovanú podmienku source do dopytu. Táto obmedzená verzia je v tabuľkách označená „Full outer → FadedPage“.
+
+Jednu URL počítam iba raz. Ak full outer join vytvorí viac dvojíc tej istej knihy z FadedPage, pri evaluácii ponechám najvyššie umiestnený výsledok a pokračujem ďalej po päť rôznych URL. Rôzne vydania s rôznym FadedPage ID zostávajú samostatnými výsledkami. V zobrazených lokálnych top 5 nebolo potrebné preskočiť duplicitnú URL.
+
+Hodnotenie R = 1 znamená relevantný výsledok, R = 0 nerelevantný. Vychádzam z opisu, žánrových metadát a autorstva, nie iba z výskytu slov dopytu. Nejde o hodnotenie po prečítaní celých kníh. Pri romanci a detektívkach používam širšie žánrové kritérium vrátane poviedok. Pri Agathe Christie je rozhodujúce autorstvo: životopis o nej ani hra napísaná iným autorom nestačia.
+
+Precision@5 = počet relevantných výsledkov v prvých piatich pozíciách / 5. Ak systém nevrátil nič, v tabuľke má 0/5 a počet vrátených výsledkov 0. To neznamená, že v jeho kolekcii nevyhnutne existujú vhodné knihy. Úvodná stránka, všeobecný rebríček a profil iného autora majú R = 0, pretože zámerom je nájsť konkrétne dielo. Toto je prísnejšie než hodnotenie všeobecnej užitočnosti webovej stránky.
+
+==== Zadanie dopytov do externých systémov ====
+
+Google som testoval v neprihlásenom samostatnom profile Chrome, s anglickým rozhraním (hl=en), zo Slovenska. Použil som site:fadedpage.com a nezmenený text dopytu. Počítam bežné textové webové výsledky, nie obrázky, reklamy ani AI odpoveď. Zobrazené všeobecné stránky som nevyhadzoval z poradia. Výsledky a ich poradie sa môžu neskôr zmeniť.
+
+FadedPage nemá rovnaké všeobecné fulltextové pole ako moja aplikácia. Jeho katalóg používa samostatné polia názvu, autora, kategórie a tagov. Preto uvádzam presné zadanie; porovnanie FadedPage ukazuje správanie katalógu pre daný zámer, nie identický fulltextový experiment. Ponechal som predvolené triedenie Automatic.
+
+^ Dopyt ^ Google ^ Formulár FadedPage ^
+| fiction romance | site:fadedpage.com fiction romance | Category = Fiction:Romance |
+| war tribunal | site:fadedpage.com war tribunal | Title = war tribunal |
+| Rosika Storey | site:fadedpage.com Rosika Storey | Keyword = Madame Storey (Fictional character) |
+| Agatha Christie | site:fadedpage.com Agatha Christie | Author = Christie, Agatha |
+| detective mystery | site:fadedpage.com detective mystery | Keyword = detective,mystery |
+
+Pri Rosika Storey používam existujúci katalógový tag Madame Storey (Fictional character), pri fiction romance kategóriu Fiction:Romance a pri detective mystery dva tagy. Pri war tribunal som do Title zadal presne war tribunal; nulový výsledok preto neznamená, že FadedPage nemá knihy o tribunáloch. V tomto poli nejde o náš fulltext nad celým opisom.
+
+===== 2. Starý index verzus Lucene: prvých päť výsledkov =====
+
+==== 1. fiction romance ====
+
+Nájsť beletriu s romantickým žánrom alebo výraznou ľúbostnou líniou; zahŕňam aj historické romance a zbierky.
+
+^ # ^ Starý – klasické IDF ^ Starý – vyhladené IDF ^ Lucene FadedPage ^ Lucene full outer ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20161226|The Jade of Destiny]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20161226|The Jade of Destiny]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20150539|Peter Jameson: A Modern Romance]] (R=1) | [[https://en.wikipedia.org/wiki/A_Sicilian_Romance|A Sicilian Romance]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20181135|Our Admirable Betty: A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20181135|Our Admirable Betty: A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20130703|Venus in Boston]] (R=1) | [[https://en.wikipedia.org/wiki/Amaryllis_Night_and_Day|Amaryllis Night and Day]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20260716|The Shadow and Other Stories]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20260716|The Shadow and Other Stories]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20140415|Trionfo della Morte]] (R=1) | [[https://en.wikipedia.org/wiki/The_Plumed_Serpent|The Plumed Serpent]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20171143|Deluge]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20150438|Fishpingle: A Romance of the Countryside]] (R=1) | [[https://en.wikipedia.org/wiki/Audrey%2C_Wait%21|Audrey, Wait!]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20141041|The Quest of Youth]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20240702|The Rebel Bride]] (R=1) | [[https://en.wikipedia.org/wiki/Kundalatha|Kundalatha]] (R=1) |
+
+Všetky zobrazené knihy vyhovujú širšiemu romantickému žánru podľa uložených tagov alebo wiki metadát. Full outer index vrátil päť wiki-only diel, teda rozšíril ponuku. Vyššiu relevantnosť tu P@5 neukazuje, pretože všetky štyri varianty dosiahli 5/5.
+
+==== 2. war tribunal ====
+
+Nájsť knihy alebo publikované záznamy o súdení vojnových zločinov a vojnových tribunáloch.
+
+^ # ^ Starý – klasické IDF ^ Starý – vyhladené IDF ^ Lucene FadedPage ^ Lucene full outer ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20230747|Trial of the Major War Criminals… (Vol. 16)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20230747|Trial of the Major War Criminals… (Vol. 16)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170620|Trial of the Major War Criminals… (Vol. 05)]] (R=1) | [[https://en.wikipedia.org/wiki/Hitler%27s_Generals_on_Trial|Hitler's Generals on Trial]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20160208|Trial of the Major War Criminals… (Vol. 01)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20160208|Trial of the Major War Criminals… (Vol. 01)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170225|Trial of the Major War Criminals… (Vol. 03)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170620|Trial of the Major War Criminals… (Vol. 05)]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20170225|Trial of the Major War Criminals… (Vol. 03)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170225|Trial of the Major War Criminals… (Vol. 03)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170912|Trial of the Major War Criminals… (Vol. 07)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170225|Trial of the Major War Criminals… (Vol. 03)]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20170348|Trial of the Major War Criminals… (Vol. 04)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170348|Trial of the Major War Criminals… (Vol. 04)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20160208|Trial of the Major War Criminals… (Vol. 01)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170912|Trial of the Major War Criminals… (Vol. 07)]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20170620|Trial of the Major War Criminals… (Vol. 05)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170620|Trial of the Major War Criminals… (Vol. 05)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170348|Trial of the Major War Criminals… (Vol. 04)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20160208|Trial of the Major War Criminals… (Vol. 01)]] (R=1) |
+
+Pôvodné varianty vracajú zväzky norimberského tribunálu v inom poradí. Full outer index navyše našiel Hitler’s Generals on Trial, ktoré nemáme medzi pôvodnými FadedPage knihami. Všetky uvedené výsledky zodpovedajú zámeru. Dlhý spoločný názov série som skrátil, číslo zväzku a odkaz zostávajú.
+
+==== 3. Rosika Storey ====
+
+Nájsť príbehy s detektívkou Madame Rosika Storey.
+
+^ # ^ Starý – klasické IDF ^ Starý – vyhladené IDF ^ Lucene FadedPage ^ Lucene full outer ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20141054|The Under Dogs (Madame Storey #2)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141054|The Under Dogs (Madame Storey #2)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141048|The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141048|The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20141055|The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141055|The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141050|The Kidnapping of Madame Storey and Other Stories (Madame Storey)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141050|The Kidnapping of Madame Storey and Other Stories (Madame Storey)]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20141048|The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141048|The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141054|The Under Dogs (Madame Storey #2)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141054|The Under Dogs (Madame Storey #2)]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20141053|Madame Storey (Madame Storey #1)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141053|Madame Storey (Madame Storey #1)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141049|The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141055|The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20141049|The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141049|The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141055|The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141049|The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)]] (R=1) |
+
+Všetky varianty našli príbehy o Madame Storey. Rozdiel je hlavne v poradí a vo výbere dielov série; pridanie Wikipédie tu P@5 nezlepšilo.
+
+==== 4. Agatha Christie ====
+
+Nájsť literárne diela napísané Agathou Christie, vrátane zbierok a jej vlastných hier; nie životopisy ani adaptácie od iných autorov.
+
+^ # ^ Starý – klasické IDF ^ Starý – vyhladené IDF ^ Lucene FadedPage ^ Lucene full outer ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20121035|The Red Mass]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20121035|The Red Mass]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20250922|Writing is Work]] (R=0) | [[https://en.wikipedia.org/wiki/Agatha_Christie_(Gill_book)|Agatha Christie (Gill book)]] (R=0) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20180207|Masks Off at Midnight (Sergeant Trevor Dene #3)]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20180207|Masks Off at Midnight (Sergeant Trevor Dene #3)]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20201128|Lady Godiva at the Springs]] (R=0) | [[https://en.wikipedia.org/wiki/Chimneys_(play)|Chimneys (play)]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20180412|Clubfoot the Avenger (Dr. Adolph Grundt #3)]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20180412|Clubfoot the Avenger (Dr. Adolph Grundt #3)]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20110706|The Frightened Wife and Other Murder Stories]] (R=0) | [[https://en.wikipedia.org/wiki/Appointment_with_Death_(play)|Appointment with Death (play)]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20180637|Dead Man Manor]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20180637|Dead Man Manor]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20200970|The Prize Pumpkin Pie]] (R=0) | [[https://en.wikipedia.org/wiki/While_the_Light_Lasts_and_Other_Stories|While the Light Lasts and Other Stories]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20190434|Mannequin [AKA The Mysterious Miss Morrisot]]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20190434|Mannequin [AKA The Mysterious Miss Morrisot]]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20201025|The Altar of Freedom]] (R=0) | [[https://en.wikipedia.org/wiki/Love_from_a_Stranger_(1936_play)|Love from a Stranger (1936 play)]] (R=0) |
+
+Starý index a Lucene FadedPage vracajú knihy iných autorov, pretože meno Christie sa nachádza v indexovanom texte. V celej pôvodnej kolekcii som medzi menami autorov nenašiel Agathu Christie. Full outer index našiel tri relevantné diela z piatich. Agatha Christie (Gill book) je životopis od Gillian Gill a Love from a Stranger napísal Frank Vosper; tieto dva výsledky nepočítam ako diela Christie.
+
+==== 5. detective mystery ====
+
+Nájsť detektívne alebo mysteriózne príbehy vrátane poviedkových zbierok.
+
+^ # ^ Starý – klasické IDF ^ Starý – vyhladené IDF ^ Lucene FadedPage ^ Lucene full outer ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20240103|Fog]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20240103|Fog]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210106|The Password to Larkspur Lane (Nancy Drew Mystery #10)]] (R=1) | [[https://en.wikipedia.org/wiki/The_Kachina_Doll_Mystery|The Kachina Doll Mystery]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20260764|The Orange Divan]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20260764|The Orange Divan]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20180623|The Wagoner's Halt Mystery]] (R=1) | [[https://en.wikipedia.org/wiki/Crime_in_the_Kennel|Crime in the Kennel]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20201272|The Mystery of the 99 Steps (Nancy Drew Mystery #43)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20201272|The Mystery of the 99 Steps (Nancy Drew Mystery #43)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210553|The Sign of the Twisted Candles (Nancy Drew Mystery #9)]] (R=1) | [[https://en.wikipedia.org/wiki/Dr._Fell%2C_Detective%2C_and_Other_Stories|Dr. Fell, Detective, and Other Stories]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20121035|The Red Mass]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20121035|The Red Mass]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20201148|Nancy's Mysterious Letter (Nancy Drew Mystery #8)]] (R=1) | [[https://en.wikipedia.org/wiki/The_Last_Pin|The Last Pin]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20170117|The Mill House Murder: Being the Last of the Adventures of Ronald Camberwell [Todmanhawe Grange] (Ronald Camberwell #10)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170117|The Mill House Murder: Being the Last of the Adventures of Ronald Camberwell [Todmanhawe Grange] (Ronald Camberwell #10)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20230509|The Scarlet Scourge--A Detective Story]] (R=1) | [[https://en.wikipedia.org/wiki/The_Terrorist_Next_Door_(novel)|The Terrorist Next Door (novel)]] (R=1) |
+
+Všetky zobrazené výsledky spĺňajú širšie kritérium detektívneho alebo mysteriózneho žánru. Pri The Red Mass vychádzam z katalógového tagu mystery, hoci opis zdôrazňuje historické dobrodružstvo. Ak by som vyžadoval výlučne dej postavený na detektívnom vyšetrovaní, toto hodnotenie by bolo potrebné sprísniť.
+
+==== Relevantnosť lokálnych variantov – Precision@5 ====
+
+^ Dopyt ^ Starý – klasické IDF ^ Starý – vyhladené IDF ^ Lucene FadedPage ^ Lucene full outer ^
+| fiction romance | 5/5 | 5/5 | 5/5 | 5/5 |
+| war tribunal | 5/5 | 5/5 | 5/5 | 5/5 |
+| Rosika Storey | 5/5 | 5/5 | 5/5 | 5/5 |
+| Agatha Christie | 0/5 | 0/5 | 0/5 | 3/5 |
+| detective mystery | 5/5 | 5/5 | 5/5 | 5/5 |
+| Priemer P@5 | 80 % | 80 % | 80 % | 92 % |
+
+Na týchto piatich dopytoch dosiahli oba pôvodné varianty a Lucene FadedPage priemer 80 %, plný index 92 %. Rozdiel vznikol pri Agatha Christie a súvisí s wiki-only dielami. Nie je to dôkaz, že Lucene je všeobecne o 12 percentuálnych bodov lepšie; test je malý a kolekcie sú rozdielne.
+
+==== Rýchlosť vyhľadávania ====
+
+Uvádzam medián piatich meraní po jednom zahrievacom dopyte. Čas zahŕňa načítanie výsledkov cez Python a výber piatich rôznych URL; nezahŕňa otvorenie indexu, štart Dockeru, indexovanie ani sieť. Tieto čísla sú pre tento počítač a tento beh. Pri čase obmedzenej full outer verzie sa navyše vykonáva výber FadedPage výsledkov z dlhšieho zoznamu; jej merania sú v TSV, ale nemiešam ich do hlavnej tabuľky.
+
+^ Dopyt ^ Starý – klasické IDF [ms] ^ Starý – vyhladené IDF [ms] ^ Lucene FadedPage [ms] ^ Lucene full outer [ms] ^
+| fiction romance | 3.045 | 3.134 | 4.458 | 5.036 |
+| war tribunal | 0.622 | 0.779 | 1.362 | 2.247 |
+| Rosika Storey | 0.033 | 0.035 | 0.945 | 1.395 |
+| Agatha Christie | 0.049 | 0.049 | 0.944 | 1.522 |
+| detective mystery | 0.765 | 0.726 | 1.037 | 1.768 |
+
+V tomto meraní bol pôvodný index rýchlejší. Je to malý index načítaný do Python slovníkov; PyLucene má aj réžiu Java/Python a plný index obsahuje podstatne viac dokumentov. Nemám preto podklad tvrdiť, že nové riešenie je rýchlejšie. Jeho prínosom sú širšie dáta a podporované typy dopytov.
+
+===== 3. Porovnanie s Googlom a katalógom FadedPage =====
+
+V tomto porovnaní používam „Full outer → FadedPage“, aby sa do porovnania s Google site:fadedpage.com nedostali wiki-only výsledky. Pomlčka znamená, že pre danú pozíciu neexistuje výsledok; nenahrádzal som ju výsledkom iného dopytu.
+
+==== 1. fiction romance ====
+
+^ Zadanie ^ Odkaz / hodnota ^
+| Google | [[https://www.google.com/search?q=site%3Afadedpage.com+fiction+romance&hl=en|site:fadedpage.com fiction romance]] |
+| FadedPage | [[https://www.fadedpage.com/csearch.php?category=Fiction%3ARomance|Category = Fiction:Romance]] |
+
+^ # ^ Full outer → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20150650|Gerald Cranston's Lady]] (R=1) | [[https://www.fadedpage.com/|Faded Page]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20220141|Le Feu sous la Cendre]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20130710|The Love Story of Aliette Brunton]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20181047|Miss Bishop]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20150539|Peter Jameson: A Modern Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20161226|The Jade of Destiny]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20150228|Linnet; A Romance]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20130703|Venus in Boston]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20190132|The Young Lovell: A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20260513|The Type-Writer Girl]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20140415|Trionfo della Morte]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20220444|Where Beauty Dwells]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20231116|The Scruples of Harold]] (R=1) |
+
+Náš výber obsahuje päť relevantných diel. Google dal na prvé miesto úvodnú stránku, ktorá podľa kritéria konkrétneho diela dostala R = 0; ďalšie štyri knihy sú relevantné. Katalóg našiel relevantné knihy cez kategóriu Fiction:Romance. Rozdielne poradie samo osebe neznamená rozdielnu relevantnosť.
+
+==== 2. war tribunal ====
+
+^ Zadanie ^ Odkaz / hodnota ^
+| Google | [[https://www.google.com/search?q=site%3Afadedpage.com+war+tribunal&hl=en|site:fadedpage.com war tribunal]] |
+| FadedPage | [[https://www.fadedpage.com/csearch.php?title=war+tribunal|Title = war tribunal]] |
+
+^ # ^ Full outer → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20170620|Trial of the Major War Criminals… (Vol. 05)]] (R=1) | — | — |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20170225|Trial of the Major War Criminals… (Vol. 03)]] (R=1) | — | — |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20170912|Trial of the Major War Criminals… (Vol. 07)]] (R=1) | — | — |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20160208|Trial of the Major War Criminals… (Vol. 01)]] (R=1) | — | — |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20170348|Trial of the Major War Criminals… (Vol. 04)]] (R=1) | — | — |
+
+Naša aplikácia našla relevantné zväzky tribunálu. Google pri presnom uvedenom site: dopyte nevrátil žiadne dokumenty. Katalóg FadedPage nevrátil výsledok pre Title = war tribunal. Je to záznam tohto konkrétneho zadania, nie tvrdenie, že Google tieto knihy nikdy nenájde alebo že na FadedPage chýbajú.
+
+==== 3. Rosika Storey ====
+
+^ Zadanie ^ Odkaz / hodnota ^
+| Google | [[https://www.google.com/search?q=site%3Afadedpage.com+Rosika+Storey&hl=en|site:fadedpage.com Rosika Storey]] |
+| FadedPage | [[https://www.fadedpage.com/csearch.php?tags=Madame+Storey+%28Fictional+character%29|Keyword = Madame Storey (Fictional character)]] |
+
+^ # ^ Full outer → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20141048|The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)]] (R=1) | — | [[https://www.fadedpage.com/showbook.php?pid=20141048|The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20141050|The Kidnapping of Madame Storey and Other Stories (Madame Storey)]] (R=1) | — | [[https://www.fadedpage.com/showbook.php?pid=20201267|The Casual Murderer and other stories (Madame Storey #6)]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20141054|The Under Dogs (Madame Storey #2)]] (R=1) | — | [[https://www.fadedpage.com/showbook.php?pid=20210140|Dangerous Cargo (Madame Storey #8)]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20141055|The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)]] (R=1) | — | [[https://www.fadedpage.com/showbook.php?pid=20141049|The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20141049|The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)]] (R=1) | — | [[https://www.fadedpage.com/showbook.php?pid=20140834|Easy to Kill (Madame Storey #5)]] (R=1) |
+
+Naša aplikácia aj katalógový tag našli relevantné príbehy. Google site: pri tomto dopyte nevrátil dokumenty. Katalóg mal spolu 10 výsledkov; uvádzam prvých päť v jeho poradí.
+
+==== 4. Agatha Christie ====
+
+^ Zadanie ^ Odkaz / hodnota ^
+| Google | [[https://www.google.com/search?q=site%3Afadedpage.com+Agatha+Christie&hl=en|site:fadedpage.com Agatha Christie]] |
+| FadedPage | [[https://www.fadedpage.com/csearch.php?author=Christie%2C+Agatha|Author = Christie, Agatha]] |
+
+^ # ^ Full outer → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20250922|Writing is Work]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20110706|The Frightened Wife and Other Murder Stories]] (R=0) | — |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20201128|Lady Godiva at the Springs]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20200977|At the Foot of the Hill]] (R=0) | — |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20110706|The Frightened Wife and Other Murder Stories]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20220249|Twenty-Three and a Half Hours' Leave]] (R=0) | — |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20200970|The Prize Pumpkin Pie]] (R=0) | [[https://www.fadedpage.com/sc/wentworth.php|The Works of Patricia Wentworth (1878-1961)]] (R=0) | — |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20201025|The Altar of Freedom]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20220451|The Album]] (R=0) | — |
+
+Náš výber aj Google vrátili stránky týkajúce sa iných autorov, preto podľa zvoleného zámeru dostali R = 0. Katalóg pri autorovi Christie, Agatha nevrátil knihy. Nulový výsledok katalógu je tu užitočnejší než predstieranie zhody autora; P@5 však samotnú správnosť odmietnutia odpovede nemeria.
+
+==== 5. detective mystery ====
+
+^ Zadanie ^ Odkaz / hodnota ^
+| Google | [[https://www.google.com/search?q=site%3Afadedpage.com+detective+mystery&hl=en|site:fadedpage.com detective mystery]] |
+| FadedPage | [[https://www.fadedpage.com/csearch.php?tags=detective%2Cmystery|Keyword = detective,mystery]] |
+
+^ # ^ Full outer → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20131130|The Kennel Murder Case (Philo Vance #6)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20201272|The Mystery of the 99 Steps (Nancy Drew Mystery #43)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20201161|The Clue in the Diary [Revised Edition] (Nancy Drew Mystery [Revised] #7)]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20200919|The Garden Murder Case (Philo Vance #9)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170121|Nicholas Goade, Detective]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210142|The Clue in the Old Stagecoach (Nancy Drew Mystery #37)]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20230334|The Mystery of Cabin Island (Hardy Boys #8)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20201161|The Clue in the Diary [Revised Edition] (Nancy Drew ...]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210512|The Clue of the Dancing Puppet (Nancy Drew Mystery #39)]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20210106|The Password to Larkspur Lane (Nancy Drew Mystery #10)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210450|Nancy's Mysterious Letter [Revised] (Nancy Drew ...]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210165|The Clue of the Whistling Bagpipes (Nancy Drew Mystery #41)]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20171027|The Stoat]] (R=1) | [[https://www.fadedpage.com/topdownloads.php?mode=title&period=all|Top Downloads]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20191065|The Hidden Staircase [Revised Edition] (Nancy Drew Mystery [Revised] #2)]] (R=1) |
+
+Náš výber aj katalóg obsahujú päť relevantných diel. Google našiel štyri relevantné knihy a všeobecný rebríček Top Downloads. Rebríček môže byť užitočný pri prehliadaní, ale podľa kritéria konkrétneho diela má R = 0.
+
+==== Relevantnosť externého porovnania – Precision@5 ====
+
+^ Dopyt ^ Full outer → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| fiction romance | 5/5 (vrátené 5) | 4/5 (vrátené 5) | 5/5 (vrátené 5) |
+| war tribunal | 5/5 (vrátené 5) | 0/5 (vrátené 0) | 0/5 (vrátené 0) |
+| Rosika Storey | 5/5 (vrátené 5) | 0/5 (vrátené 0) | 5/5 (vrátené 5) |
+| Agatha Christie | 0/5 (vrátené 5) | 0/5 (vrátené 5) | 0/5 (vrátené 0) |
+| detective mystery | 5/5 (vrátené 5) | 4/5 (vrátené 5) | 5/5 (vrátené 5) |
+
+Z týchto čísel nerobím všeobecný rebríček vyhľadávačov. Google prehľadáva živý web obmedzený doménou, katalóg používa iné polia a moje indexy pracujú s uloženým výberom stránok. Pri Googlu hodnotím konkrétne knihy, takže všeobecné stránky majú nižšie hodnotenie. Pri katalógu som pri niektorých zámeroch použil kategóriu alebo tag namiesto doslovného textu. Google ani FadedPage som nemeral časovo proti lokálnemu indexu, pretože by sa pripočítala sieť a odlišné prostredie.
+
+===== 4. Čo z evaluácie vyplýva =====
+
+Najväčší prínos full outer indexu je rozšírenie kolekcie o diela z Wikipédie. Vidno to napríklad pri Agathe Christie a Hitler’s Generals on Trial. Pri bežných žánroch sa často zmení ponuka a poradie, ale všetky varianty už vracajú relevantné knihy.
+
+Slabinou všeobecného fulltextu je rozlíšenie mena autora od zmienky o ňom. AND zabezpečuje prítomnosť slov, nie správne autorstvo ani rovnaké správanie ako Google. Pri presnej požiadavke na autora je vhodné použiť autorové pole alebo filter; tento experiment zámerne testoval voľný text.
+
+Full outer join podľa názvu môže prepájať rôzne rovnomenné diela. V tejto evaluácii hodnotím vracané dielo podľa jeho pôvodných údajov a odkazu, nie automaticky podľa pripojeného wiki textu. Kvalitu všetkých 1 533 prepojení som týmto testom neoveril. Rovnako nepočítam recall, pretože nemám ručne označené všetky relevantné dokumenty v celej kolekcii.
+
+===== 5. Podklady na kontrolu =====
+
+vysledky_a_hodnotenie.tsv obsahuje všetkých 155 vrátených výsledkov, ich poradie, URL, hodnotenie a dôvod. metriky.tsv obsahuje aj počty vrátených výsledkov a P@5. merania_rychlosti.tsv obsahuje všetkých päť opakovaní. podklady.json uchováva dopyty, nastavenia formulárov, časy zberu a výsledky. Pôvodné surové záznamy zostávajú lokálne v reports/evaluation_20261207.

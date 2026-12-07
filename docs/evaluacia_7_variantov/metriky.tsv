@@ -1,0 +1,43 @@
+﻿case	engine	unsupported	returned_top5	relevant_top5	precision_at_5	precision_returned	median_ms
+author_doyle	old	False	5	2	0.4	0.4	0.16490000416524708
+author_doyle	full	False	5	3	0.6	0.6	8.158599994203541
+author_doyle	fadedpage	False	5	4	0.8	0.8	3.599800998927094
+author_doyle	google_faded	False	0	0	0.0		
+author_doyle	wikipedia	False	5	2	0.4	0.4	3.020100004505366
+author_doyle	google_wiki	False	5	0	0.0	0.0	
+author_doyle	google_both	False	5	0	0.0	0.0	
+title_money	old	False	1	1	0.2	1.0	0.11140000424347818
+title_money	full	False	5	0	0.0	0.0	3.5488010034896433
+title_money	fadedpage	False	1	1	0.2	1.0	0.8918999956222251
+title_money	google_faded	False	5	2	0.4	0.4	
+title_money	wikipedia	False	5	0	0.0	0.0	2.2129999997559935
+title_money	google_wiki	False	5	0	0.0	0.0	
+title_money	google_both	False	5	2	0.4	0.4	
+genre_scifi	old	False	5	5	1.0	1.0	3.251100002671592
+genre_scifi	full	False	5	4	0.8	0.8	2.9667000053450465
+genre_scifi	fadedpage	False	5	5	1.0	1.0	1.5880999999353662
+genre_scifi	google_faded	False	5	5	1.0	1.0	
+genre_scifi	wikipedia	False	5	5	1.0	1.0	2.3236999986693263
+genre_scifi	google_wiki	False	5	0	0.0	0.0	
+genre_scifi	google_both	False	5	0	0.0	0.0	
+storey	old	False	5	5	1.0	1.0	0.0351999988197349
+storey	full	False	5	5	1.0	1.0	1.2442000006558374
+storey	fadedpage	False	5	5	1.0	1.0	1.0217000017291866
+storey	google_faded	False	5	5	1.0	1.0	
+storey	wikipedia	False	0	0	0.0		0.31429999944521114
+storey	google_wiki	False	3	0	0.0	0.0	
+storey	google_both	False	5	5	1.0	1.0	
+range_wells	old	True	0	0			
+range_wells	full	False	5	3	0.6	0.6	2.8509010007837787
+range_wells	fadedpage	False	1	1	0.2	1.0	1.4366000032168813
+range_wells	google_faded	False	1	0	0.0	0.0	
+range_wells	wikipedia	False	5	2	0.4	0.4	1.9494999942253344
+range_wells	google_wiki	False	5	0	0.0	0.0	
+range_wells	google_both	False	5	0	0.0	0.0	
+sherlock	old	False	5	1	0.2	0.2	0.03429999924264848
+sherlock	full	False	5	5	1.0	1.0	1.4099999971222132
+sherlock	fadedpage	False	5	1	0.2	0.2	1.3039010009379126
+sherlock	google_faded	False	5	1	0.2	0.2	
+sherlock	wikipedia	False	5	5	1.0	1.0	1.8096999992849305
+sherlock	google_wiki	False	5	1	0.2	0.2	
+sherlock	google_both	False	5	0	0.0	0.0	

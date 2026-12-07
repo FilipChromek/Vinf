@@ -1,0 +1,36 @@
+﻿query	engine	returned_top5	relevant_top5	precision_at_5	precision_returned	median_ms
+fiction romance	old_classic_and	5	5	1.0	1.0	3.0447990002357983
+fiction romance	old_smooth_and	5	5	1.0	1.0	3.133699000500201
+fiction romance	lucene_fadedpage_and	5	5	1.0	1.0	4.458098999748472
+fiction romance	lucene_full_outer_and	5	5	1.0	1.0	5.035799000324914
+fiction romance	lucene_full_outer_fadedpage_and	5	5	1.0	1.0	7.937098000184051
+fiction romance	google_site	5	4	0.8	0.8	
+fiction romance	fadedpage_catalogue	5	5	1.0	1.0	
+war tribunal	old_classic_and	5	5	1.0	1.0	0.6217990003278828
+war tribunal	old_smooth_and	5	5	1.0	1.0	0.7789999999658903
+war tribunal	lucene_fadedpage_and	5	5	1.0	1.0	1.3621990001411177
+war tribunal	lucene_full_outer_and	5	5	1.0	1.0	2.2472999999081367
+war tribunal	lucene_full_outer_fadedpage_and	5	5	1.0	1.0	4.041797999889241
+war tribunal	google_site	0	0	0.0		
+war tribunal	fadedpage_catalogue	0	0	0.0		
+Rosika Storey	old_classic_and	5	5	1.0	1.0	0.032899999496294186
+Rosika Storey	old_smooth_and	5	5	1.0	1.0	0.034699999559961725
+Rosika Storey	lucene_fadedpage_and	5	5	1.0	1.0	0.9454999999434222
+Rosika Storey	lucene_full_outer_and	5	5	1.0	1.0	1.3949000003776746
+Rosika Storey	lucene_full_outer_fadedpage_and	5	5	1.0	1.0	3.5443979995761765
+Rosika Storey	google_site	0	0	0.0		
+Rosika Storey	fadedpage_catalogue	5	5	1.0	1.0	
+Agatha Christie	old_classic_and	5	0	0.0	0.0	0.04910000006930204
+Agatha Christie	old_smooth_and	5	0	0.0	0.0	0.048799999603943434
+Agatha Christie	lucene_fadedpage_and	5	0	0.0	0.0	0.9435000001758453
+Agatha Christie	lucene_full_outer_and	5	3	0.6	0.6	1.521799000329338
+Agatha Christie	lucene_full_outer_fadedpage_and	5	0	0.0	0.0	22.32949799963535
+Agatha Christie	google_site	5	0	0.0	0.0	
+Agatha Christie	fadedpage_catalogue	0	0	0.0		
+detective mystery	old_classic_and	5	5	1.0	1.0	0.7648999999219086
+detective mystery	old_smooth_and	5	5	1.0	1.0	0.7261999999172986
+detective mystery	lucene_fadedpage_and	5	5	1.0	1.0	1.0371999997005332
+detective mystery	lucene_full_outer_and	5	5	1.0	1.0	1.7675989993222174
+detective mystery	lucene_full_outer_fadedpage_and	5	5	1.0	1.0	32.38989599958586
+detective mystery	google_site	5	4	0.8	0.8	
+detective mystery	fadedpage_catalogue	5	5	1.0	1.0	

@@ -1,0 +1,282 @@
+====== Doplnková evaluácia – autor, názov, žáner a rok ======
+
+Dátum: 7. 12. 2026. Doplnil som sedem nových dopytov k pôvodnému porovnaniu. Testoval som existujúce indexy; kód vyhľadávania ani indexy som pri evaluácii nemenil. Pôvodný dokument s piatimi dopytmi zostal zachovaný.
+
+===== 1. Ako som postupoval =====
+
+Pri každom zámere uvádzam najviac päť rôznych URL v pôvodnom poradí. Porovnávam starý index s AND, Lucene nad FadedPage, full outer index a ten istý full outer index s konkrétnymi poľami alebo filtrami. Pri externom porovnaní z výberu cez polia/filtre ponechávam len FadedPage výsledky; wiki-only knihy do tohto porovnania nezaraďujem.
+
+Rozlišujem dva experimenty: bežný text proti bežnému textu a splnenie rovnakého zámeru pomocou možností jednotlivých systémov. Google nemá naše pole authors ani číselný filter year. Použil som site:fadedpage.com, pri názvoch úvodzovky a pri intervale zápis 1895..1898. Nie je to identický dotazovací jazyk. Katalóg FadedPage som zadával cez jeho vlastné polia so zoradením Automatic.
+
+Vybral som aj prípady, kde FadedPage nemá hľadané dielo: názov knihy z Wikipédie tak ukáže rozdiel v pokrytí kolekcií. Navyše som pridal The Money Moon, ktoré sa nachádza v pôvodných dátach. Dopyty preto nie sú reprezentatívnou náhodnou vzorkou a neurčujem z nich všeobecného víťaza.
+
+^ Zámer ^ Bežný lokálny text ^ Polia / filtre ^
+| Autor: Arthur Conan Doyle | Arthur Conan Doyle | authors:(arthur conan doyle) |
+| Názov: The Hound of the Baskervilles | The Hound of the Baskervilles | title:"The Hound of the Baskervilles" |
+| Názov: Pride and Prejudice | Pride and Prejudice | title:"Pride and Prejudice" |
+| Názov: The Money Moon | The Money Moon | title:"The Money Moon" |
+| Kategória / žáner: science fiction | science fiction | *:* / tag=science fiction |
+| Autor + rok: Arthur Conan Doyle, 1902 | Arthur Conan Doyle 1902 | authors:(arthur conan doyle) / year_from=1902, year_to=1902 |
+| Autor + interval: H. G. Wells, 1895–1898 | H G Wells AND (1895 OR 1896 OR 1897 OR 1898) | authors:(wells AND (herbert OR h)) / year_from=1895, year_to=1898 |
+
+Pri intervale Wells používa bežný Lucene text štyri roky spojené OR; stále ide iba o výskyty čísel v texte. Starý porovnávací AND wrapper nevie takýto Boolean ani číselný interval, preto ho označujem Nepodporované. Nepočítam ho ako nula relevantných výsledkov. V našom aktuálnom rozhraní sa číselné roky zadávajú cez -YearFrom a -YearTo, nie cez text year:[1895 TO 1898].
+
+==== Hodnotenie ====
+
+R=1 znamená, že výsledok spĺňa zámer; R=0 že ho nespĺňa. Pri autorovi chcem jeho diela, nie knihy o ňom. Pri názve chcem pôvodné hľadané dielo, nie pokračovanie, paródiu alebo adaptáciu. Pri žánri vychádzam z tagov a opisu. Pri roku posudzujem rok daného diela, nie ľubovoľný letopočet v texte. Wellsov prípad vylučuje neautorizované úpravy pôvodného diela.
+
+V súhrne uvádzam relevantné / vrátené výsledky. Pri hľadaní jediného názvu je jeden správny výsledok úspech, preto neoznačujem 1/5 automaticky za slabý výsledok. V podrobnom TSV sú aj P@5, podiel relevantných medzi vrátenými a poradie prvého relevantného výsledku. Nula vrátených výsledkov nemá definovanú presnosť medzi vrátenými. Recall nepočítam.
+
+===== 2. Lokálne výsledky a porovnanie s webom =====
+
+==== 1. Autor: Arthur Conan Doyle – lokálne indexy ====
+
+Text: Arthur Conan Doyle. Polia/filtre: authors:(arthur conan doyle); bez ďalších filtrov.
+
+^ # ^ Starý – text AND ^ Lucene FadedPage – text ^ Full outer – text ^ Full outer – polia/filtre ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20190406|Edge of the Unknown]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20251213|Uncollected Stories: The Unknown Conan Doyle]] (R=1) | [[https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories|Danger! and Other Stories]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20160532|The Case-Book of Sherlock Holmes (Sherlock Holmes #9)]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20251213|Uncollected Stories: The Unknown Conan Doyle]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20190406|Edge of the Unknown]] (R=1) | [[https://en.wikipedia.org/wiki/Magic_(Haig_play)|Magic (Haig play)]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20250845|The Maracot Deep]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20151101|The Sapphire]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20250845|The Maracot Deep]] (R=1) | [[https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling|On Conan Doyle; or, The Whole Art of Storytelling]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20190406|Edge of the Unknown]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20151208|The House in Lordship Lane]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20160532|The Case-Book of Sherlock Holmes (Sherlock Holmes #9)]] (R=1) | [[https://en.wikipedia.org/wiki/The_Refugees_(novel)|The Refugees (novel)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20251213|Uncollected Stories: The Unknown Conan Doyle]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20160234|Fire Over England]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20151208|The House in Lordship Lane]] (R=0) | [[https://en.wikipedia.org/wiki/The_Doings_of_Raffles_Haw|The Doings of Raffles Haw]] (R=1) | [[https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes|The Memoirs of Sherlock Holmes]] (R=1) |
+
+Hľadanie v poli authors odlíši autora od zmienky o ňom. V pôvodnej kolekcii sú štyri knihy Doyla a všetky štyri našiel aj obmedzený výber z plného indexu. Plný index cez polia navyše zaradil The Memoirs of Sherlock Holmes. Bežný fulltext vracia aj Magic, hru Davida Haiga o Doylovi, a životopisnú knihu Michaela Dirdu.
+
+==== 1. Autor: Arthur Conan Doyle – Google a FadedPage ====
+
+Google: site:fadedpage.com Arthur Conan Doyle. FadedPage: author=Doyle, Arthur Conan. Katalóg spolu vrátil 4 výsledkov; tu je najviac prvých päť.
+
+^ # ^ Polia/filtre → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20160532|The Case-Book of Sherlock Holmes (Sherlock Holmes #9)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20251213|Uncollected Stories: The Unknown Conan Doyle]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20160532|The Case-Book of Sherlock Holmes (Sherlock Holmes #9)]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20250845|The Maracot Deep]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20160532|The Case-Book of Sherlock Holmes (Sherlock Holmes #9)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20190406|Edge of the Unknown]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20190406|Edge of the Unknown]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20190406|Edge of the Unknown]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20250845|The Maracot Deep]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20251213|Uncollected Stories: The Unknown Conan Doyle]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20250845|The Maracot Deep]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20251213|Uncollected Stories: The Unknown Conan Doyle]] (R=1) |
+| 5 | — | [[https://www.fadedpage.com/showbook.php?pid=20260610|The Dean's Elbow]] (R=0) | — |
+
+Relevantné / vrátené: Polia/filtre → FadedPage: 4/4, Google site:fadedpage.com: 4/5, Katalóg FadedPage: 4/4.
+
+==== 2. Názov: The Hound of the Baskervilles – lokálne indexy ====
+
+Text: The Hound of the Baskervilles. Polia/filtre: title:"The Hound of the Baskervilles"; bez ďalších filtrov.
+
+^ # ^ Starý – text AND ^ Lucene FadedPage – text ^ Full outer – text ^ Full outer – polia/filtre ^
+| 1 | — | — | [[https://en.wikipedia.org/wiki/The_Revenge_of_the_Hound|The Revenge of the Hound]] (R=0) | [[https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles|The Hound of the Baskervilles]] (R=1) |
+| 2 | — | — | [[https://en.wikipedia.org/wiki/Sherlock_Holmes_Was_Wrong|Sherlock Holmes Was Wrong]] (R=0) | — |
+| 3 | — | — | [[https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles|The Hound of the Baskervilles]] (R=1) | — |
+| 4 | — | — | [[https://en.wikipedia.org/wiki/The_Moor_(novel)|The Moor (novel)]] (R=0) | — |
+| 5 | — | — | [[https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes|The Memoirs of Sherlock Holmes]] (R=0) | — |
+
+Bežný fulltext plného indexu zaradil hľadané dielo na tretie miesto; pred ním boli iné knihy, ktoré ho spomínajú. Fráza v poli title vrátila priamo The Hound of the Baskervilles. V stiahnutej FadedPage kolekcii ani v aktuálnom katalógovom dopyte toto dielo nebolo.
+
+==== 2. Názov: The Hound of the Baskervilles – Google a FadedPage ====
+
+Google: site:fadedpage.com "The Hound of the Baskervilles". FadedPage: title=The Hound of the Baskervilles. Katalóg spolu vrátil 0 výsledkov; tu je najviac prvých päť.
+
+^ # ^ Polia/filtre → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | — | [[https://www.fadedpage.com/showbook.php?pid=20150520|The Distributed Proofreaders Canada eBook of Trouble is ...]] (R=0) | — |
+| 2 | — | [[https://www.fadedpage.com/showbook.php?pid=20220325|Monster in Horse's Clothing aka Ed the Were Horse]] (R=0) | — |
+| 3 | — | [[https://www.fadedpage.com/showbook.php?pid=20170930|The Custom of the Country]] (R=0) | — |
+| 4 | — | [[https://www.fadedpage.com/showbook.php?pid=20230524|The Poet and the Lunatics—Episodes in the Life of Gabriel ...]] (R=0) | — |
+| 5 | — | [[https://www.fadedpage.com/showbook.php?pid=20210840|Never Too Late]] (R=0) | — |
+
+Relevantné / vrátené: Polia/filtre → FadedPage: 0 výsledkov, Google site:fadedpage.com: 0/5, Katalóg FadedPage: 0 výsledkov.
+
+==== 3. Názov: Pride and Prejudice – lokálne indexy ====
+
+Text: Pride and Prejudice. Polia/filtre: title:"Pride and Prejudice"; bez ďalších filtrov.
+
+^ # ^ Starý – text AND ^ Lucene FadedPage – text ^ Full outer – text ^ Full outer – polia/filtre ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20150631|Darkness at Pemberley]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20150631|Darkness at Pemberley]] (R=0) | [[https://en.wikipedia.org/wiki/Slaphappy%3A_Pride%2C_Prejudice%2C_and_Professional_Wrestling|Slaphappy: Pride, Prejudice, and Professional Wrestling]] (R=0) | [[https://en.wikipedia.org/wiki/Pride_and_Prejudice|Pride and Prejudice]] (R=1) |
+| 2 | — | — | [[https://en.wikipedia.org/wiki/Ivory_and_Bone|Ivory and Bone]] (R=0) | [[https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)|Pride and Prejudice* (*sort of)]] (R=0) |
+| 3 | — | — | [[https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls|Pride and Prejudice and Zombies: Dawn of the Dreadfuls]] (R=0) | [[https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies|Pride and Prejudice and Zombies]] (R=0) |
+| 4 | — | — | [[https://en.wikipedia.org/wiki/Pride_and_Prejudice%2A_(%2Asort_of)|Pride and Prejudice* (*sort of)]] (R=0) | [[https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies%3A_Dawn_of_the_Dreadfuls|Pride and Prejudice and Zombies: Dawn of the Dreadfuls]] (R=0) |
+| 5 | — | — | [[https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies|Pride and Prejudice and Zombies]] (R=0) | — |
+
+Bežný fulltext plného indexu nedostal pôvodný román do prvých piatich výsledkov. Fráza v title ho dala na prvé miesto, ale vrátila aj tri odvodené diela. Frázový dopyt teda znamená súvislú frázu v názve, nie rovnosť celého názvu. Darkness at Pemberley iba spomína Austenovej román.
+
+==== 3. Názov: Pride and Prejudice – Google a FadedPage ====
+
+Google: site:fadedpage.com "Pride and Prejudice". FadedPage: title=Pride and Prejudice. Katalóg spolu vrátil 0 výsledkov; tu je najviac prvých päť.
+
+^ # ^ Polia/filtre → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | — | [[https://www.fadedpage.com/showbook.php?pid=20150631|Darkness at Pemberley]] (R=0) | — |
+| 2 | — | [[https://www.fadedpage.com/showbook.php?pid=20210733|Jane Austen]] (R=0) | — |
+| 3 | — | [[https://www.fadedpage.com/showbook.php?pid=20120731|The Distributed Proofreaders Canada eBook of Mr. Bennett And ...]] (R=0) | — |
+| 4 | — | [[https://www.fadedpage.com/showbook.php?pid=201410N3|The Distributed Proofreaders Canada eBook of A Room ...]] (R=0) | — |
+| 5 | — | [[https://www.fadedpage.com/showbook.php?pid=20180415|The Common Reader, First Series]] (R=0) | — |
+
+Relevantné / vrátené: Polia/filtre → FadedPage: 0 výsledkov, Google site:fadedpage.com: 0/5, Katalóg FadedPage: 0 výsledkov.
+
+==== 4. Názov: The Money Moon – lokálne indexy ====
+
+Text: The Money Moon. Polia/filtre: title:"The Money Moon"; bez ďalších filtrov.
+
+^ # ^ Starý – text AND ^ Lucene FadedPage – text ^ Full outer – text ^ Full outer – polia/filtre ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) | [[https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon|The Man Who Sold the Moon]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) |
+| 2 | — | — | [[https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising|Luna: Moon Rising]] (R=0) | — |
+| 3 | — | — | [[https://en.wikipedia.org/wiki/The_Khaki_Mafia|The Khaki Mafia]] (R=0) | — |
+| 4 | — | — | [[https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon|From the Earth to the Moon]] (R=0) | — |
+| 5 | — | — | [[https://en.wikipedia.org/wiki/The_Old_Man_and_the_Old_Moon|The Old Man and the Old Moon]] (R=0) | — |
+
+Toto dielo na FadedPage máme. Starý index aj Lucene iba FadedPage ho našli. V bežnom fulltexte celého indexu sa po pridaní Wikipédie nedostalo do prvých piatich výsledkov. Vyhľadanie frázy v title ho vrátilo priamo. Viac dát teda nemusí zlepšiť poradie správnej knihy.
+
+==== 4. Názov: The Money Moon – Google a FadedPage ====
+
+Google: site:fadedpage.com "The Money Moon". FadedPage: title=The Money Moon. Katalóg spolu vrátil 1 výsledkov; tu je najviac prvých päť.
+
+^ # ^ Polia/filtre → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20141039|The Money Moon, A Romance]] (R=1) |
+| 2 | — | [[https://www.fadedpage.com/download-trend-chart.php?pid=20141039|Downloads for The Money Moon, A Romance]] (R=0) | — |
+| 3 | — | [[https://www.fadedpage.com/showbook.php?pid=20121242|My Lord of Wrybourne]] (R=0) | — |
+| 4 | — | [[https://www.fadedpage.com/showbook.php?pid=20191106|The Man of Destiny]] (R=0) | — |
+| 5 | — | [[https://www.fadedpage.com/allbooks.php?range=2750&n=9140|All Books: fadedpage.com]] (R=0) | — |
+
+Relevantné / vrátené: Polia/filtre → FadedPage: 1/1, Google site:fadedpage.com: 1/5, Katalóg FadedPage: 1/1.
+
+==== 5. Kategória / žáner: science fiction – lokálne indexy ====
+
+Text: science fiction. Polia/filtre: *:*; {'tag': 'science fiction'}.
+
+^ # ^ Starý – text AND ^ Lucene FadedPage – text ^ Full outer – text ^ Full outer – polia/filtre ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20240315|Chessboard Planet]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20150544|Three Go Back]] (R=1) | [[https://en.wikipedia.org/wiki/Hilldiggers|Hilldiggers]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20240302|The Eternal Moment]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20160726|Tarnished Utopia]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210638|The Head Hunters]] (R=1) | [[https://en.wikipedia.org/wiki/Fine_Prey|Fine Prey]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20130220|The Nameless City]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20220460|Brains for Bricks]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20210524|The Star Dummy]] (R=1) | [[https://en.wikipedia.org/wiki/Evolution%27s_Darling|Evolution's Darling]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20170626|From Gustible's Planet]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20220469|Lilies of Life]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20150257|The God Box]] (R=1) | [[https://en.wikipedia.org/wiki/Locating_Science_Fiction|Locating Science Fiction]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20141232|That Hideous Strength (Space Trilogy #3)]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20220475|"Seaward!"]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20200414|Arizona Zone « A » (O.S.S. 117)]] (R=1) | [[https://en.wikipedia.org/wiki/Persephone_Station|Persephone Station]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20230440|Who Goes There?]] (R=1) |
+
+Žáner overujem podľa uložených tagov, nie podľa samostatnej kategórie Wikipédie. Presný filter science fiction vracia iba dokumenty s týmto tagom. Bežný fulltext môže vrátiť aj Locating Science Fiction, čo je literárna kritika o žánri, nie science-fiction beletria. Zaradenie The Nameless City alebo Arizona Zone « A » vychádza z tagov FadedPage; nejde o nezávislé literárnovedné posúdenie.
+
+==== 5. Kategória / žáner: science fiction – Google a FadedPage ====
+
+Google: site:fadedpage.com science fiction. FadedPage: tags=science fiction. Katalóg spolu vrátil 640 výsledkov; tu je najviac prvých päť.
+
+^ # ^ Polia/filtre → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20240302|The Eternal Moment]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20230848|The Cosmic Flame]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20241219|The Robot Rocket—A Tom Corbett Space Cadet Adventure]] (R=1) |
+| 2 | [[https://www.fadedpage.com/showbook.php?pid=20130220|The Nameless City]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20200514|Space-Wolf]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20190209|Venus Mines, Incorporated]] (R=1) |
+| 3 | [[https://www.fadedpage.com/showbook.php?pid=20170626|From Gustible's Planet]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20211125|Cataclysm!]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20251029|After Worlds Collide]] (R=1) |
+| 4 | [[https://www.fadedpage.com/showbook.php?pid=20141232|That Hideous Strength (Space Trilogy #3)]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20220851|Earth Asunder!]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20200918|The Man Higher Up]] (R=1) |
+| 5 | [[https://www.fadedpage.com/showbook.php?pid=20230440|Who Goes There?]] (R=1) | [[https://www.fadedpage.com/|Faded Page]] (R=0) | [[https://www.fadedpage.com/showbook.php?pid=20250227|When Worlds Collide]] (R=1) |
+
+Relevantné / vrátené: Polia/filtre → FadedPage: 5/5, Google site:fadedpage.com: 4/5, Katalóg FadedPage: 5/5.
+
+==== 6. Autor + rok: Arthur Conan Doyle, 1902 – lokálne indexy ====
+
+Text: Arthur Conan Doyle 1902. Polia/filtre: authors:(arthur conan doyle); {'year_from': 1902, 'year_to': 1902}.
+
+^ # ^ Starý – text AND ^ Lucene FadedPage – text ^ Full outer – text ^ Full outer – polia/filtre ^
+| 1 | — | — | [[https://en.wikipedia.org/wiki/The_Great_Boer_War|The Great Boer War]] (R=0) | [[https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles|The Hound of the Baskervilles]] (R=1) |
+| 2 | — | — | [[https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes|The Memoirs of Sherlock Holmes]] (R=0) | — |
+| 3 | — | — | [[https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles|The Hound of the Baskervilles]] (R=1) | — |
+| 4 | — | — | [[https://en.wikipedia.org/wiki/The_Sittaford_Mystery|The Sittaford Mystery]] (R=0) | — |
+| 5 | — | — | — | — |
+
+Číslo 1902 v texte nie je filter roku vydania. Bežný fulltext napríklad našiel The Great Boer War s uloženým rokom 1900, lebo opis spomína aj rok 1902. Číselný filter spolu s poľom authors vrátil The Hound of the Baskervilles s rokom 1902. Pri spojených knihách year ostáva rok z FadedPage; pri wiki-only záznamoch vychádza z Wikipédie.
+
+==== 6. Autor + rok: Arthur Conan Doyle, 1902 – Google a FadedPage ====
+
+Google: site:fadedpage.com Arthur Conan Doyle 1902. FadedPage: author=Doyle, Arthur Conan, pubdate=1902. Katalóg spolu vrátil 0 výsledkov; tu je najviac prvých päť.
+
+^ # ^ Polia/filtre → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | — | — | — |
+| 2 | — | — | — |
+| 3 | — | — | — |
+| 4 | — | — | — |
+| 5 | — | — | — |
+
+Google pri tomto konkrétnom dopyte nevrátil žiadne dokumenty. To nie je dôkaz, že relevantné stránky na doméne neexistujú.
+
+Relevantné / vrátené: Polia/filtre → FadedPage: 0 výsledkov, Google site:fadedpage.com: 0 výsledkov, Katalóg FadedPage: 0 výsledkov.
+
+==== 7. Autor + interval: H. G. Wells, 1895–1898 – lokálne indexy ====
+
+Text: H G Wells AND (1895 OR 1896 OR 1897 OR 1898). Polia/filtre: authors:(wells AND (herbert OR h)); {'year_from': 1895, 'year_to': 1898}.
+
+^ # ^ Starý – text AND ^ Lucene FadedPage – text ^ Full outer – text ^ Full outer – polia/filtre ^
+| 1 | Nepodporované | [[https://www.fadedpage.com/showbook.php?pid=20190126|Select Conversations with an Uncle]] (R=1) | [[https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others|The Plattner Story and Others]] (R=1) | [[https://www.fadedpage.com/showbook.php?pid=20190126|Select Conversations with an Uncle]] (R=1) |
+| 2 | — | — | [[https://en.wikipedia.org/wiki/Sir_George_Tressady|Sir George Tressady]] (R=0) | [[https://en.wikipedia.org/wiki/The_Wonderful_Visit|The Wonderful Visit]] (R=1) |
+| 3 | — | — | [[https://en.wikipedia.org/wiki/Tales_of_Space_and_Time|Tales of Space and Time]] (R=0) | [[https://en.wikipedia.org/wiki/The_Wheels_of_Chance|The Wheels of Chance]] (R=1) |
+| 4 | — | — | [[https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)|The Star (Wells short story)]] (R=1) | [[https://en.wikipedia.org/wiki/Fighters_from_Mars|Fighters from Mars]] (R=0) |
+| 5 | — | — | [[https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents|The Stolen Bacillus and Other Incidents]] (R=1) | [[https://en.wikipedia.org/wiki/The_Plattner_Story|The Plattner Story]] (R=1) |
+
+Interval je vrátane oboch hraníc. Filter našiel aj Fighters from Mars: metadáta uvádzajú Wellsa a rok 1897, ale opis hovorí o neautorizovaných upravených verziách. Pri zámere nájsť pôvodné Wellsove diela ho hodnotím R=0. Opačným problémom je chýbajúci číselný rok: The Plattner Story and Others (1897), The Star (1897) a The Stolen Bacillus and Other Incidents (1895) majú rok v úvode článku, ale nemajú ho v poli year. Fulltext ich môže nájsť, číselný filter ich vylúči.
+
+==== 7. Autor + interval: H. G. Wells, 1895–1898 – Google a FadedPage ====
+
+Google: site:fadedpage.com H G Wells 1895..1898. FadedPage: author=Wells, H. G. (Herbert George), pubdate=1895-1898. Katalóg spolu vrátil 1 výsledkov; tu je najviac prvých päť.
+
+^ # ^ Polia/filtre → FadedPage ^ Google site:fadedpage.com ^ Katalóg FadedPage ^
+| 1 | [[https://www.fadedpage.com/showbook.php?pid=20190126|Select Conversations with an Uncle]] (R=1) | — | [[https://www.fadedpage.com/showbook.php?pid=20190126|Select Conversations with an Uncle]] (R=1) |
+| 2 | — | — | — |
+| 3 | — | — | — |
+| 4 | — | — | — |
+| 5 | — | — | — |
+
+Google pri tomto konkrétnom dopyte nevrátil žiadne dokumenty. To nie je dôkaz, že relevantné stránky na doméne neexistujú.
+
+Relevantné / vrátené: Polia/filtre → FadedPage: 1/1, Google site:fadedpage.com: 0 výsledkov, Katalóg FadedPage: 1/1.
+
+===== 3. Súhrn výsledkov =====
+
+^ Zámer ^ Starý text ^ Lucene FadedPage text ^ Full outer text ^ Full outer polia ^
+| Autor: Arthur Conan Doyle | 2/5 | 4/5 | 3/5 | 5/5 |
+| Názov: The Hound of the Baskervilles | 0 výsledkov | 0 výsledkov | 1/5 | 1/1 |
+| Názov: Pride and Prejudice | 0/1 | 0/1 | 0/5 | 1/4 |
+| Názov: The Money Moon | 1/1 | 1/1 | 0/5 | 1/1 |
+| Kategória / žáner: science fiction | 5/5 | 5/5 | 4/5 | 5/5 |
+| Autor + rok: Arthur Conan Doyle, 1902 | 0 výsledkov | 0 výsledkov | 1/4 | 1/1 |
+| Autor + interval: H. G. Wells, 1895–1898 | Nepodporované | 1/1 | 3/5 | 4/5 |
+
+Polia a filtre pomohli odlíšiť autora od zmienky, názov od opisu a rok od ľubovoľného čísla. Neznamená to však, že filtre opravia nesprávne alebo chýbajúce metadáta. Našiel som prípad chýbajúcich rokov aj sporného autorstva upravenej verzie. Fráza v názve tiež nie je presná rovnosť názvu.
+
+Zväčšenie kolekcie o Wikipédiu rozšírilo dostupné diela, ale pri voľnom texte niekedy zhoršilo prvých päť výsledkov. Jasne to vidno pri The Money Moon a Pride and Prejudice. Výsledky preto nepodporujú tvrdenie, že nový fulltext je vždy relevantnejší.
+
+==== Čas lokálneho vyhľadávania ====
+
+Medián piatich meraní po jednom zahrievacom dopyte, v milisekundách. Zahŕňa načítanie výsledkov a výber rôznych URL; nezahŕňa otvorenie indexov ani Docker. Časy Googlu a FadedPage s lokálnym vyhľadávaním neporovnávam. Pri samotnom filtri tagu majú výsledky rovnaké skóre; ich poradie preto nie je jemným hodnotením relevantnosti.
+
+^ Zámer ^ Starý – text AND [ms] ^ Lucene FadedPage – text [ms] ^ Full outer – text [ms] ^ Full outer – polia/filtre [ms] ^
+| Autor: Arthur Conan Doyle | 0.157 | 3.640 | 6.624 | 2.336 |
+| Názov: The Hound of the Baskervilles | 0.006 | 0.428 | 4.104 | 0.617 |
+| Názov: Pride and Prejudice | 0.023 | 0.639 | 2.788 | 0.989 |
+| Názov: The Money Moon | 0.228 | 0.476 | 3.078 | 0.781 |
+| Kategória / žáner: science fiction | 2.907 | 1.123 | 3.147 | 1.275 |
+| Autor + rok: Arthur Conan Doyle, 1902 | 0.215 | 0.454 | 1.688 | 1.449 |
+| Autor + interval: H. G. Wells, 1895–1898 | — | 0.667 | 2.822 | 1.457 |
+
+===== 4. Ako si dopyty spustím =====
+
+Najskôr prejdem do F:\Vinf\github-publish a spustím Docker Desktop. Nasledujúce príkazy spúšťajú aktuálny full outer index; predvolený počet výsledkov konzoly je 10. V evaluácii vyberám najviac päť rôznych URL.
+
+==== Autor: Arthur Conan Doyle ====
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search -Query 'authors:(arthur conan doyle)'
+
+==== Názov: The Hound of the Baskervilles ====
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search -Query 'title:"The Hound of the Baskervilles"'
+
+==== Názov: Pride and Prejudice ====
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search -Query 'title:"Pride and Prejudice"'
+
+==== Názov: The Money Moon ====
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search -Query 'title:"The Money Moon"'
+
+==== Kategória / žáner: science fiction ====
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search -Query '*:*' -Tag 'science fiction'
+
+==== Autor + rok: Arthur Conan Doyle, 1902 ====
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search -Query 'authors:(arthur conan doyle)' -YearFrom 1902 -YearTo 1902
+
+==== Autor + interval: H. G. Wells, 1895–1898 ====
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search -Query 'authors:(wells AND (herbert OR h))' -YearFrom 1895 -YearTo 1898
+
+Parameter -Tag používa presný normalizovaný tag; pri všeobecnejšom žánrovom hľadaní sa dá použiť napríklad tags:"science fiction". Filter roku používa pole year. Samostatné wiki_year sa v Python CLI vyberá prepínačom --wiki-year; v týchto testoch som ho nepoužil. Authors je analyzované textové pole, nie overenie identity osoby.
+
+===== 5. Podklady =====
+
+vysledky_a_hodnotenie.tsv obsahuje 128 vrátených výsledkov, názvy, odkazy, autorov, uložený rok, hodnotenie a jeho dôvod. metriky.tsv obsahuje počty a metriky; merania_rychlosti.tsv päť opakovaní každého lokálneho merania. podklady.json uchováva presné dopyty, filtre, parametre formulárov, poradie a časy zberu. Výsledky Google sú z neprihláseného Chrome s anglickým rozhraním, zo Slovenska. Surové záznamy zostávajú lokálne v reports/evaluation_extra_20261207; overovacie odkazy a údaje z päty Googlu do dokumentov neexportujem.

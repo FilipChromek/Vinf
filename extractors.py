@@ -124,20 +124,13 @@ def extract_wiki(record):
     if re.search(r"\{\{\s*(?:disambiguation|disambig|dab|hndis)\b", text, re.I):
         return None
     box_type, fields = infobox(text)
-    categories = re.findall(r"\[\[Category:([^]|]+)", text, re.I)
     if box_type in {"book", "novel", "novella", "short story", "poem", "play"}:
         kind = "book"
-    elif box_type in {"writer", "author", "poet"} or (
-        box_type in {"person", "scientist", "philosopher", "academic"}
-        and re.search(r"writer|novelist|poet|author|journalist|editor", fields.get("occupation", "") + " ".join(categories), re.I)
-    ) or re.search(r"\b(?:novelists|writers|poets)\b", " ".join(categories), re.I):
-        kind = "person"
     else:
+        # Only literary works enter the new dataset; no author biographies.
         return None
     authors = field_values(fields.get("author", ""))
     names = [title, clean_wiki(fields.get("name", ""))]
-    if kind == "person":
-        names += field_values(fields.get("pseudonym", "")) + field_values(fields.get("birth_name", ""))
     summary = clean_wiki(re.split(r"(?m)^==+[^=]", text, maxsplit=1)[0])[:6000]
     plot = re.search(r"(?im)^==\s*(?:Plot(?: summary| synopsis)?|Synopsis)\s*==\s*\n(.*?)(?=^==[^=]|\Z)", text, re.S)
     date = fields.get("pub_date", fields.get("release_date", fields.get("publication_date", "")))
@@ -145,11 +138,10 @@ def extract_wiki(record):
     return {
         "kind": kind, "id": page_id.group(1), "title": title,
         "url": "https://en.wikipedia.org/wiki/" + quote(title.replace(" ", "_"), safe="()_"),
-        "keys": sorted({k for n in names if n for k in (person_keys(n) if kind == "person" else title_keys(n))}),
-        "authors": authors, "author_keys": sorted({k for a in authors for k in person_keys(a)}),
+        "keys": sorted({k for n in names if n for k in title_keys(n)}),
+        "authors": authors,
         "summary": summary, "plot": clean_wiki(plot.group(1))[:20000] if plot else "",
         "genres": field_values(fields.get("genre", "")), "language": clean_wiki(fields.get("language", "")),
         "publisher": clean_wiki(fields.get("publisher", "")), "first_publication_year": int(year.group(1)) if year else None,
-        "nationality": clean_wiki(fields.get("nationality", "")), "occupation": clean_wiki(fields.get("occupation", "")),
         "infobox_type": box_type,
     }

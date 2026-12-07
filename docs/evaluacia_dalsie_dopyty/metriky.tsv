@@ -1,0 +1,50 @@
+﻿case	engine	unsupported	returned_top5	relevant_top5	precision_at_5	precision_returned	first_relevant_rank	reciprocal_rank_at_5	median_ms
+author_doyle	old_text	False	5	2	0.4	0.4	1	1.0	0.15693299974373076
+author_doyle	plain_text	False	5	4	0.8	0.8	1	1.0	3.640175000327872
+author_doyle	full_text	False	5	3	0.6	0.6	1	1.0	6.624474999625818
+author_doyle	full_fields	False	5	5	1.0	1.0	1	1.0	2.3355749999609543
+author_doyle	full_fields_faded	False	4	4	0.8	1.0	1	1.0	6.617141999413434
+author_doyle	google	False	5	4	0.8	0.8	1	1.0	
+author_doyle	faded	False	4	4	0.8	1.0	1	1.0	
+title_hound	old_text	False	0	0	0.0			0	0.006141999620012939
+title_hound	plain_text	False	0	0	0.0			0	0.42845000007218914
+title_hound	full_text	False	5	1	0.2	0.2	3	0.3333333333333333	4.103825000129291
+title_hound	full_fields	False	1	1	0.2	1.0	1	1.0	0.6170999995447346
+title_hound	full_fields_faded	False	0	0	0.0			0	0.6012420008119079
+title_hound	google	False	5	0	0.0	0.0		0	
+title_hound	faded	False	0	0	0.0			0	
+title_pride	old_text	False	1	0	0.0	0.0		0	0.023007999516266864
+title_pride	plain_text	False	1	0	0.0	0.0		0	0.6391000006260583
+title_pride	full_text	False	5	0	0.0	0.0		0	2.7883169996130164
+title_pride	full_fields	False	4	1	0.2	0.25	1	1.0	0.9888079994198051
+title_pride	full_fields_faded	False	0	0	0.0			0	1.2636250003197347
+title_pride	google	False	5	0	0.0	0.0		0	
+title_pride	faded	False	0	0	0.0			0	
+title_money	old_text	False	1	1	0.2	1.0	1	1.0	0.22751699998480035
+title_money	plain_text	False	1	1	0.2	1.0	1	1.0	0.4761159998452058
+title_money	full_text	False	5	0	0.0	0.0		0	3.0776169996897806
+title_money	full_fields	False	1	1	0.2	1.0	1	1.0	0.7814580003469018
+title_money	full_fields_faded	False	1	1	0.2	1.0	1	1.0	0.7688089999646763
+title_money	google	False	5	1	0.2	0.2	1	1.0	
+title_money	faded	False	1	1	0.2	1.0	1	1.0	
+genre_scifi	old_text	False	5	5	1.0	1.0	1	1.0	2.9066580000289832
+genre_scifi	plain_text	False	5	5	1.0	1.0	1	1.0	1.1226409997107112
+genre_scifi	full_text	False	5	4	0.8	0.8	1	1.0	3.1467329999941285
+genre_scifi	full_fields	False	5	5	1.0	1.0	1	1.0	1.2748999997711508
+genre_scifi	full_fields_faded	False	5	5	1.0	1.0	1	1.0	1.2175170004411484
+genre_scifi	google	False	5	4	0.8	0.8	1	1.0	
+genre_scifi	faded	False	5	5	1.0	1.0	1	1.0	
+year_doyle	old_text	False	0	0	0.0			0	0.21514199943339918
+year_doyle	plain_text	False	0	0	0.0			0	0.4540250001809909
+year_doyle	full_text	False	4	1	0.2	0.25	3	0.3333333333333333	1.6875829996934044
+year_doyle	full_fields	False	1	1	0.2	1.0	1	1.0	1.4493409998976858
+year_doyle	full_fields_faded	False	0	0	0.0			0	1.188365999951202
+year_doyle	google	False	0	0	0.0			0	
+year_doyle	faded	False	0	0	0.0			0	
+range_wells	old_text	True	0	0					
+range_wells	plain_text	False	1	1	0.2	1.0	1	1.0	0.6672419995084056
+range_wells	full_text	False	5	3	0.6	0.6	1	1.0	2.8219590003573103
+range_wells	full_fields	False	5	4	0.8	0.8	1	1.0	1.456674999644747
+range_wells	full_fields_faded	False	1	1	0.2	1.0	1	1.0	1.3906750000387547
+range_wells	google	False	0	0	0.0			0	
+range_wells	faded	False	1	1	0.2	1.0	1	1.0	

@@ -25,7 +25,7 @@ switch ($Step) {
     'html' { Invoke-App ($sparkArgs + @('html','--output','data/books')) }
     'wiki' { Invoke-App ($sparkArgs + @('wiki','--dump','/input/wiki.xml','--output','data/wiki')) }
     'join' {
-        Invoke-App ($sparkArgs + @('join','--output','data/enriched'))
+        Invoke-App ($sparkArgs + @('join','--output','data/full_outer'))
         Invoke-App @('python','summarize.py')
     }
     'index' {
@@ -33,8 +33,8 @@ switch ($Step) {
         if (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'input/old/knihy.csv')) {
             $originalArgs = @('--original-csv','/input/old/knihy.csv')
         }
-        Invoke-App (@('python','lucene_index.py','--input','data/enriched','--index','indexes/plain','--plain') + $originalArgs)
-        Invoke-App (@('python','lucene_index.py','--input','data/enriched','--index','indexes/enriched') + $originalArgs)
+        Invoke-App (@('python','lucene_index.py','--input','data/full_outer','--index','indexes/plain_fadedpage','--plain') + $originalArgs)
+        Invoke-App (@('python','lucene_index.py','--input','data/full_outer','--index','indexes/full_outer') + $originalArgs)
     }
     'search' {
         $searchArgs = @('python','search.py')
@@ -48,5 +48,5 @@ switch ($Step) {
         Invoke-App $searchArgs
     }
     'compare' { Invoke-App @('python','compare.py') }
-    'verify-real' { Invoke-App @('python','verify_real.py','--indexes') }
+    'verify-real' { throw 'Historical Kod11 check: run it in the original Kod11 folder. Use test for the full outer pipeline.' }
 }

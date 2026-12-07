@@ -29,3 +29,7 @@ Thumbs.db
 !/reports/version_comparison.json
 !/reports/review_observation.json
 !/reports/search_options_checked.json
+!/reports/full_outer_stats.json
+!/reports/wiki_stats.json
+!/reports/full_outer_validation.json
+!/reports/local_tests.json

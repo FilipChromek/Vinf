@@ -15,6 +15,9 @@ def run(*command, env=None):
 def main():
     run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_extractors.py', '-v')
     run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_real_html.py', '-v')
+    run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_compare.py', '-v')
+    run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_sources.py', '-v')
+    run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_join.py', '-v')
     Path('data').mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='check_', dir='data') as folder:
         root = Path(folder)
@@ -32,34 +35,54 @@ def main():
             ('join', ['--books', str(root/'html_output'), '--wiki', str(root/'wiki_output')])]:
             output = root/'enriched' if step == 'join' else root/(step+'_output')
             run(*common, step, *options, '--output', str(output), '--partitions', '2', '--report', str(root/(step+'_stats.json')))
-        books = {b['id']: b for b in read_books(root/'enriched')}
-        assert len(books) == 11, 'A left join must preserve every book exactly once'
-        assert books['10000001']['wiki_book_match']['status'] == 'matched'
-        assert books['10000002']['wiki_book_match']['wiki']['id'] == '10', 'Redirect should resolve to canonical page'
-        assert books['10000003']['wiki_book_match']['status'] == 'unmatched'
-        assert books['10000004']['wiki_book_match']['status'] == 'ambiguous'
-        assert books['10000005']['wiki_book_match']['status'] == 'matched', 'Work author must not decide title matching'
+        rows = list(read_books(root/'enriched'))
+        books = {b['id']: b for b in rows}
+        assert len(rows) == len(books) == 17, '8 pairs + 7 FadedPage-only + 2 wiki-only'
+        originals = {b['id']: b for b in read_books(root/'html_output')}
+        for book in rows:
+            if book['fadedpage_id']:
+                original = originals[book['fadedpage_id']]
+                assert all(book[key] == value for key, value in original.items() if key != 'id')
+            assert 'wiki_people' not in book, 'No person join'
+            assert book['wiki_book_match']['status'] != 'ambiguous'
+            assert book['wiki_book_match']['author_checked'] is False
+        assert {b['fadedpage_id'] for b in rows if b['fadedpage_id']} == set(originals)
+        assert {b['wiki_book_match']['wiki']['id'] for b in rows if 'wiki' in b['wiki_book_match']} == {'10','13','14','15','23','31','10000003'}
+        assert books['fp:10000001:wiki:10']['source'] == 'both'
+        assert books['fp:10000002:wiki:10']['source'] == 'both', 'Redirect resolves to the same article'
+        assert books['fp:10000003']['source'] == 'fadedpage'
+        assert books['wiki:10000003']['source'] == 'wiki', 'Source IDs must not collide'
+        assert books['wiki:31']['source'] == 'wiki', 'Keep works with no usable keys'
+        for book_id in ('10000004', '10000012'):
+            for wiki_id in ('13', '14'):
+                assert books[f'fp:{book_id}:wiki:{wiki_id}']['source'] == 'both', 'Keep all many-to-many pairs'
+        assert books['fp:10000005:wiki:15']['source'] == 'both', 'Different authors must not block a match'
         for book_id in ('10000006','10000007','10000008','10000009','10000010'):
-            assert books[book_id]['wiki_book_match']['status'] == 'unmatched', book_id
-        assert books['10000011']['wiki_book_match']['wiki']['id'] == '23', 'Poems remain literary works as in Kod6'
-        assert books['10000006']['wiki_people'][0]['status'] == 'unmatched', 'No new initials matching'
-        assert books['10000010']['wiki_people'][0]['status'] == 'unmatched', 'A non-writer scientist is not an author candidate'
-        assert books['10000001']['wiki_people'][0]['wiki']['id'] == '12'
-        assert all(b['wiki_book_match']['author_checked'] is False for b in books.values())
+            assert books['fp:' + book_id]['source'] == 'fadedpage', book_id
+        assert books['fp:10000013']['source'] == 'fadedpage', 'Keep left records with no usable keys'
+        assert books['fp:10000011:wiki:23']['source'] == 'both', 'Poems remain literary works'
+        joined_stats = json.loads((root/'join_stats.json').read_text())
+        assert joined_stats['records_by_source'] == {'both': 8, 'fadedpage': 7, 'wiki': 2}
+        assert joined_stats['input_fadedpage_books'] == 13
+        assert joined_stats['input_wiki_books'] == 7
+        assert joined_stats['matched_fadedpage_books'] == 6
+        assert joined_stats['matched_wiki_books'] == 5
         stats = json.loads((root/'wiki_stats.json').read_text())
         assert stats['input_partitions'] > 1
-        assert stats['retained_pages_by_kind'] == {'book': 5, 'redirect': 1, 'person': 2}, 'No missing/duplicate split records'
+        assert stats['retained_pages_by_kind'] == {'book': 7, 'redirect': 3}, 'No missing/duplicate split records or people'
+        run(sys.executable, 'summarize.py', '--input', str(root/'enriched'), '--output', str(root/'reports'))
         run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_lucene.py', '-v', env=env)
     Path('reports').mkdir(exist_ok=True)
     real_html_available = Path(os.environ.get('HTML_INPUT', '/input/html')).is_dir()
     Path('reports/local_tests.json').write_text(json.dumps({'passed': True,
         'real_html_tests': 'passed' if real_html_available else 'skipped: input/html not supplied',
         'real_html_pages': 20 if real_html_available else 0,
-        'synthetic_books':11,
-        'checks': ['title without author', 'literary-work types', 'no reordered or partial titles',
-                   'original name matching without initials fallback', 'non-writer excluded',
+        'synthetic_fadedpage_books':13, 'synthetic_join_rows':17,
+        'checks': ['full outer join', 'wiki-only and FadedPage-only records', 'many-to-many title matches',
+                   'alias deduplication', 'source ID collisions', 'preserved original fields',
+                   'title without author', 'literary-work types', 'no reordered or partial titles', 'no person join',
                    'repeated authors', 'editors', 'nested infobox', 'XML input split boundary',
-                   'join and ambiguity', 'Lucene phrase, fuzzy, Boolean, range']}), encoding='utf-8')
+                   'Lucene default AND, explicit OR, phrase, fuzzy, range', 'plain index and original CSV']}), encoding='utf-8')
     print('All checks passed.')
 
 

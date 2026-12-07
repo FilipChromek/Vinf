@@ -34,6 +34,7 @@ class BookSearch:
             raise ValueError("Start year must not be greater than end year")
         # Field-specific syntax (title:, authors:, etc.) also works with this parser.
         parser = MultiFieldQueryParser(["contents", "wiki"], self.analyzer) if self.wiki else QueryParser("contents", self.analyzer)
+        parser.setDefaultOperator(QueryParser.Operator.AND)
         # Explicit base call avoids PyLucene's overloaded static MultiField parse method.
         query = QueryParserBase.parse(parser, text) if text.strip() else MatchAllDocsQuery()
         builder = BooleanQuery.Builder()
@@ -53,6 +54,8 @@ class BookSearch:
             doc = stored.document(hit.doc)
             output.append({"id": doc.get("book_id"), "title": doc.get("title"), "authors": doc.get("authors"),
                            "year": doc.get("year"), "score": float(hit.score), "url": doc.get("url"),
+                           "source": doc.get("source"), "fadedpage_id": doc.get("fadedpage_id"),
+                           "wiki_id": doc.get("wiki_id"),
                            "wiki_sources": json.loads(doc.get("wiki_sources") or "[]"),
                            "wiki_match_method": doc.get('wiki_match_method'),
                            "wiki_match_status": doc.get('wiki_match_status'),
@@ -68,17 +71,20 @@ def print_results(rows):
         print("Nenasli sa vysledky.")
     for i, row in enumerate(rows, 1):
         print(f"\n{i}. {row['title']} ({row['year'] or '?'})\n   {row['authors']}\n   ID: {row['id']} | skore: {row['score']:.4f}\n   {row['url']}")
+        print("   Zdroj:", row.get("source") or "unknown")
         for url in row["wiki_sources"]:
             print("   Wiki:", url)
         if row.get('wiki_book_title'):
-            print('   Wiki dielo:', row['wiki_book_title'], '| presny nazov/alias; autor sa nekontroloval')
+            print('   Wiki dielo:', row['wiki_book_title'])
+        if row.get('source') == 'both':
+            print('   Prepojenie: presny nazov/alias; autor sa nekontroloval')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="?")
     parser.add_argument("--query-env", action="store_true", help="Read VINF_QUERY (used by the Windows launcher)")
-    parser.add_argument("--index", default="indexes/enriched")
+    parser.add_argument("--index", default="indexes/full_outer")
     parser.add_argument("--similarity", choices=["classic", "bm25"], default="classic")
     parser.add_argument("--plain", action="store_true")
     parser.add_argument("--year-from", type=int)
@@ -96,6 +102,7 @@ def main():
             print_results(searcher.search(args.query, args.limit, args.year_from, args.year_to, args.tag, args.wiki_year, args.author))
         else:
             print('Priklady: title:"Two People" | authors:christie AND tags:mystery | title:interpoll~1')
+            print('Predvoleny operator: AND. Zdroj: source:fadedpage / source:wiki / source:both.')
             print("Prazdny vstup ukonci program. Interval rokov: --year-from / --year-to.")
             while True:
                 try:

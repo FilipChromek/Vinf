@@ -1,0 +1,13 @@
+{
+  "retained_pages_by_kind": {
+    "redirect": 12097295,
+    "book": 65817
+  },
+  "input_partitions": 3529,
+  "dump": "/input/wiki.xml",
+  "step": "wiki",
+  "seconds": 1812.999,
+  "spark_version": "4.0.1",
+  "master": "local[4]",
+  "output": "data/wiki"
+}

@@ -1,0 +1,114 @@
+====== Konzultácia 5 – Evaluácia ======
+
+Termín: 9. 12. 2026.
+
+===== 5.1 Hotový softvér =====
+
+Dokončil som spracovanie dát v Sparku, full outer join s Wikipédiou, PyLucene index a konzolové vyhľadávanie. Index má 73 538 dokumentov. Pri prezentácii ukážem vyhľadávanie podľa autora, názvu, žánru a roku, aj obmedzenie na jednotlivé zdroje.
+
+Vyhľadávanie spúšťam z priečinka projektu:
+
+<code powershell>
+powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 search
+</code>
+
+===== 5.2 Porovnanie vyhľadávania =====
+
+Dňa 7. 12. 2026 som porovnal šesť dopytov. Uvádzam prvých päť výsledkov; pomlčka znamená chýbajúci výsledok. Lokálne výsledky sú bez duplicitných URL, pri Googlu zachovávam zobrazené poradie aj opakované položky.
+
+^ Variant ^ Vyhľadávanie ^
+| 1. Pôvodný | Pôvodný TF-IDF index; porovnávací skript vyžaduje všetky slová (AND). |
+| 3. Nový FadedPage | Len pôvodný text ''contents'', zdroj FadedPage vrátane ''source:both''. |
+| 4. Google FadedPage | ''site:fadedpage.com'' + dopyt. |
+| 5. Nový Wikipédia | Len wiki text ''wiki'', zdroj Wikipédia vrátane ''source:both''. |
+| 6. Google Wikipédia | ''site:en.wikipedia.org'' + dopyt. |
+| 2. Nový celý | Texty FadedPage aj Wikipédie: ''contents'' a ''wiki''. |
+| 7. Google OR | ''(site:fadedpage.com OR site:en.wikipedia.org)'' + dopyt. |
+
+Nové varianty používajú ten istý index. Pri filtrovaní zdroja hľadám iba v jeho textoch a zobrazujem jeho URL. Pole ''wiki'' obsahuje úvod, dej a žánre. Dopyty zadávam bez úvodzoviek, predvolene s AND.
+
+Za relevantné považujem konkrétne knihy alebo literárne diela zodpovedajúce autorovi, názvu, žánru alebo postave. Všeobecné články o autoroch, postavách, filmy a kategórie do tohto hodnotenia nepočítam.
+
+Pri Wellsovi hľadám jeho diela z rokov 1895–1898. Lokálny dopyt je ''H G Wells AND (1895 OR 1896 OR 1897 OR 1898)'', Google používa ''H G Wells 1895..1898''. Ide o roky v texte, nie číselný filter. Pôvodný porovnávací skript tento dopyt nepodporuje.
+
+==== Arthur Conan Doyle ====
+
+^ Poradie ^ 1. Pôvodný ^ 3. Nový FadedPage ^ 4. Google FadedPage ^ 5. Nový Wikipédia ^ 6. Google Wikipédia ^ 2. Nový celý ^ 7. Google OR ^
+| 1 | Edge of the Unknown | Uncollected Stories: The Unknown Conan Doyle | — | Danger! and Other Stories | Arthur Conan Doyle | Danger! and Other Stories | Arthur Conan Doyle |
+| 2 | Uncollected Stories: The Unknown Conan Doyle | Edge of the Unknown | — | Magic (Haig play) | Arthur Conan Doyle bibliography | Magic (Haig play) | Arthur Conan Doyle bibliography |
+| 3 | The Sapphire | The Maracot Deep | — | On Conan Doyle; or, The Whole Art of Storytelling | Sherlock Holmes | On Conan Doyle; or, The Whole Art of Storytelling | Sherlock Holmes |
+| 4 | The House in Lordship Lane | The Case-Book of Sherlock Holmes | — | The Speckled Band (play) | File:Conan doyle.jpg - Wikimedia Commons | The Refugees (novel) | File:Conan doyle.jpg - Wikimedia Commons |
+| 5 | Fire Over England | The House in Lordship Lane | — | Dead Man's Land | Category:Arthur Conan Doyle | The Doings of Raffles Haw | Category:Arthur Conan Doyle |
+
+==== The Money Moon ====
+
+^ Poradie ^ 1. Pôvodný ^ 3. Nový FadedPage ^ 4. Google FadedPage ^ 5. Nový Wikipédia ^ 6. Google Wikipédia ^ 2. Nový celý ^ 7. Google OR ^
+| 1 | The Money Moon, A Romance | The Money Moon, A Romance | The Money Moon, A Romance | The Man Who Sold the Moon | Jeffery Farnol | The Man Who Sold the Moon | The Money Moon, A Romance |
+| 2 | — | — | The Money Moon, A Romance | The Khaki Mafia | The Honeymoon (2022 film) | Luna: Moon Rising | The Money Moon, A Romance |
+| 3 | — | — | Downloads for The Money Moon, A Romance | From the Earth to the Moon | Honeymoon | The Khaki Mafia | Downloads for The Money Moon, A Romance |
+| 4 | — | — | All Books: fadedpage.com | Luna: Moon Rising | Haunted Honeymoon | From the Earth to the Moon | Once Upon a Honeymoon |
+| 5 | — | — | Dorothy L. Sayers | Void Moon | The Honeymoon Machine | The Old Man and the Old Moon | The Honeymooners |
+
+==== science fiction ====
+
+^ Poradie ^ 1. Pôvodný ^ 3. Nový FadedPage ^ 4. Google FadedPage ^ 5. Nový Wikipédia ^ 6. Google Wikipédia ^ 2. Nový celý ^ 7. Google OR ^
+| 1 | Chessboard Planet | Three Go Back | Cataclysm! | Hilldiggers | Science fiction | Hilldiggers | Science fiction |
+| 2 | Tarnished Utopia | The Head Hunters | The Cosmic Flame | Fine Prey | Science fiction film | Fine Prey | Science fiction film |
+| 3 | Brains for Bricks | The Star Dummy | Scanners Live in Vain | Evolution's Darling | Definitions of science fiction | Evolution's Darling | Definitions of science fiction |
+| 4 | Lilies of Life | The God Box | Space-Wolf | The Forlorn Hope | History of science fiction | Locating Science Fiction | History of science fiction |
+| 5 | "Seaward!" | Arizona Zone « A » (O.S.S. 117) | The Perfect Creature | Persephone Station | Hard science fiction | Persephone Station | Hard science fiction |
+
+==== Rosika Storey ====
+
+^ Poradie ^ 1. Pôvodný ^ 3. Nový FadedPage ^ 4. Google FadedPage ^ 5. Nový Wikipédia ^ 6. Google Wikipédia ^ 2. Nový celý ^ 7. Google OR ^
+| 1 | The Under Dogs | The Almost Perfect Murder | Madame Storey | — | Hulbert Footner | The Almost Perfect Murder | Madame Storey |
+| 2 | The Velvet Hand | The Kidnapping of Madame Storey and Other Stories | The Almost Perfect Murder. A Case Book of Madame ... | — | List of female detective characters | The Kidnapping of Madame Storey and Other Stories | The Almost Perfect Murder. A Case Book of Madame ... |
+| 3 | The Almost Perfect Murder | The Under Dogs | The Velvet Hand ... | — | Single-kitchen home | The Under Dogs | The Velvet Hand ... |
+| 4 | Madame Storey | The Velvet Hand | The Kidnapping of Madame Storey and Other Stories ... | — | — | The Velvet Hand | The Kidnapping of Madame Storey and Other Stories ... |
+| 5 | The Doctor Who Held Hands | The Doctor Who Held Hands | Easy to Kill | — | — | The Doctor Who Held Hands | Easy to Kill |
+
+==== H. G. Wells, 1895–1898 ====
+
+^ Poradie ^ 1. Pôvodný ^ 3. Nový FadedPage ^ 4. Google FadedPage ^ 5. Nový Wikipédia ^ 6. Google Wikipédia ^ 2. Nový celý ^ 7. Google OR ^
+| 1 | Nepodporované | Select Conversations with an Uncle | A Cyclopædia of Canadian Biography | The Plattner Story and Others | List of people from the Borough of Woking | The Plattner Story and Others | List of people from the Borough of Woking |
+| 2 | — | — | — | Sir George Tressady | Woking | Sir George Tressady | Woking |
+| 3 | — | — | — | Tales of Space and Time | T. Fisher Unwin | Tales of Space and Time | T. Fisher Unwin |
+| 4 | — | — | — | The Stolen Bacillus and Other Incidents | Hubert Bland | The Star (Wells short story) | Hubert Bland |
+| 5 | — | — | — | Fighters from Mars | Eduard Bernstein | The Stolen Bacillus and Other Incidents | Eduard Bernstein |
+
+==== Sherlock Holmes ====
+
+^ Poradie ^ 1. Pôvodný ^ 3. Nový FadedPage ^ 4. Google FadedPage ^ 5. Nový Wikipédia ^ 6. Google Wikipédia ^ 2. Nový celý ^ 7. Google OR ^
+| 1 | The Case-Book of Sherlock Holmes | The Case-Book of Sherlock Holmes | The Case-Book of Sherlock Holmes | Sherlock Holmes and the Servants of Hell | Sherlock Holmes | Sherlock Holmes and the Servants of Hell | Sherlock Holmes |
+| 2 | L'agence Barnett et Cie | La Demoiselle aux yeux verts | All Books: fadedpage.com | Sherlock Holmes and the Hapsburg Tiara | Sherlock Holmes (2009 film) | Sherlock Holmes and the Hapsburg Tiara | Sherlock Holmes (2009 film) |
+| 3 | La Cagliostro se venge | Les Dents du Tigre | The Dean's Elbow | Sherlock Holmes: The Army of Dr. Moreau | Sherlock (TV series) | Sherlock Holmes: The Army of Dr. Moreau | Sherlock (TV series) |
+| 4 | Le Bouchon de cristal | La demeure mystérieuse | The Drum | The Great Detective (book) | Canon of Sherlock Holmes | Sherlock Holmes and The Three Winter Terrors | Canon of Sherlock Holmes |
+| 5 | La Demoiselle aux yeux verts | Le Bouchon de cristal | The House in Lordship Lane | Sherlock Holmes and The Three Winter Terrors | The Adventures of Sherlock Holmes | Young Sherlock Holmes: Snake Bite | Sherlock Holmes (1965 TV series) |
+
+==== Relevantné / vrátené výsledky ====
+
+^ Dopyt ^ 1. Pôvodný ^ 3. Nový FadedPage ^ 4. Google FadedPage ^ 5. Nový Wikipédia ^ 6. Google Wikipédia ^ 2. Nový celý ^ 7. Google OR ^
+| Arthur Conan Doyle | 2/5 | 4/5 | 0 výsledkov | 2/5 | 0/5 | 3/5 | 0/5 |
+| The Money Moon | 1/1 | 1/1 | 2/5 | 0/5 | 0/5 | 0/5 | 2/5 |
+| science fiction | 5/5 | 5/5 | 5/5 | 5/5 | 0/5 | 4/5 | 0/5 |
+| Rosika Storey | 5/5 | 5/5 | 5/5 | 0 výsledkov | 0/3 | 5/5 | 5/5 |
+| H. G. Wells, 1895–1898 | Nepodporované | 1/1 | 0/1 | 2/5 | 0/5 | 3/5 | 0/5 |
+| Sherlock Holmes | 1/5 | 1/5 | 1/5 | 5/5 | 1/5 | 5/5 | 0/5 |
+
+===== 5.3 Vyhodnotenie =====
+
+Pri ''Sherlock Holmes'' priniesol celý nový index päť relevantných výsledkov oproti jednému v pôvodnom indexe. Pri ''The Money Moon'' sa konkrétna kniha našla v pôvodnom aj FadedPage variante, ale v prvých piatich výsledkoch celého nového indexu chýbala. Pri ''Rosika Storey'' vrátili oba indexy päť relevantných výsledkov.
+
+Rozšírenie o Wikipédiu pomohlo najmä pri hľadaní podľa postavy, ale nezlepšilo každý dopyt. Pri autorovi môže fulltext nájsť aj jeho zmienku v cudzej knihe; na presné autorstvo používam filter autora.
+
+Google obmedzený na FadedPage našiel relevantné knihy najmä pri žánri a Rosike Storey. Pri Wikipédii často uprednostnil všeobecné články pred konkrétnymi dielami. Hodnotenie sa týka hľadania kníh, nie celkovej užitočnosti Googlu; Google navyše prehľadáva živý web a môj index uloženú kolekciu.
+
+Podrobné výsledky a hodnotenia sú v ''docs/evaluacia_7_variantov/''.
+
+===== 5.4 GitHub a kód =====
+
+[[https://github.com/FilipChromek/Vinf|GitHub – FilipChromek/Vinf]]
+
+{{:user:filip.chromek:vinf_druha_cast_2026-12-07.zip|ZIP aktuálneho kódu}}
+
+Aktuálna verzia je v ZIP súbore. Na GitHube je zatiaľ predchádzajúca verzia. Postup spustenia je v README; dáta a vytvorené indexy nie sú súčasťou balíka.

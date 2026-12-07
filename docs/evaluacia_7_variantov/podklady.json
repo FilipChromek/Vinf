@@ -1,0 +1,3043 @@
+{
+  "local_collected_at": "2026-12-07T10:45:12.927513+00:00",
+  "cases": [
+    "author_doyle",
+    "title_money",
+    "genre_scifi",
+    "storey",
+    "range_wells",
+    "sherlock"
+  ],
+  "engines": [
+    "old",
+    "full",
+    "fadedpage",
+    "google_faded",
+    "wikipedia",
+    "google_wiki",
+    "google_both"
+  ],
+  "groups": [
+    {
+      "case": "author_doyle",
+      "engine": "old",
+      "query": "Arthur Conan Doyle",
+      "median_ms": 0.16490000416524708,
+      "timings_ms": [
+        0.17669999942881986,
+        0.2103000006172806,
+        0.16490000416524708,
+        0.1579000017954968,
+        0.15520000306423753
+      ],
+      "results": [
+        {
+          "id": "20190406",
+          "title": "Edge of the Unknown",
+          "score": 39.645373399082835,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "author_doyle|old|1",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "20251213",
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "score": 39.11082664577266,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "author_doyle|old|2",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "20151101",
+          "title": "The Sapphire",
+          "score": 23.40157887451879,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20151101",
+          "source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "author_doyle|old|3",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        },
+        {
+          "id": "20151208",
+          "title": "The House in Lordship Lane",
+          "score": 23.40157887451879,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20151208",
+          "source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "author_doyle|old|4",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        },
+        {
+          "id": "20160234",
+          "title": "Fire Over England",
+          "score": 23.40157887451879,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160234",
+          "source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "author_doyle|old|5",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "full",
+      "query": "Arthur Conan Doyle",
+      "median_ms": 8.158599994203541,
+      "timings_ms": [
+        10.664200999599416,
+        8.566101001633797,
+        8.158599994203541,
+        7.192401004431304,
+        6.532100996992085
+      ],
+      "results": [
+        {
+          "id": "wiki:26568688",
+          "title": "Danger! and Other Stories",
+          "authors": "Sir Arthur Conan Doyle",
+          "year": "1918",
+          "score": 9.356653213500977,
+          "url": "https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "26568688",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Danger! and Other Stories",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "author_doyle|full|1",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Sir Arthur Conan Doyle."
+        },
+        {
+          "id": "wiki:82446058",
+          "title": "Magic (Haig play)",
+          "authors": "",
+          "year": null,
+          "score": 7.958906173706055,
+          "url": "https://en.wikipedia.org/wiki/Magic_(Haig_play)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "82446058",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Magic_(Haig_play)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Magic (Haig play)",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "author_doyle|full|2",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: neuvedený."
+        },
+        {
+          "id": "wiki:53368024",
+          "title": "On Conan Doyle; or, The Whole Art of Storytelling",
+          "authors": "Michael Dirda",
+          "year": null,
+          "score": 7.39705753326416,
+          "url": "https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "53368024",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "On Conan Doyle; or, The Whole Art of Storytelling",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "author_doyle|full|3",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Michael Dirda."
+        },
+        {
+          "id": "wiki:15999659",
+          "title": "The Refugees (novel)",
+          "authors": "Arthur Conan Doyle",
+          "year": "1893",
+          "score": 7.388749599456787,
+          "url": "https://en.wikipedia.org/wiki/The_Refugees_(novel)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "15999659",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Refugees_(novel)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Refugees (novel)",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "author_doyle|full|4",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Arthur Conan Doyle."
+        },
+        {
+          "id": "wiki:13291838",
+          "title": "The Doings of Raffles Haw",
+          "authors": "Sir Arthur Ignatius Conan Doyle",
+          "year": null,
+          "score": 7.277778625488281,
+          "url": "https://en.wikipedia.org/wiki/The_Doings_of_Raffles_Haw",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "13291838",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Doings_of_Raffles_Haw"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Doings of Raffles Haw",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "author_doyle|full|5",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Sir Arthur Ignatius Conan Doyle."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "fadedpage",
+      "query": "Arthur Conan Doyle",
+      "median_ms": 3.599800998927094,
+      "timings_ms": [
+        3.599800998927094,
+        5.945999997493345,
+        4.4410010013962165,
+        2.863200003048405,
+        2.6937000002362765
+      ],
+      "results": [
+        {
+          "id": "fp:20251213",
+          "fadedpage_id": "20251213",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "Uncollected Stories: The Unknown Conan Doyle",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20251213",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1879",
+          "score": 3.901685953140259,
+          "text_source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "author_doyle|fadedpage|1",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20190406",
+          "fadedpage_id": "20190406",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "Edge of the Unknown",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190406",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1930",
+          "score": 2.4679453372955322,
+          "text_source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "author_doyle|fadedpage|2",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20250845:wiki:5927768",
+          "fadedpage_id": "20250845",
+          "wiki_id": "5927768",
+          "source": "both",
+          "title": "The Maracot Deep",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20250845",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 2.118472099304199,
+          "text_source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "author_doyle|fadedpage|3",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20160532:wiki:553466",
+          "fadedpage_id": "20160532",
+          "wiki_id": "553466",
+          "source": "both",
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 1.814233660697937,
+          "text_source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "author_doyle|fadedpage|4",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Doyle, Arthur Conan."
+        },
+        {
+          "id": "fp:20151208:wiki:26836091",
+          "fadedpage_id": "20151208",
+          "wiki_id": "26836091",
+          "source": "both",
+          "title": "The House in Lordship Lane",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20151208",
+          "authors": "Mason, A. E. W.; A. E. W. Mason; Alfred Edward Woodley Mason",
+          "year": "1946",
+          "score": 1.297096848487854,
+          "text_source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "author_doyle|fadedpage|5",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Mason, A. E. W. (Alfred Edward Woodley)."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "google_faded",
+      "query": "site:fadedpage.com Arthur Conan Doyle",
+      "no_results": true,
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+Arthur+Conan+Doyle&hl=en",
+      "collected_at": "2026-12-07T10:45:26.990326+00:00",
+      "results": []
+    },
+    {
+      "case": "author_doyle",
+      "engine": "wikipedia",
+      "query": "Arthur Conan Doyle",
+      "median_ms": 3.020100004505366,
+      "timings_ms": [
+        3.020100004505366,
+        3.1216009956551716,
+        6.094299998949282,
+        2.408701002423186,
+        2.1019999985583127
+      ],
+      "results": [
+        {
+          "id": "wiki:26568688",
+          "fadedpage_id": "",
+          "wiki_id": "26568688",
+          "source": "wiki",
+          "title": "Danger! and Other Stories",
+          "url": "https://en.wikipedia.org/wiki/Danger%21_and_Other_Stories",
+          "authors": "Sir Arthur Conan Doyle",
+          "year": "1918",
+          "score": 4.330187797546387,
+          "text_source": "wiki",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "author_doyle|wikipedia|1",
+          "relevant": 1,
+          "reason": "Autor podľa metadát: Sir Arthur Conan Doyle."
+        },
+        {
+          "id": "wiki:82446058",
+          "fadedpage_id": "",
+          "wiki_id": "82446058",
+          "source": "wiki",
+          "title": "Magic (Haig play)",
+          "url": "https://en.wikipedia.org/wiki/Magic_(Haig_play)",
+          "authors": "",
+          "year": null,
+          "score": 4.107976913452148,
+          "text_source": "wiki",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "author_doyle|wikipedia|2",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: neuvedený."
+        },
+        {
+          "id": "wiki:53368024",
+          "fadedpage_id": "",
+          "wiki_id": "53368024",
+          "source": "wiki",
+          "title": "On Conan Doyle; or, The Whole Art of Storytelling",
+          "url": "https://en.wikipedia.org/wiki/On_Conan_Doyle%3B_or%2C_The_Whole_Art_of_Storytelling",
+          "authors": "Michael Dirda",
+          "year": null,
+          "score": 3.60912823677063,
+          "text_source": "wiki",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "author_doyle|wikipedia|3",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Michael Dirda."
+        },
+        {
+          "id": "wiki:59545983",
+          "fadedpage_id": "",
+          "wiki_id": "59545983",
+          "source": "wiki",
+          "title": "The Speckled Band (play)",
+          "url": "https://en.wikipedia.org/wiki/The_Speckled_Band_(play)",
+          "authors": "",
+          "year": null,
+          "score": 3.4114890098571777,
+          "text_source": "wiki",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "author_doyle|wikipedia|4",
+          "relevant": 1,
+          "reason": "Úvod článku uvádza, že hru napísal Arthur Conan Doyle."
+        },
+        {
+          "id": "wiki:38613985",
+          "fadedpage_id": "",
+          "wiki_id": "38613985",
+          "source": "wiki",
+          "title": "Dead Man's Land",
+          "url": "https://en.wikipedia.org/wiki/Dead_Man%27s_Land",
+          "authors": "Robert Ryan (writer)",
+          "year": "2013",
+          "score": 3.3541488647460938,
+          "text_source": "wiki",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "author_doyle|wikipedia|5",
+          "relevant": 0,
+          "reason": "Autor podľa metadát: Robert Ryan (writer)."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "google_wiki",
+      "query": "site:en.wikipedia.org Arthur Conan Doyle",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Aen.wikipedia.org+Arthur+Conan+Doyle&hl=en",
+      "collected_at": "2026-12-07T10:45:34.184038+00:00",
+      "results": [
+        {
+          "title": "Arthur Conan Doyle",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_wiki|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Arthur Conan Doyle bibliography",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle_bibliography",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_wiki|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Sherlock Holmes",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_wiki|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "File:Conan doyle.jpg - Wikimedia Commons",
+          "url": "https://en.wikipedia.org/wiki/File:Conan_doyle.jpg",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_wiki|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Category:Arthur Conan Doyle",
+          "url": "https://en.wikipedia.org/wiki/Category:Arthur_Conan_Doyle",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_wiki|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "author_doyle",
+      "engine": "google_both",
+      "query": "(site:fadedpage.com OR site:en.wikipedia.org) Arthur Conan Doyle",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=%28site%3Afadedpage.com+OR+site%3Aen.wikipedia.org%29+Arthur+Conan+Doyle&hl=en",
+      "collected_at": "2026-12-07T10:45:48.098890+00:00",
+      "results": [
+        {
+          "title": "Arthur Conan Doyle",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_both|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Arthur Conan Doyle bibliography",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle_bibliography",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_both|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Sherlock Holmes",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_both|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "File:Conan doyle.jpg - Wikimedia Commons",
+          "url": "https://en.wikipedia.org/wiki/File:Conan_doyle.jpg",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_both|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Category:Arthur Conan Doyle",
+          "url": "https://en.wikipedia.org/wiki/Category:Arthur_Conan_Doyle",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": true,
+          "evaluation_key": "author_doyle|google_both|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "old",
+      "query": "The Money Moon",
+      "median_ms": 0.11140000424347818,
+      "timings_ms": [
+        0.12250000145286322,
+        0.1131999961216934,
+        0.1109000004362315,
+        0.11030000314349309,
+        0.11140000424347818
+      ],
+      "results": [
+        {
+          "id": "20141039",
+          "title": "The Money Moon, A Romance",
+          "score": 8.104809413511573,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "title_money|old|1",
+          "relevant": 1,
+          "reason": "Hľadané dielo: The Money Moon, A Romance."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "full",
+      "query": "The Money Moon",
+      "median_ms": 3.5488010034896433,
+      "timings_ms": [
+        4.0086010048980825,
+        4.165499994996935,
+        3.5488010034896433,
+        3.3665999944787472,
+        3.393599996343255
+      ],
+      "results": [
+        {
+          "id": "wiki:59834",
+          "title": "The Man Who Sold the Moon",
+          "authors": "Robert A. Heinlein",
+          "year": "1950",
+          "score": 2.9589638710021973,
+          "url": "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "59834",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Man Who Sold the Moon",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "title_money|full|1",
+          "relevant": 0,
+          "reason": "Iné dielo: The Man Who Sold the Moon."
+        },
+        {
+          "id": "wiki:60219972",
+          "title": "Luna: Moon Rising",
+          "authors": "Ian McDonald",
+          "year": "2019",
+          "score": 2.916898012161255,
+          "url": "https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "60219972",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Luna: Moon Rising",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "title_money|full|2",
+          "relevant": 0,
+          "reason": "Iné dielo: Luna: Moon Rising."
+        },
+        {
+          "id": "wiki:2132388",
+          "title": "The Khaki Mafia",
+          "authors": "Robin Moore",
+          "year": null,
+          "score": 2.8690578937530518,
+          "url": "https://en.wikipedia.org/wiki/The_Khaki_Mafia",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "2132388",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Khaki_Mafia"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Khaki Mafia",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "title_money|full|3",
+          "relevant": 0,
+          "reason": "Iné dielo: The Khaki Mafia."
+        },
+        {
+          "id": "wiki:245137",
+          "title": "From the Earth to the Moon",
+          "authors": "Jules Verne",
+          "year": "1865",
+          "score": 2.5314695835113525,
+          "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "245137",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "From the Earth to the Moon",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "title_money|full|4",
+          "relevant": 0,
+          "reason": "Iné dielo: From the Earth to the Moon."
+        },
+        {
+          "id": "wiki:73575926",
+          "title": "The Old Man and the Old Moon",
+          "authors": "",
+          "year": null,
+          "score": 2.501987934112549,
+          "url": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Old_Moon",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "73575926",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Old_Moon"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Old Man and the Old Moon",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "title_money|full|5",
+          "relevant": 0,
+          "reason": "Iné dielo: The Old Man and the Old Moon."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "fadedpage",
+      "query": "The Money Moon",
+      "median_ms": 0.8918999956222251,
+      "timings_ms": [
+        1.7398000054527074,
+        0.8918999956222251,
+        0.8508999962941743,
+        0.9506999995210208,
+        0.8902000045054592
+      ],
+      "results": [
+        {
+          "id": "fp:20141039",
+          "fadedpage_id": "20141039",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Money Moon, A Romance",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "authors": "Farnol, John Jeffery; John Jeffery Farnol",
+          "year": "1911",
+          "score": 0.9282541871070862,
+          "text_source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "title_money|fadedpage|1",
+          "relevant": 1,
+          "reason": "Hľadané dielo: The Money Moon, A Romance."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "google_faded",
+      "query": "site:fadedpage.com The Money Moon",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+The+Money+Moon&hl=en",
+      "collected_at": "2026-12-07T10:46:00.930968+00:00",
+      "results": [
+        {
+          "title": "The Money Moon, A Romance",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_faded|1",
+          "relevant": 1,
+          "reason": "Hľadané dielo: The Money Moon, A Romance."
+        },
+        {
+          "title": "The Money Moon, A Romance",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "title_money|google_faded|2",
+          "relevant": 1,
+          "reason": "Hľadané dielo: The Money Moon, A Romance."
+        },
+        {
+          "title": "Downloads for The Money Moon, A Romance",
+          "url": "https://www.fadedpage.com/download-trend-chart.php?pid=20141039",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_faded|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "All Books: fadedpage.com",
+          "url": "https://www.fadedpage.com/allbooks.php?range=2750&n=4796",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_faded|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Dorothy L. Sayers",
+          "url": "https://www.fadedpage.com/sc/sayers.php",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_faded|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "wikipedia",
+      "query": "The Money Moon",
+      "median_ms": 2.2129999997559935,
+      "timings_ms": [
+        2.2129999997559935,
+        2.2129999997559935,
+        2.468799997586757,
+        1.9976000039605424,
+        1.7509009994682856
+      ],
+      "results": [
+        {
+          "id": "wiki:59834",
+          "fadedpage_id": "",
+          "wiki_id": "59834",
+          "source": "wiki",
+          "title": "The Man Who Sold the Moon",
+          "url": "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon",
+          "authors": "Robert A. Heinlein",
+          "year": "1950",
+          "score": 1.32461416721344,
+          "text_source": "wiki",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "title_money|wikipedia|1",
+          "relevant": 0,
+          "reason": "Iné dielo: The Man Who Sold the Moon."
+        },
+        {
+          "id": "wiki:2132388",
+          "fadedpage_id": "",
+          "wiki_id": "2132388",
+          "source": "wiki",
+          "title": "The Khaki Mafia",
+          "url": "https://en.wikipedia.org/wiki/The_Khaki_Mafia",
+          "authors": "Robin Moore",
+          "year": null,
+          "score": 1.320430874824524,
+          "text_source": "wiki",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "title_money|wikipedia|2",
+          "relevant": 0,
+          "reason": "Iné dielo: The Khaki Mafia."
+        },
+        {
+          "id": "wiki:245137",
+          "fadedpage_id": "",
+          "wiki_id": "245137",
+          "source": "wiki",
+          "title": "From the Earth to the Moon",
+          "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon",
+          "authors": "Jules Verne",
+          "year": "1865",
+          "score": 1.130231499671936,
+          "text_source": "wiki",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "title_money|wikipedia|3",
+          "relevant": 0,
+          "reason": "Iné dielo: From the Earth to the Moon."
+        },
+        {
+          "id": "wiki:60219972",
+          "fadedpage_id": "",
+          "wiki_id": "60219972",
+          "source": "wiki",
+          "title": "Luna: Moon Rising",
+          "url": "https://en.wikipedia.org/wiki/Luna%3A_Moon_Rising",
+          "authors": "Ian McDonald (British author)",
+          "year": "2019",
+          "score": 1.1021149158477783,
+          "text_source": "wiki",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "title_money|wikipedia|4",
+          "relevant": 0,
+          "reason": "Iné dielo: Luna: Moon Rising."
+        },
+        {
+          "id": "wiki:12422700",
+          "fadedpage_id": "",
+          "wiki_id": "12422700",
+          "source": "wiki",
+          "title": "Void Moon",
+          "url": "https://en.wikipedia.org/wiki/Void_Moon",
+          "authors": "Michael Connelly",
+          "year": "1999",
+          "score": 1.062086582183838,
+          "text_source": "wiki",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "title_money|wikipedia|5",
+          "relevant": 0,
+          "reason": "Iné dielo: Void Moon."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "google_wiki",
+      "query": "site:en.wikipedia.org The Money Moon",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Aen.wikipedia.org+The+Money+Moon&hl=en",
+      "collected_at": "2026-12-07T10:51:52.739670+00:00",
+      "results": [
+        {
+          "title": "Jeffery Farnol",
+          "url": "https://en.wikipedia.org/wiki/Jeffery_Farnol",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_wiki|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "The Honeymoon (2022 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Honeymoon_(2022_film)",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_wiki|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Honeymoon",
+          "url": "https://en.wikipedia.org/wiki/Honeymoon",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_wiki|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Haunted Honeymoon",
+          "url": "https://en.wikipedia.org/wiki/Haunted_Honeymoon",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_wiki|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "The Honeymoon Machine",
+          "url": "https://en.wikipedia.org/wiki/The_Honeymoon_Machine",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_wiki|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "title_money",
+      "engine": "google_both",
+      "query": "(site:fadedpage.com OR site:en.wikipedia.org) The Money Moon",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=%28site%3Afadedpage.com+OR+site%3Aen.wikipedia.org%29+The+Money+Moon&hl=en",
+      "collected_at": "2026-12-07T10:52:26.633406+00:00",
+      "results": [
+        {
+          "title": "The Money Moon, A Romance",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141039",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": true,
+          "evaluation_key": "title_money|google_both|1",
+          "relevant": 1,
+          "reason": "Hľadané dielo: The Money Moon, A Romance."
+        },
+        {
+          "title": "The Money Moon, A Romance",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "title_money|google_both|2",
+          "relevant": 1,
+          "reason": "Hľadané dielo: The Money Moon, A Romance."
+        },
+        {
+          "title": "Downloads for The Money Moon, A Romance",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "title_money|google_both|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Once Upon a Honeymoon",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "title_money|google_both|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "The Honeymooners",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "title_money|google_both|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "old",
+      "query": "science fiction",
+      "median_ms": 3.251100002671592,
+      "timings_ms": [
+        4.393101000459865,
+        4.0422000020043924,
+        3.251100002671592,
+        3.1349010023404844,
+        3.099000001384411
+      ],
+      "results": [
+        {
+          "id": "20240315",
+          "title": "Chessboard Planet",
+          "score": 16.80890606004168,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20240315",
+          "source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "genre_scifi|old|1",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: science fiction."
+        },
+        {
+          "id": "20160726",
+          "title": "Tarnished Utopia",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160726",
+          "source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "genre_scifi|old|2",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction."
+        },
+        {
+          "id": "20220460",
+          "title": "Brains for Bricks",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220460",
+          "source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "genre_scifi|old|3",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction, short story."
+        },
+        {
+          "id": "20220469",
+          "title": "Lilies of Life",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220469",
+          "source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "genre_scifi|old|4",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction, short story."
+        },
+        {
+          "id": "20220475",
+          "title": "\"Seaward!\"",
+          "score": 15.595438531574557,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20220475",
+          "source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "genre_scifi|old|5",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction, short story."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "full",
+      "query": "science fiction",
+      "median_ms": 2.9667000053450465,
+      "timings_ms": [
+        3.623901000537444,
+        2.9543999989982694,
+        2.627800000482239,
+        3.2891009977902286,
+        2.9667000053450465
+      ],
+      "results": [
+        {
+          "id": "wiki:14185891",
+          "title": "Hilldiggers",
+          "authors": "Neal Asher",
+          "year": "2007",
+          "score": 3.9566290378570557,
+          "url": "https://en.wikipedia.org/wiki/Hilldiggers",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "14185891",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Hilldiggers"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Hilldiggers",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "genre_scifi|full|1",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        },
+        {
+          "id": "wiki:30523570",
+          "title": "Fine Prey",
+          "authors": "Scott Westerfeld",
+          "year": "1998",
+          "score": 3.8601837158203125,
+          "url": "https://en.wikipedia.org/wiki/Fine_Prey",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30523570",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Fine_Prey"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Fine Prey",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "genre_scifi|full|2",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        },
+        {
+          "id": "wiki:30523683",
+          "title": "Evolution's Darling",
+          "authors": "Scott Westerfeld",
+          "year": "2000",
+          "score": 3.8150768280029297,
+          "url": "https://en.wikipedia.org/wiki/Evolution%27s_Darling",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "30523683",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Evolution%27s_Darling"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Evolution's Darling",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "genre_scifi|full|3",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        },
+        {
+          "id": "wiki:76400258",
+          "title": "Locating Science Fiction",
+          "authors": "Andrew Milner",
+          "year": "2012",
+          "score": 3.7337889671325684,
+          "url": "https://en.wikipedia.org/wiki/Locating_Science_Fiction",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "76400258",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Locating_Science_Fiction"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Locating Science Fiction",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "genre_scifi|full|4",
+          "relevant": 0,
+          "reason": "Literárna kritika o science fiction, nie beletria tohto žánru."
+        },
+        {
+          "id": "wiki:67539614",
+          "title": "Persephone Station",
+          "authors": "Stina Leicht",
+          "year": null,
+          "score": 3.729985475540161,
+          "url": "https://en.wikipedia.org/wiki/Persephone_Station",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "67539614",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Persephone_Station"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Persephone Station",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "genre_scifi|full|5",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "fadedpage",
+      "query": "science fiction",
+      "median_ms": 1.5880999999353662,
+      "timings_ms": [
+        2.019699997617863,
+        1.5880999999353662,
+        1.6860999967320822,
+        1.5336010037572123,
+        1.383300004818011
+      ],
+      "results": [
+        {
+          "id": "fp:20150544",
+          "fadedpage_id": "20150544",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "Three Go Back",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150544",
+          "authors": "Mitchell, J. Leslie; J. Leslie Mitchell",
+          "year": "1932",
+          "score": 2.011296033859253,
+          "text_source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "genre_scifi|fadedpage|1",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction."
+        },
+        {
+          "id": "fp:20210638",
+          "fadedpage_id": "20210638",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Head Hunters",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20210638",
+          "authors": "Slone, Ralph William; Ralph William Slone",
+          "year": "1952",
+          "score": 1.9474291801452637,
+          "text_source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "genre_scifi|fadedpage|2",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction, short story."
+        },
+        {
+          "id": "fp:20210524",
+          "fadedpage_id": "20210524",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Star Dummy",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20210524",
+          "authors": "White, William Anthony Parker; William Anthony Parker White",
+          "year": "1952",
+          "score": 1.8892836570739746,
+          "text_source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "genre_scifi|fadedpage|3",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction, short story."
+        },
+        {
+          "id": "fp:20150257:wiki:11829434",
+          "fadedpage_id": "20150257",
+          "wiki_id": "11829434",
+          "source": "both",
+          "title": "The God Box",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150257",
+          "authors": "Wandrei, Howard Elmer; Howard Elmer Wandrei",
+          "year": "1934",
+          "score": 1.6958155632019043,
+          "text_source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "genre_scifi|fadedpage|4",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction."
+        },
+        {
+          "id": "fp:20200414",
+          "fadedpage_id": "20200414",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "Arizona Zone « A » (O.S.S. 117)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20200414",
+          "authors": "Bruce, Jean; Jean Bruce",
+          "year": "1959",
+          "score": 1.5167834758758545,
+          "text_source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "genre_scifi|fadedpage|5",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "google_faded",
+      "query": "site:fadedpage.com science fiction",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+science+fiction&hl=en",
+      "collected_at": "2026-12-07T10:55:32.108736+00:00",
+      "results": [
+        {
+          "title": "Cataclysm!",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_faded|1",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction."
+        },
+        {
+          "title": "The Cosmic Flame",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_faded|2",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction."
+        },
+        {
+          "title": "Scanners Live in Vain",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_faded|3",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction."
+        },
+        {
+          "title": "Space-Wolf",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_faded|4",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction, short story."
+        },
+        {
+          "title": "The Perfect Creature",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_faded|5",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: fiction, science fiction, short story."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "wikipedia",
+      "query": "science fiction",
+      "median_ms": 2.3236999986693263,
+      "timings_ms": [
+        2.3236999986693263,
+        2.2914009969099425,
+        2.4264000021503307,
+        2.7061000000685453,
+        2.2814000039943494
+      ],
+      "results": [
+        {
+          "id": "wiki:14185891",
+          "fadedpage_id": "",
+          "wiki_id": "14185891",
+          "source": "wiki",
+          "title": "Hilldiggers",
+          "url": "https://en.wikipedia.org/wiki/Hilldiggers",
+          "authors": "Neal Asher",
+          "year": "2007",
+          "score": 2.2654147148132324,
+          "text_source": "wiki",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "genre_scifi|wikipedia|1",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        },
+        {
+          "id": "wiki:30523570",
+          "fadedpage_id": "",
+          "wiki_id": "30523570",
+          "source": "wiki",
+          "title": "Fine Prey",
+          "url": "https://en.wikipedia.org/wiki/Fine_Prey",
+          "authors": "Scott Westerfeld",
+          "year": "1998",
+          "score": 2.1689696311950684,
+          "text_source": "wiki",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "genre_scifi|wikipedia|2",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        },
+        {
+          "id": "wiki:30523683",
+          "fadedpage_id": "",
+          "wiki_id": "30523683",
+          "source": "wiki",
+          "title": "Evolution's Darling",
+          "url": "https://en.wikipedia.org/wiki/Evolution%27s_Darling",
+          "authors": "Scott Westerfeld",
+          "year": "2000",
+          "score": 2.1689696311950684,
+          "text_source": "wiki",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "genre_scifi|wikipedia|3",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        },
+        {
+          "id": "wiki:19046625",
+          "fadedpage_id": "",
+          "wiki_id": "19046625",
+          "source": "wiki",
+          "title": "The Forlorn Hope",
+          "url": "https://en.wikipedia.org/wiki/The_Forlorn_Hope",
+          "authors": "David Drake",
+          "year": "1984",
+          "score": 2.083878517150879,
+          "text_source": "wiki",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "genre_scifi|wikipedia|4",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        },
+        {
+          "id": "wiki:67539614",
+          "fadedpage_id": "",
+          "wiki_id": "67539614",
+          "source": "wiki",
+          "title": "Persephone Station",
+          "url": "https://en.wikipedia.org/wiki/Persephone_Station",
+          "authors": "Stina Leicht",
+          "year": null,
+          "score": 2.083878517150879,
+          "text_source": "wiki",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "genre_scifi|wikipedia|5",
+          "relevant": 1,
+          "reason": "Žáner potvrdzujú metadáta: Science fiction."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "google_wiki",
+      "query": "site:en.wikipedia.org science fiction",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Aen.wikipedia.org+science+fiction&hl=en",
+      "collected_at": "2026-12-07T10:55:46.217671+00:00",
+      "results": [
+        {
+          "title": "Science fiction",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_wiki|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Science fiction film",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_wiki|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Definitions of science fiction",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_wiki|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "History of science fiction",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_wiki|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Hard science fiction",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_wiki|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "genre_scifi",
+      "engine": "google_both",
+      "query": "(site:fadedpage.com OR site:en.wikipedia.org) science fiction",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=%28site%3Afadedpage.com+OR+site%3Aen.wikipedia.org%29+science+fiction&hl=en",
+      "collected_at": "2026-12-07T10:56:00.365773+00:00",
+      "results": [
+        {
+          "title": "Science fiction",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_both|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Science fiction film",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_both|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Definitions of science fiction",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_both|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "History of science fiction",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_both|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Hard science fiction",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "genre_scifi|google_both|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "storey",
+      "engine": "old",
+      "query": "Rosika Storey",
+      "median_ms": 0.0351999988197349,
+      "timings_ms": [
+        0.037800004065502435,
+        0.033700001949910074,
+        0.04220000118948519,
+        0.0351999988197349,
+        0.03220099461032078
+      ],
+      "results": [
+        {
+          "id": "20141054",
+          "title": "The Under Dogs (Madame Storey #2)",
+          "score": 57.0183664935868,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141054",
+          "source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "storey|old|1",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "20141055",
+          "title": "The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)",
+          "score": 56.99856386629062,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141055",
+          "source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "storey|old|2",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "20141048",
+          "title": "The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)",
+          "score": 56.97876123899444,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141048",
+          "source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "storey|old|3",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "20141053",
+          "title": "Madame Storey (Madame Storey #1)",
+          "score": 51.784471942870454,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141053",
+          "source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "storey|old|4",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "20141049",
+          "title": "The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)",
+          "score": 46.60998527404264,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141049",
+          "source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "storey|old|5",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        }
+      ]
+    },
+    {
+      "case": "storey",
+      "engine": "full",
+      "query": "Rosika Storey",
+      "median_ms": 1.2442000006558374,
+      "timings_ms": [
+        1.3796010025544092,
+        1.2423000007402152,
+        1.2943000037921593,
+        1.2442000006558374,
+        1.1815999969257973
+      ],
+      "results": [
+        {
+          "id": "fp:20141048",
+          "title": "The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1937",
+          "score": 3.176682472229004,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141048",
+          "source": "fadedpage",
+          "fadedpage_id": "20141048",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "storey|full|1",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141050",
+          "title": "The Kidnapping of Madame Storey and Other Stories (Madame Storey)",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1936",
+          "score": 2.912339210510254,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141050",
+          "source": "fadedpage",
+          "fadedpage_id": "20141050",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "storey|full|2",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141054",
+          "title": "The Under Dogs (Madame Storey #2)",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1925",
+          "score": 2.6992361545562744,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141054",
+          "source": "fadedpage",
+          "fadedpage_id": "20141054",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "storey|full|3",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141055",
+          "title": "The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1928",
+          "score": 2.672581434249878,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141055",
+          "source": "fadedpage",
+          "fadedpage_id": "20141055",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "storey|full|4",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141049",
+          "title": "The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1929",
+          "score": 2.672545909881592,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141049",
+          "source": "fadedpage",
+          "fadedpage_id": "20141049",
+          "wiki_id": null,
+          "wiki_sources": [],
+          "wiki_match_method": "none",
+          "wiki_match_status": "unmatched",
+          "wiki_book_title": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "storey|full|5",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        }
+      ]
+    },
+    {
+      "case": "storey",
+      "engine": "fadedpage",
+      "query": "Rosika Storey",
+      "median_ms": 1.0217000017291866,
+      "timings_ms": [
+        1.2525000056484714,
+        1.0477999967406504,
+        1.0115010009030811,
+        1.0132000024896115,
+        1.0217000017291866
+      ],
+      "results": [
+        {
+          "id": "fp:20141048",
+          "fadedpage_id": "20141048",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Almost Perfect Murder. A Case Book of Madame Storey (Madame Storey #7)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141048",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1937",
+          "score": 3.176682472229004,
+          "text_source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "storey|fadedpage|1",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141050",
+          "fadedpage_id": "20141050",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Kidnapping of Madame Storey and Other Stories (Madame Storey)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141050",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1936",
+          "score": 2.912339210510254,
+          "text_source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "storey|fadedpage|2",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141054",
+          "fadedpage_id": "20141054",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Under Dogs (Madame Storey #2)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141054",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1925",
+          "score": 2.6992361545562744,
+          "text_source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "storey|fadedpage|3",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141055",
+          "fadedpage_id": "20141055",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Velvet Hand. New Madame Storey Mysteries (Madame Storey #3)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141055",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1928",
+          "score": 2.672581434249878,
+          "text_source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "storey|fadedpage|4",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "id": "fp:20141049",
+          "fadedpage_id": "20141049",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "The Doctor Who Held Hands. A Madame Storey Novel (Madame Storey #4)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141049",
+          "authors": "Footner, Hulbert; Hulbert Footner",
+          "year": "1929",
+          "score": 2.672545909881592,
+          "text_source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "storey|fadedpage|5",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        }
+      ]
+    },
+    {
+      "case": "storey",
+      "engine": "google_faded",
+      "query": "site:fadedpage.com Rosika Storey",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+Rosika+Storey&hl=en",
+      "collected_at": "2026-12-07T10:56:14.524152+00:00",
+      "results": [
+        {
+          "title": "Madame Storey (Madame Storey #1)",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "storey|google_faded|1",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "title": "The Almost Perfect Murder. A Case Book of Madame ...",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "storey|google_faded|2",
+          "relevant": 1,
+          "reason": "Titulok The Almost Perfect Murder a úryvok Google výslovne opisujú príbehy Madame Rosika Storey. Cieľová URL nebola otvorená."
+        },
+        {
+          "title": "The Velvet Hand. New Madame Storey Mysteries ...",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "storey|google_faded|3",
+          "relevant": 1,
+          "reason": "The Velvet Hand je zbierka príbehov Madame Storey; úryvok Google výslovne uvádza postavu a štyri prípady. Cieľová URL nebola otvorená."
+        },
+        {
+          "title": "The Kidnapping of Madame Storey and Other Stories ...",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "storey|google_faded|4",
+          "relevant": 1,
+          "reason": "Názov identifikuje The Kidnapping of Madame Storey; uložené metadáta tejto knihy potvrdzujú sériu. Cieľová URL nebola otvorená."
+        },
+        {
+          "title": "Easy to Kill (Madame Storey #5)",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "storey|google_faded|5",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        }
+      ]
+    },
+    {
+      "case": "storey",
+      "engine": "wikipedia",
+      "query": "Rosika Storey",
+      "median_ms": 0.31429999944521114,
+      "timings_ms": [
+        0.3293000045232475,
+        0.29150000045774505,
+        0.31429999944521114,
+        0.2877999941119924,
+        0.32780000037746504
+      ],
+      "results": []
+    },
+    {
+      "case": "storey",
+      "engine": "google_wiki",
+      "query": "site:en.wikipedia.org Rosika Storey",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Aen.wikipedia.org+Rosika+Storey&hl=en",
+      "collected_at": "2026-12-07T10:56:28.634435+00:00",
+      "results": [
+        {
+          "title": "Hulbert Footner",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "storey|google_wiki|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "List of female detective characters",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "storey|google_wiki|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Single-kitchen home",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "storey|google_wiki|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "storey",
+      "engine": "google_both",
+      "query": "(site:fadedpage.com OR site:en.wikipedia.org) Rosika Storey",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=%28site%3Afadedpage.com+OR+site%3Aen.wikipedia.org%29+Rosika+Storey&hl=en",
+      "collected_at": "2026-12-07T10:56:42.741977+00:00",
+      "results": [
+        {
+          "title": "Madame Storey (Madame Storey #1)",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "storey|google_both|1",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        },
+        {
+          "title": "The Almost Perfect Murder. A Case Book of Madame ...",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "storey|google_both|2",
+          "relevant": 1,
+          "reason": "Titulok The Almost Perfect Murder a úryvok Google výslovne opisujú príbehy Madame Rosika Storey. Cieľová URL nebola otvorená."
+        },
+        {
+          "title": "The Velvet Hand. New Madame Storey Mysteries ...",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "storey|google_both|3",
+          "relevant": 1,
+          "reason": "The Velvet Hand je zbierka príbehov Madame Storey; úryvok Google výslovne uvádza postavu a štyri prípady. Cieľová URL nebola otvorená."
+        },
+        {
+          "title": "The Kidnapping of Madame Storey and Other Stories ...",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "storey|google_both|4",
+          "relevant": 1,
+          "reason": "Názov identifikuje The Kidnapping of Madame Storey; uložené metadáta tejto knihy potvrdzujú sériu. Cieľová URL nebola otvorená."
+        },
+        {
+          "title": "Easy to Kill (Madame Storey #5)",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "storey|google_both|5",
+          "relevant": 1,
+          "reason": "Príbeh so seriálovou postavou Madame Rosika Storey; potvrdený tagom knihy."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "old",
+      "query": "H G Wells AND (1895 OR 1896 OR 1897 OR 1898)",
+      "unsupported": true,
+      "results": []
+    },
+    {
+      "case": "range_wells",
+      "engine": "full",
+      "query": "H G Wells AND (1895 OR 1896 OR 1897 OR 1898)",
+      "median_ms": 2.8509010007837787,
+      "timings_ms": [
+        3.484200999082532,
+        3.100499998254236,
+        2.8098000038880855,
+        2.8509010007837787,
+        2.4722999951336533
+      ],
+      "results": [
+        {
+          "id": "wiki:22359149",
+          "title": "The Plattner Story and Others",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 8.732139587402344,
+          "url": "https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "22359149",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Plattner Story and Others",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "range_wells|full|1",
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok diela 1897. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:44658612",
+          "title": "Sir George Tressady",
+          "authors": "Mary Augusta Ward",
+          "year": "1896",
+          "score": 7.864931106567383,
+          "url": "https://en.wikipedia.org/wiki/Sir_George_Tressady",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "44658612",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Sir_George_Tressady"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Sir George Tressady",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "range_wells|full|2",
+          "relevant": 0,
+          "reason": "Autor: Mary Augusta Ward; rok diela 1896. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:11465655",
+          "title": "Tales of Space and Time",
+          "authors": "H. G. Wells",
+          "year": "1899",
+          "score": 7.724596977233887,
+          "url": "https://en.wikipedia.org/wiki/Tales_of_Space_and_Time",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "11465655",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Tales_of_Space_and_Time"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Tales of Space and Time",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "range_wells|full|3",
+          "relevant": 0,
+          "reason": "Autor: H. G. Wells; rok diela 1899. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:20686542",
+          "title": "The Star (Wells short story)",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 7.501228332519531,
+          "url": "https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "20686542",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Star (Wells short story)",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "range_wells|full|4",
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok diela 1897. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:3907280",
+          "title": "The Stolen Bacillus and Other Incidents",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 6.810900688171387,
+          "url": "https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "3907280",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "The Stolen Bacillus and Other Incidents",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "range_wells|full|5",
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok diela 1895. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "fadedpage",
+      "query": "H G Wells AND (1895 OR 1896 OR 1897 OR 1898)",
+      "median_ms": 1.4366000032168813,
+      "timings_ms": [
+        1.484200001868885,
+        1.4366000032168813,
+        1.522300997748971,
+        1.2165000007371418,
+        1.1324000006425194
+      ],
+      "results": [
+        {
+          "id": "fp:20190126:wiki:36545807",
+          "fadedpage_id": "20190126",
+          "wiki_id": "36545807",
+          "source": "both",
+          "title": "Select Conversations with an Uncle",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20190126",
+          "authors": "Wells, H. G.; H. G. Wells; Herbert George Wells",
+          "year": "1895",
+          "score": 2.667987585067749,
+          "text_source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "range_wells|fadedpage|1",
+          "relevant": 1,
+          "reason": "Autor: Wells, H. G. (Herbert George); rok diela 1895. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "google_faded",
+      "query": "site:fadedpage.com H G Wells 1895..1898",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+H+G+Wells+1895..1898&hl=en",
+      "collected_at": "2026-12-07T10:56:56.893077+00:00",
+      "results": [
+        {
+          "title": "A Cyclopædia of Canadian Biography",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_faded|1",
+          "relevant": 0,
+          "reason": "Biografická encyklopédia, nie pôvodné dielo H. G. Wellsa. Dve rovnomenné knihy v kolekcii majú roky 1888 a 1919, mimo požadovaného intervalu; konkrétnu cieľovú URL som neoveril."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "wikipedia",
+      "query": "H G Wells AND (1895 OR 1896 OR 1897 OR 1898)",
+      "median_ms": 1.9494999942253344,
+      "timings_ms": [
+        2.161899996281136,
+        1.9957010008511133,
+        1.9494999942253344,
+        1.8617999958223663,
+        1.7606999972485937
+      ],
+      "results": [
+        {
+          "id": "wiki:22359149",
+          "fadedpage_id": "",
+          "wiki_id": "22359149",
+          "source": "wiki",
+          "title": "The Plattner Story and Others",
+          "url": "https://en.wikipedia.org/wiki/The_Plattner_Story_and_Others",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 4.184625625610352,
+          "text_source": "wiki",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "range_wells|wikipedia|1",
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok diela 1897. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:44658612",
+          "fadedpage_id": "",
+          "wiki_id": "44658612",
+          "source": "wiki",
+          "title": "Sir George Tressady",
+          "url": "https://en.wikipedia.org/wiki/Sir_George_Tressady",
+          "authors": "Mary Augusta Ward",
+          "year": "1896",
+          "score": 4.016387939453125,
+          "text_source": "wiki",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "range_wells|wikipedia|2",
+          "relevant": 0,
+          "reason": "Autor: Mary Augusta Ward; rok diela 1896. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:11465655",
+          "fadedpage_id": "",
+          "wiki_id": "11465655",
+          "source": "wiki",
+          "title": "Tales of Space and Time",
+          "url": "https://en.wikipedia.org/wiki/Tales_of_Space_and_Time",
+          "authors": "H. G. Wells",
+          "year": "1899",
+          "score": 3.754176378250122,
+          "text_source": "wiki",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "range_wells|wikipedia|3",
+          "relevant": 0,
+          "reason": "Autor: H. G. Wells; rok diela 1899. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:3907280",
+          "fadedpage_id": "",
+          "wiki_id": "3907280",
+          "source": "wiki",
+          "title": "The Stolen Bacillus and Other Incidents",
+          "url": "https://en.wikipedia.org/wiki/The_Stolen_Bacillus_and_Other_Incidents",
+          "authors": "H. G. Wells",
+          "year": null,
+          "score": 3.250753879547119,
+          "text_source": "wiki",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "range_wells|wikipedia|4",
+          "relevant": 1,
+          "reason": "Autor: H. G. Wells; rok diela 1895. Chýbajúci číselný rok dopĺňam pri hodnotení iba z overeného úvodu článku, nie do indexu."
+        },
+        {
+          "id": "wiki:32446844",
+          "fadedpage_id": "",
+          "wiki_id": "32446844",
+          "source": "wiki",
+          "title": "Fighters from Mars",
+          "url": "https://en.wikipedia.org/wiki/Fighters_from_Mars",
+          "authors": "H. G. Wells",
+          "year": "1897",
+          "score": 2.9354398250579834,
+          "text_source": "wiki",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "range_wells|wikipedia|5",
+          "relevant": 0,
+          "reason": "Neautorizovaná upravená verzia Wellsovho diela; podľa prísnejšieho zámeru nehľadám adaptáciu."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "google_wiki",
+      "query": "site:en.wikipedia.org H G Wells 1895..1898",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Aen.wikipedia.org+H+G+Wells+1895..1898&hl=en",
+      "collected_at": "2026-12-07T10:57:10.997930+00:00",
+      "results": [
+        {
+          "title": "List of people from the Borough of Woking",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_wiki|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Woking",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_wiki|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "T. Fisher Unwin",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_wiki|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Hubert Bland",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_wiki|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Eduard Bernstein",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_wiki|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "range_wells",
+      "engine": "google_both",
+      "query": "(site:fadedpage.com OR site:en.wikipedia.org) H G Wells 1895..1898",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=%28site%3Afadedpage.com+OR+site%3Aen.wikipedia.org%29+H+G+Wells+1895..1898&hl=en",
+      "collected_at": "2026-12-07T10:57:25.100994+00:00",
+      "results": [
+        {
+          "title": "List of people from the Borough of Woking",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_both|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Woking",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_both|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "T. Fisher Unwin",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_both|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Hubert Bland",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_both|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Eduard Bernstein",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "range_wells|google_both|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    },
+    {
+      "case": "sherlock",
+      "engine": "old",
+      "query": "Sherlock Holmes",
+      "median_ms": 0.03429999924264848,
+      "timings_ms": [
+        0.04050000279676169,
+        0.03499999729683623,
+        0.03429999924264848,
+        0.032199997804127634,
+        0.03239999932702631
+      ],
+      "results": [
+        {
+          "id": "20160532",
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "score": 56.898210075171356,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "sherlock|old|1",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "20140883",
+          "title": "L'agence Barnett et Cie [AKA The Barnett & Co. Agency] [AKA Jim Barnett Intervenes] [AKA Arsène Lupin Intervenes] (Arsène Lupin #17)",
+          "score": 31.121661130514966,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20140883",
+          "source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "sherlock|old|2",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        },
+        {
+          "id": "20141210",
+          "title": "La Cagliostro se venge [AKA The Revenge of The Countess of Cagliostro] (Arsène Lupin #23)",
+          "score": 31.121661130514966,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20141210",
+          "source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "sherlock|old|3",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        },
+        {
+          "id": "20150501",
+          "title": "Le Bouchon de cristal [AKA The Crystal Stopper] (Arsène Lupin #5)",
+          "score": 31.121661130514966,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150501",
+          "source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "sherlock|old|4",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        },
+        {
+          "id": "20150509",
+          "title": "La Demoiselle aux yeux verts [AKA The Damsel With Green Eyes] [AKA The Girl With the Green Eyes] [AKA Arsène Lupin, Super Sleuth] (Arsène Lupin #15)",
+          "score": 31.121661130514966,
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150509",
+          "source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "sherlock|old|5",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        }
+      ]
+    },
+    {
+      "case": "sherlock",
+      "engine": "full",
+      "query": "Sherlock Holmes",
+      "median_ms": 1.4099999971222132,
+      "timings_ms": [
+        2.373700001044199,
+        1.439899999240879,
+        1.3072000001557171,
+        1.2065999981132336,
+        1.4099999971222132
+      ],
+      "results": [
+        {
+          "id": "wiki:56172132",
+          "title": "Sherlock Holmes and the Servants of Hell",
+          "authors": "Paul Kane",
+          "year": "2016",
+          "score": 8.504404067993164,
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Servants_of_Hell",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "56172132",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Servants_of_Hell"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Sherlock Holmes and the Servants of Hell",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "sherlock|full|1",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:60601032",
+          "title": "Sherlock Holmes and the Hapsburg Tiara",
+          "authors": "Alan Vanneman",
+          "year": null,
+          "score": 7.268222332000732,
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Hapsburg_Tiara",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "60601032",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Hapsburg_Tiara"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Sherlock Holmes and the Hapsburg Tiara",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "sherlock|full|2",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:62631149",
+          "title": "Sherlock Holmes: The Army of Dr. Moreau",
+          "authors": "Guy Adams",
+          "year": "2012",
+          "score": 7.158696174621582,
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes%3A_The_Army_of_Dr._Moreau",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "62631149",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Sherlock_Holmes%3A_The_Army_of_Dr._Moreau"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Sherlock Holmes: The Army of Dr. Moreau",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "sherlock|full|3",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:69618205",
+          "title": "Sherlock Holmes and The Three Winter Terrors",
+          "authors": "James Lovegrove",
+          "year": "2021",
+          "score": 7.092114448547363,
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_The_Three_Winter_Terrors",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "69618205",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_The_Three_Winter_Terrors"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Sherlock Holmes and The Three Winter Terrors",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "sherlock|full|4",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:40974781",
+          "title": "Young Sherlock Holmes: Snake Bite",
+          "authors": "Andy Lane",
+          "year": null,
+          "score": 7.069252014160156,
+          "url": "https://en.wikipedia.org/wiki/Young_Sherlock_Holmes%3A_Snake_Bite",
+          "source": "wiki",
+          "fadedpage_id": "",
+          "wiki_id": "40974781",
+          "wiki_sources": [
+            "https://en.wikipedia.org/wiki/Young_Sherlock_Holmes%3A_Snake_Bite"
+          ],
+          "wiki_match_method": "none",
+          "wiki_match_status": "wiki_only",
+          "wiki_book_title": "Young Sherlock Holmes: Snake Bite",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "sherlock|full|5",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        }
+      ]
+    },
+    {
+      "case": "sherlock",
+      "engine": "fadedpage",
+      "query": "Sherlock Holmes",
+      "median_ms": 1.3039010009379126,
+      "timings_ms": [
+        2.1360999962780625,
+        1.3039010009379126,
+        1.1362000004737638,
+        1.207000001159031,
+        1.3417000009212643
+      ],
+      "results": [
+        {
+          "id": "fp:20160532:wiki:553466",
+          "fadedpage_id": "20160532",
+          "wiki_id": "553466",
+          "source": "both",
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20160532",
+          "authors": "Doyle, Arthur Conan; Arthur Conan Doyle",
+          "year": "1927",
+          "score": 2.724794387817383,
+          "text_source": "fadedpage",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "sherlock|fadedpage|1",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "fp:20150509",
+          "fadedpage_id": "20150509",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "La Demoiselle aux yeux verts [AKA The Damsel With Green Eyes] [AKA The Girl With the Green Eyes] [AKA Arsène Lupin, Super Sleuth] (Arsène Lupin #15)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150509",
+          "authors": "Leblanc, Maurice; Maurice Leblanc",
+          "year": "1927",
+          "score": 1.2678258419036865,
+          "text_source": "fadedpage",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "sherlock|fadedpage|2",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        },
+        {
+          "id": "fp:20231005",
+          "fadedpage_id": "20231005",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "Les Dents du Tigre [AKA The Teeth of The Tiger] (Arsène Lupin #7)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20231005",
+          "authors": "Leblanc, Maurice; Maurice Leblanc",
+          "year": "1920",
+          "score": 1.2678258419036865,
+          "text_source": "fadedpage",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "sherlock|fadedpage|3",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        },
+        {
+          "id": "fp:20230112",
+          "fadedpage_id": "20230112",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "La demeure mystérieuse [AKA The Mysterious Mansion] [AKA The Melamare Mystery] (Arsène Lupin #18)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20230112",
+          "authors": "Leblanc, Maurice; Maurice Leblanc",
+          "year": "1929",
+          "score": 1.2678258419036865,
+          "text_source": "fadedpage",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "sherlock|fadedpage|4",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        },
+        {
+          "id": "fp:20150501",
+          "fadedpage_id": "20150501",
+          "wiki_id": null,
+          "source": "fadedpage",
+          "title": "Le Bouchon de cristal [AKA The Crystal Stopper] (Arsène Lupin #5)",
+          "url": "https://www.fadedpage.com/showbook.php?pid=20150501",
+          "authors": "Leblanc, Maurice; Maurice Leblanc",
+          "year": "1912",
+          "score": 1.2678258419036865,
+          "text_source": "fadedpage",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "sherlock|fadedpage|5",
+          "relevant": 0,
+          "reason": "Metadáta uvádzajú príbeh Arsèna Lupina. Zmienka o Holmesovi v životopise autora nepotvrdzuje, že toto konkrétne dielo spĺňa zámer."
+        }
+      ]
+    },
+    {
+      "case": "sherlock",
+      "engine": "google_faded",
+      "query": "site:fadedpage.com Sherlock Holmes",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Afadedpage.com+Sherlock+Holmes&hl=en",
+      "collected_at": "2026-12-07T10:57:39.206191+00:00",
+      "results": [
+        {
+          "title": "The Case-Book of Sherlock Holmes (Sherlock Holmes #9)",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_faded|1",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "title": "All Books: fadedpage.com",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_faded|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "The Dean's Elbow",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_faded|3",
+          "relevant": 0,
+          "reason": "Google našiel zmienku o Holmesovi v životopise A. E. W. Masona; ide o inú knihu, nie dielo so Sherlockom Holmesom."
+        },
+        {
+          "title": "The Drum",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_faded|4",
+          "relevant": 0,
+          "reason": "Google našiel zmienku o Holmesovi v životopise A. E. W. Masona; ide o inú knihu, nie dielo so Sherlockom Holmesom."
+        },
+        {
+          "title": "The House in Lordship Lane",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_faded|5",
+          "relevant": 0,
+          "reason": "Google našiel zmienku o Holmesovi v životopise A. E. W. Masona; ide o inú knihu, nie dielo so Sherlockom Holmesom."
+        }
+      ]
+    },
+    {
+      "case": "sherlock",
+      "engine": "wikipedia",
+      "query": "Sherlock Holmes",
+      "median_ms": 1.8096999992849305,
+      "timings_ms": [
+        1.8096999992849305,
+        1.4565009987563826,
+        2.2814000039943494,
+        3.2370999979320914,
+        1.5840999985812232
+      ],
+      "results": [
+        {
+          "id": "wiki:56172132",
+          "fadedpage_id": "",
+          "wiki_id": "56172132",
+          "source": "wiki",
+          "title": "Sherlock Holmes and the Servants of Hell",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Servants_of_Hell",
+          "authors": "Paul Kane (writer)",
+          "year": "2016",
+          "score": 4.314697265625,
+          "text_source": "wiki",
+          "rank": 1,
+          "raw_rank": 1,
+          "evaluation_key": "sherlock|wikipedia|1",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:60601032",
+          "fadedpage_id": "",
+          "wiki_id": "60601032",
+          "source": "wiki",
+          "title": "Sherlock Holmes and the Hapsburg Tiara",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Hapsburg_Tiara",
+          "authors": "Alan Vanneman",
+          "year": null,
+          "score": 3.502861976623535,
+          "text_source": "wiki",
+          "rank": 2,
+          "raw_rank": 2,
+          "evaluation_key": "sherlock|wikipedia|2",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:62631149",
+          "fadedpage_id": "",
+          "wiki_id": "62631149",
+          "source": "wiki",
+          "title": "Sherlock Holmes: The Army of Dr. Moreau",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes%3A_The_Army_of_Dr._Moreau",
+          "authors": "Guy Adams",
+          "year": "2012",
+          "score": 3.4637227058410645,
+          "text_source": "wiki",
+          "rank": 3,
+          "raw_rank": 3,
+          "evaluation_key": "sherlock|wikipedia|3",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:62634848",
+          "fadedpage_id": "",
+          "wiki_id": "62634848",
+          "source": "wiki",
+          "title": "The Great Detective (book)",
+          "url": "https://en.wikipedia.org/wiki/The_Great_Detective_(book)",
+          "authors": "Zach Dundas",
+          "year": null,
+          "score": 3.4637227058410645,
+          "text_source": "wiki",
+          "rank": 4,
+          "raw_rank": 4,
+          "evaluation_key": "sherlock|wikipedia|4",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        },
+        {
+          "id": "wiki:69618205",
+          "fadedpage_id": "",
+          "wiki_id": "69618205",
+          "source": "wiki",
+          "title": "Sherlock Holmes and The Three Winter Terrors",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_The_Three_Winter_Terrors",
+          "authors": "James Lovegrove",
+          "year": "2021",
+          "score": 3.4637222290039062,
+          "text_source": "wiki",
+          "rank": 5,
+          "raw_rank": 5,
+          "evaluation_key": "sherlock|wikipedia|5",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        }
+      ]
+    },
+    {
+      "case": "sherlock",
+      "engine": "google_wiki",
+      "query": "site:en.wikipedia.org Sherlock Holmes",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=site%3Aen.wikipedia.org+Sherlock+Holmes&hl=en",
+      "collected_at": "2026-12-07T10:57:53.309472+00:00",
+      "results": [
+        {
+          "title": "Sherlock Holmes",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_wiki|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Sherlock Holmes (2009 film)",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_wiki|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Sherlock (TV series)",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_wiki|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Canon of Sherlock Holmes",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_wiki|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "The Adventures of Sherlock Holmes",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_wiki|5",
+          "relevant": 1,
+          "reason": "Konkrétna kniha so Sherlockom Holmesom alebo priamo o ňom; zahŕňam aj odvodené príbehy a literatúru o postave."
+        }
+      ]
+    },
+    {
+      "case": "sherlock",
+      "engine": "google_both",
+      "query": "(site:fadedpage.com OR site:en.wikipedia.org) Sherlock Holmes",
+      "no_results": false,
+      "search_url": "https://www.google.com/search?q=%28site%3Afadedpage.com+OR+site%3Aen.wikipedia.org%29+Sherlock+Holmes&hl=en",
+      "collected_at": "2026-12-07T10:58:07.415260+00:00",
+      "results": [
+        {
+          "title": "Sherlock Holmes",
+          "url": "",
+          "rank": 1,
+          "raw_rank": 1,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_both|1",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Sherlock Holmes (2009 film)",
+          "url": "",
+          "rank": 2,
+          "raw_rank": 2,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_both|2",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Sherlock (TV series)",
+          "url": "",
+          "rank": 3,
+          "raw_rank": 3,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_both|3",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Canon of Sherlock Holmes",
+          "url": "",
+          "rank": 4,
+          "raw_rank": 4,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_both|4",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        },
+        {
+          "title": "Sherlock Holmes (1965 TV series)",
+          "url": "",
+          "rank": 5,
+          "raw_rank": 5,
+          "url_verified": false,
+          "evaluation_key": "sherlock|google_both|5",
+          "relevant": 0,
+          "reason": "Všeobecná stránka, prehľad, kategória, súbor alebo štatistika; nie konkrétne hľadané dielo."
+        }
+      ]
+    }
+  ]
+}
